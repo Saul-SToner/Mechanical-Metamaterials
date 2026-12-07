@@ -1,6 +1,6 @@
 # Mechanical-Metamaterials
 
-[中文 README](README_CN.md) · [Physical insights](docs/PHYSICAL_INSIGHTS.md) · [Model index](models/README.md) · [Releases](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases)
+[中文 README](README.md) · [Physical insights](docs/PHYSICAL_INSIGHTS.md) · [Model index](models/README.md) · [Releases](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases)
 
 Computational modeling and structural design of mechanical metamaterials, with an emphasis on nonlinear deformation, lattice rotation, buckling stability, and mechanically reconfigurable photonic structures.
 

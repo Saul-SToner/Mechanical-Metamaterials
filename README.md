@@ -1,6 +1,6 @@
 # Mechanical-Metamaterials
 
-[English README](README.md) · [物理认识](docs/PHYSICAL_INSIGHTS_CN.md) · [模型索引](models/README.md) · [阶段发布](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases)
+[English README](README_EN.md) · [物理认识](docs/PHYSICAL_INSIGHTS_CN.md) · [模型索引](models/README.md) · [阶段发布](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases)
 
 机械超材料的计算建模与结构设计：关注非线性变形、晶格旋转、屈曲稳定性及机械可重构光子结构。
 
