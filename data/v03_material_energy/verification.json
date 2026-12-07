@@ -1,0 +1,38 @@
+{
+  "source": "One real COMSOL6.4 3D coupon with ShearData and constant bulk modulus; no S18 fitting.",
+  "hypothesis": "Isotropic separable Green-strain energy with constant K, derived shear law, initial nu0=.34. Not uniquely identified by S7 and not established as original paper material.",
+  "K_Pa": 5981102256.371955,
+  "initial_Green_E_Pa": 5741858166.117076,
+  "states": 51,
+  "max_pointwise_stress_recovery_relative_error_nonzero": 2.7115754086537436e-11,
+  "max_reaction_and_reference_mean_difference_over_peak": 4.798866111331308e-15,
+  "max_force_imbalance_over_peak": 3.972704304035618e-15,
+  "max_spatial_Pxx_spread_over_peak": 5.509809238935946e-14,
+  "max_transverse_Green_error_from_constant_K_relation": 3.6128738889473766e-13,
+  "source_S_Green_path_work_J": 6.042381408210257e-05,
+  "derived_split_exact_energy_J": 6.042381408210256e-05,
+  "derived_energy_relative_difference_from_path_work": -2.220446049250313e-16,
+  "reaction_work_trapezoid_J": 6.0424253237821334e-05,
+  "native_Ws_integral_J": 6.036222954290829e-05,
+  "reaction_work_relative_difference_from_source_exact": 7.267924500231615e-06,
+  "native_Ws_relative_difference_from_source_exact": -0.0010192097293064695,
+  "lateral_response_at5pct": {
+    "old_constant_nu_Green_ratio": 0.3399999999999999,
+    "new_effective_Green_Poisson_ratio": 0.41317204096215976,
+    "old_transverse_stretch": 0.9824204802425488,
+    "new_transverse_stretch": 0.9785958643900855
+  },
+  "limits": [
+    "No arbitrary optimization or fitting; shear curve is algebraically reconstructed from the original S7 table.",
+    "Same uniaxial axial response can coexist with different lateral/multiaxial responses. Independent transverse/biaxial/shear data are needed to select a physical material model.",
+    "No lattice solve, literature error reduction, compression or cyclic/stability validation in this run.",
+    "Native energy integration is numerical; separate stress recovery, exact mathematical energy, and numerical energy checks."
+  ],
+  "tight_native_postprocess": {
+    "potential_energy_integral_J": 6.04238140824356e-05,
+    "relative_difference_from_exact_input_path_work": 5.511591183449127e-12,
+    "integrate_relative_tolerance": 1e-09,
+    "default_integrate_relative_tolerance": 0.001,
+    "note": "No additional mechanics solve. Raw native Ws retained; tight potential integral is separately named W_consistent in derived MPH."
+  }
+}

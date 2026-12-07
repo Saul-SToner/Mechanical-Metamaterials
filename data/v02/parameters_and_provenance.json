@@ -1,0 +1,51 @@
+{
+  "geometric_facts": {
+    "R_um": 400,
+    "w_um": 60,
+    "t_um": 55,
+    "theta_deg": 180,
+    "a_um": 1600,
+    "a_relation": "4 R sin(theta/2)"
+  },
+  "material_inputs": {
+    "diagnostic_baseline_E_Pa": 2500000000.0,
+    "independent_S7_lowstrain_E_Pa": 5528601845.106771,
+    "nu_assumed_not_reported": 0.34,
+    "constitutive_limitation": "Geometric nonlinear linear elasticity, not the paper complete measured nonlinear law"
+  },
+  "loading": {
+    "tension_engineering_strain": {
+      "start": 0,
+      "stop": 0.1,
+      "step": 0.01
+    },
+    "compression_engineering_strain": {
+      "start": 0,
+      "stop": -0.05,
+      "step": -0.01
+    },
+    "PBC_F": "diag(1+engineering_strain,1)",
+    "finite_edges": "Left fixed, right prescribed longitudinal displacement and zero transverse displacement; remaining edges free"
+  },
+  "parameterization": {
+    "CLI": [
+      "--radius-um",
+      "--width-um",
+      "--thickness-um",
+      "--angle-deg",
+      "--lattice-um",
+      "--nx",
+      "--ny"
+    ],
+    "array_size_requires_script_regeneration": true,
+    "lattice_constant_dependent_not_independent": true,
+    "native_build_only_check": {
+      "R_um": 300,
+      "w_um": 45,
+      "t_um": 40,
+      "theta_deg": 150,
+      "a_um": 1159.110991546882,
+      "solved": false
+    }
+  }
+}

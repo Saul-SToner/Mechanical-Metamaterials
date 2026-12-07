@@ -1,0 +1,104 @@
+{
+  "reference": "Ma2016 Fig6(a), blue FEA markers, theta180, w/R0.15",
+  "comparison_range": [
+    0.1,
+    0.4
+  ],
+  "metrics": {
+    "MaTimoshenko128": {
+      "states": 24,
+      "comparison_at_strains": {
+        "0.1": {
+          "COMSOL_sigma_over_E": 1.9964217469365287e-05,
+          "paper_sigma_over_E": 2.279475695273847e-05,
+          "relative_difference": -0.12417502363556177,
+          "absolute_difference": -2.8305394833731845e-06,
+          "graphical_stress_uncertainty": 4.707216755176492e-06
+        },
+        "0.2": {
+          "COMSOL_sigma_over_E": 4.54249237362304e-05,
+          "paper_sigma_over_E": 5.4265782086949655e-05,
+          "relative_difference": -0.162917735831276,
+          "absolute_difference": -8.840858350719254e-06,
+          "graphical_stress_uncertainty": 4.707216755176492e-06
+        },
+        "0.3": {
+          "COMSOL_sigma_over_E": 8.175470368468442e-05,
+          "paper_sigma_over_E": 9.623701903508966e-05,
+          "relative_difference": -0.15048590963862607,
+          "absolute_difference": -1.4482315350405241e-05,
+          "graphical_stress_uncertainty": 4.707216755176492e-06
+        },
+        "0.4": {
+          "COMSOL_sigma_over_E": 0.0001443914260242423,
+          "paper_sigma_over_E": 0.00017650497636339578,
+          "relative_difference": -0.18194133106500499,
+          "absolute_difference": -3.211355033915346e-05,
+          "graphical_stress_uncertainty": 4.707216755176492e-06
+        }
+      },
+      "relative_L2_10_to_40pct": 0.15903372535361118,
+      "max_absolute_normalized_stress_difference": 3.211355033915346e-05,
+      "free_stress_over_peak_Pxx": 5.088858052962859e-11,
+      "reaction_imbalance_over_peak_node_force": 3.0881086952031384e-11,
+      "boundary_work_trapezoid_relative_difference": -0.0012242142568944514,
+      "phi_40pct_deg": 22.916169790323842,
+      "epsY_40pct": 0.10062578521565073,
+      "gamma_40pct": -0.0111924142050707
+    },
+    "MaTimoshenko256": {
+      "states": 24,
+      "comparison_at_strains": {
+        "0.1": {
+          "COMSOL_sigma_over_E": 1.9962222836495844e-05,
+          "paper_sigma_over_E": 2.279475695273847e-05,
+          "relative_difference": -0.12426252765561241,
+          "absolute_difference": -2.8325341162426276e-06,
+          "graphical_stress_uncertainty": 4.707216755176492e-06
+        },
+        "0.2": {
+          "COMSOL_sigma_over_E": 4.542038994365338e-05,
+          "paper_sigma_over_E": 5.4265782086949655e-05,
+          "relative_difference": -0.16300128373941747,
+          "absolute_difference": -8.845392143296277e-06,
+          "graphical_stress_uncertainty": 4.707216755176492e-06
+        },
+        "0.3": {
+          "COMSOL_sigma_over_E": 8.174652939206813e-05,
+          "paper_sigma_over_E": 9.623701903508966e-05,
+          "relative_difference": -0.15057084880962546,
+          "absolute_difference": -1.4490489643021528e-05,
+          "graphical_stress_uncertainty": 4.707216755176492e-06
+        },
+        "0.4": {
+          "COMSOL_sigma_over_E": 0.0001443766273066188,
+          "paper_sigma_over_E": 0.00017650497636339578,
+          "relative_difference": -0.1820251741267045,
+          "absolute_difference": -3.2128349056776974e-05,
+          "graphical_stress_uncertainty": 4.707216755176492e-06
+        }
+      },
+      "relative_L2_10_to_40pct": 0.1591181219216933,
+      "max_absolute_normalized_stress_difference": 3.2128349056776974e-05,
+      "free_stress_over_peak_Pxx": 4.276371044911343e-11,
+      "reaction_imbalance_over_peak_node_force": 3.3290641929424e-11,
+      "boundary_work_trapezoid_relative_difference": -0.0012026104951037286,
+      "phi_40pct_deg": 22.915377606486633,
+      "epsY_40pct": 0.10062563795573039,
+      "gamma_40pct": -0.011193808277177517
+    }
+  },
+  "mesh": {
+    "peak_normalized_stress_difference": 0.00010250078492331598,
+    "relative_L2_stress_difference": 0.0001007329469152819,
+    "stress_40pct_relative_difference": 0.0001025007849233539,
+    "phi_40pct_difference_deg": 0.0007921838372106737
+  },
+  "limits": [
+    "Independent in-plane periodic beam benchmark, not exact2015 S18 finite3D model.",
+    "Graphical uncertainty is an estimate, not a confidence interval; no origin correction or parameter fit.",
+    "Full10..40% curve retained, including discrepancies.",
+    "No compression, contact or out-of-plane stability calculation in this phase.",
+    "Boundary-work quadrature is trapezoidal over actual24 states; its discrepancy includes load-step integration error."
+  ]
+}

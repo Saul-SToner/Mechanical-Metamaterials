@@ -1,0 +1,30 @@
+{
+  "comparison": [
+    {
+      "strain": 0.0,
+      "old_2D_nominal_stress_over_E": 0.0,
+      "new_3D_nominal_stress_over_E": 0.0,
+      "relative_difference": null
+    },
+    {
+      "strain": 0.02,
+      "old_2D_nominal_stress_over_E": 1.50525405301527e-06,
+      "new_3D_nominal_stress_over_E": 1.5069222301649055e-06,
+      "relative_difference": 0.0011082362783172428
+    },
+    {
+      "strain": 0.05,
+      "old_2D_nominal_stress_over_E": 3.9493527688440976e-06,
+      "new_3D_nominal_stress_over_E": 3.953881493884398e-06,
+      "relative_difference": 0.0011467005621850213
+    },
+    {
+      "strain": 0.1,
+      "old_2D_nominal_stress_over_E": 8.653649421267117e-06,
+      "new_3D_nominal_stress_over_E": 8.66959194386537e-06,
+      "relative_difference": 0.0018422889375520057
+    }
+  ],
+  "basis": "Both are real COMSOL2x2clipped finite models, sameR400/w60/t55,nu.34 and in-plane end clamps; old2D hasE2.5GPa and new3DE5.5286GPa. Compare sigma/E for homogeneous linear constitutive parameters under displacement control. This is normalized postprocessing, not a new same-E2D solve.",
+  "limits": "Old2D and3D meshes are not identical discretizations; does not identify S18 geometry or certify stability."
+}

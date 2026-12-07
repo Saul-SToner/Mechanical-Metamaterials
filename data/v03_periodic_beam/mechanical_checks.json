@@ -1,0 +1,62 @@
+{
+  "metrics": {
+    "PeriodicEulerScaled": {
+      "states": 7,
+      "segment_count_per_semicircle": 128,
+      "initial_normalized_secant_modulus": 0.00018306690277611768,
+      "initial_secant_Poisson_ratio": -0.18258552091193436,
+      "one_percent_nominal_stress_Pa": 10206.832851872401,
+      "one_percent_transverse_strain": 0.001834263310102517,
+      "one_percent_joint_rotation_deg": 0.43251262587084505,
+      "one_percent_macro_shear": 5.52077210013465e-06,
+      "max_endpoint_affine_constraint_error_m": 1.0418505251227894e-19,
+      "max_joint_rotation_constraint_error_rad": 8.673617379884035e-19,
+      "max_joint_rotation_spread_rad": 8.673617379884035e-19,
+      "max_force_imbalance_relative_to_peak_node_force": 6.254600571448933e-08,
+      "max_free_Pyy_Pxy_over_peak_Pxx": 3.2666152848957285e-08,
+      "max_free_moment_sum_Nm": 2.005370797500885e-16,
+      "max_PFtranspose_antisymmetry_over_peak_Pxx": 9.113152585751758e-08,
+      "native_energy_integral_discrepancy_J": 0.0,
+      "zero_state_energy_J": 5.353001565410433e-28,
+      "boundary_work_trapezoid_J": 6.207905674711913e-09,
+      "final_native_energy_J": 6.205105110321124e-09,
+      "boundary_work_relative_difference": 0.00045133230477123476
+    },
+    "PeriodicEulerScaledCoarse": {
+      "states": 7,
+      "segment_count_per_semicircle": 64,
+      "initial_normalized_secant_modulus": 0.0001831408719767481,
+      "initial_secant_Poisson_ratio": -0.18261764997035282,
+      "one_percent_nominal_stress_Pa": 10210.948180480667,
+      "one_percent_transverse_strain": 0.0018345776951628173,
+      "one_percent_joint_rotation_deg": 0.4325888513356736,
+      "one_percent_macro_shear": 5.522961385847866e-06,
+      "max_endpoint_affine_constraint_error_m": 9.945357940847562e-20,
+      "max_joint_rotation_constraint_error_rad": 5.421010862427522e-20,
+      "max_joint_rotation_spread_rad": 5.421010862427522e-20,
+      "max_force_imbalance_relative_to_peak_node_force": 4.97545934835119e-09,
+      "max_free_Pyy_Pxy_over_peak_Pxx": 2.441178001371084e-09,
+      "max_free_moment_sum_Nm": 1.9891701880985288e-17,
+      "max_PFtranspose_antisymmetry_over_peak_Pxx": 8.210531316974394e-08,
+      "native_energy_integral_discrepancy_J": 0.0,
+      "zero_state_energy_J": 2.376523743500197e-29,
+      "boundary_work_trapezoid_J": 6.210408506299621e-09,
+      "final_native_energy_J": 6.207611462217027e-09,
+      "boundary_work_relative_difference": 0.0004505829818148843
+    }
+  },
+  "comparisons": {
+    "initial_modulus_difference_from_linear": 8.334477734051049e-05,
+    "one_percent_stress_difference_from_linear": 0.008560718595301386,
+    "max_stress_curve_mesh_difference_over_peak_fine": 0.0004031934947882821,
+    "max_nonzero_pointwise_stress_mesh_difference": 0.0004040555638878609,
+    "one_percent_joint_rotation_mesh_difference_deg": -7.622546482850175e-05,
+    "one_percent_shear_mesh_difference": -2.189285713215872e-09
+  },
+  "limits": [
+    "Seven small-tension states only; trapezoidal boundary work is approximate.",
+    "Periodic constraints impose affine endpoint displacement and common endpoint rotation; equality is not independent evidence of finite-array uniformity.",
+    "Cross-section rotation, macro polar rotation and lattice-vector direction are distinct.",
+    "No compression, out-of-plane, Timoshenko nonlinear comparison or 10% literature reproduction in this run."
+  ]
+}

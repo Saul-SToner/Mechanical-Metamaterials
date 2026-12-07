@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "scope": "Literature benchmark model; not final target structure",
+  "native_interface": "PASS_COMSOL_6.4_Java_batch",
+  "nonlinear_case_count": 10,
+  "nonlinear_solution_points": 80,
+  "saved_mph_reopened": 13,
+  "nominal_stress_definition": "Finite: nodal clamp reaction / initial area; periodic: boundary reference-coordinate reaction moment / initial volume",
+  "force_energy_checks": "PASS_work_energy_error_below_0.053_percent",
+  "two_level_global_mesh_check": "PASS_LIMITED_TO_2x2_TENSION",
+  "literature_reproduction": "NOT_PASSED",
+  "compression_rotation": "EXPLORATORY_OBSERVATIONS_ONLY",
+  "finite_array_uniformity": "NOT_ESTABLISHED_SPATIAL_VARIATION_OBSERVED",
+  "out_of_plane_stability": "PARTIAL_3D_EQUILIBRIUM_AND_LINEAR_BUCKLING_ONLY",
+  "contact": "PARTIAL_NONINCIDENT_SAMPLED_CLEARANCE_SCREEN_ONLY",
+  "original_v01_model_unchanged": true,
+  "original_sha256": "5949C67ED47E1364C59BBF2D48BF5399105E264E2B0B8375E4C490012D104852",
+  "no_parameter_grid_scan": true,
+  "no_machine_learning": true,
+  "stopped": true
+}

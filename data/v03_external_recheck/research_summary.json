@@ -1,0 +1,203 @@
+{
+  "purpose": "Independent literature benchmark and read-only GitHub review; no fit to2015 S18.",
+  "native_solver": "COMSOL6.4.0.293 Java API and batch, geometrically nonlinear Timoshenko beam",
+  "parameters": {
+    "E_Pa": 3230000000.0,
+    "nu": 0.3,
+    "R_m": 0.0004,
+    "w_over_R": 0.15,
+    "t_m": 5.5e-05,
+    "arc_angle_deg": 180,
+    "segments_per_arc": [
+      128,
+      256
+    ]
+  },
+  "parameter_basis": "E and nu from Ma2016; R and t retained computational choices, not claimed Fig6 specimen measurements. In-plane normalized beam response scales independently of uniform thickness. No out-of-plane claim.",
+  "boundary": "Periodic star with affine endpoint displacement; free transverse strain and macroscopic shear, Fyx=0 gauge, common junction section rotation. Exact equivalence to paper FEA boundary and junction model remains unverified.",
+  "literature": [
+    {
+      "doi": "10.1016/j.jmps.2016.02.012",
+      "url": "https://rogersgroup.northwestern.edu/files/2016/jmpsbioinsp.pdf",
+      "review_scope": "Local full PDF text, relevant equations and figures; Fig6a native vector FEA markers extracted with independent axis calibration.",
+      "role": "Independent10..40% normalized tensile curve benchmark."
+    },
+    {
+      "doi": "10.1016/j.ijmecsci.2024.109781",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0020740324008221",
+      "review_scope": "Abstract and publisher highlights only, not full-text review.",
+      "role": "Compression, strain hardening and cross-lap joints are relevant questions; epoxy/TNV parameters and different junction geometry must not be transferred to PI."
+    },
+    {
+      "doi": "10.1002/advs.202206099",
+      "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202206099",
+      "review_scope": "Search abstract/snippets only.",
+      "role": "Developable-node geometry differs; not evidence identifying current error."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022509621001344",
+      "review_scope": "Abstract/search snippets only.",
+      "role": "Nonlinear anisotropy is a candidate check, not an established explanation."
+    }
+  ],
+  "github_review_file": "results/repository_review.json",
+  "foreign_repositories_installed_or_executed": false,
+  "search_terms": [
+    "horseshoe",
+    "serpentine FEM",
+    "curved beam",
+    "lattice homogenization",
+    "wavy lattice"
+  ],
+  "jobs": [
+    {
+      "name": "MaTimoshenko128",
+      "job": "MaTimoshenko128",
+      "pid": 6500,
+      "solve_started": true,
+      "timeout_s": 300,
+      "returncode": 0,
+      "elapsed_s": 67.61227319999989,
+      "complete": true
+    },
+    {
+      "name": "MaTimoshenko256",
+      "job": "MaTimoshenko256",
+      "pid": 32688,
+      "solve_started": true,
+      "timeout_s": 300,
+      "returncode": 0,
+      "elapsed_s": 100.29844619999994,
+      "complete": true
+    }
+  ],
+  "mechanical_elapsed_s": 167.91071939999983,
+  "readonly_reload": {
+    "name": "ReloadMa",
+    "job": null,
+    "pid": 25180,
+    "solve_started": false,
+    "timeout_s": 120,
+    "returncode": 0,
+    "elapsed_s": 17.857102400000258,
+    "complete": true
+  },
+  "comparison": {
+    "reference": "Ma2016 Fig6(a), blue FEA markers, theta180, w/R0.15",
+    "comparison_range": [
+      0.1,
+      0.4
+    ],
+    "metrics": {
+      "MaTimoshenko128": {
+        "states": 24,
+        "comparison_at_strains": {
+          "0.1": {
+            "COMSOL_sigma_over_E": 1.9964217469365287e-05,
+            "paper_sigma_over_E": 2.279475695273847e-05,
+            "relative_difference": -0.12417502363556177,
+            "absolute_difference": -2.8305394833731845e-06,
+            "graphical_stress_uncertainty": 4.707216755176492e-06
+          },
+          "0.2": {
+            "COMSOL_sigma_over_E": 4.54249237362304e-05,
+            "paper_sigma_over_E": 5.4265782086949655e-05,
+            "relative_difference": -0.162917735831276,
+            "absolute_difference": -8.840858350719254e-06,
+            "graphical_stress_uncertainty": 4.707216755176492e-06
+          },
+          "0.3": {
+            "COMSOL_sigma_over_E": 8.175470368468442e-05,
+            "paper_sigma_over_E": 9.623701903508966e-05,
+            "relative_difference": -0.15048590963862607,
+            "absolute_difference": -1.4482315350405241e-05,
+            "graphical_stress_uncertainty": 4.707216755176492e-06
+          },
+          "0.4": {
+            "COMSOL_sigma_over_E": 0.0001443914260242423,
+            "paper_sigma_over_E": 0.00017650497636339578,
+            "relative_difference": -0.18194133106500499,
+            "absolute_difference": -3.211355033915346e-05,
+            "graphical_stress_uncertainty": 4.707216755176492e-06
+          }
+        },
+        "relative_L2_10_to_40pct": 0.15903372535361118,
+        "max_absolute_normalized_stress_difference": 3.211355033915346e-05,
+        "free_stress_over_peak_Pxx": 5.088858052962859e-11,
+        "reaction_imbalance_over_peak_node_force": 3.0881086952031384e-11,
+        "boundary_work_trapezoid_relative_difference": -0.0012242142568944514,
+        "phi_40pct_deg": 22.916169790323842,
+        "epsY_40pct": 0.10062578521565073,
+        "gamma_40pct": -0.0111924142050707
+      },
+      "MaTimoshenko256": {
+        "states": 24,
+        "comparison_at_strains": {
+          "0.1": {
+            "COMSOL_sigma_over_E": 1.9962222836495844e-05,
+            "paper_sigma_over_E": 2.279475695273847e-05,
+            "relative_difference": -0.12426252765561241,
+            "absolute_difference": -2.8325341162426276e-06,
+            "graphical_stress_uncertainty": 4.707216755176492e-06
+          },
+          "0.2": {
+            "COMSOL_sigma_over_E": 4.542038994365338e-05,
+            "paper_sigma_over_E": 5.4265782086949655e-05,
+            "relative_difference": -0.16300128373941747,
+            "absolute_difference": -8.845392143296277e-06,
+            "graphical_stress_uncertainty": 4.707216755176492e-06
+          },
+          "0.3": {
+            "COMSOL_sigma_over_E": 8.174652939206813e-05,
+            "paper_sigma_over_E": 9.623701903508966e-05,
+            "relative_difference": -0.15057084880962546,
+            "absolute_difference": -1.4490489643021528e-05,
+            "graphical_stress_uncertainty": 4.707216755176492e-06
+          },
+          "0.4": {
+            "COMSOL_sigma_over_E": 0.0001443766273066188,
+            "paper_sigma_over_E": 0.00017650497636339578,
+            "relative_difference": -0.1820251741267045,
+            "absolute_difference": -3.2128349056776974e-05,
+            "graphical_stress_uncertainty": 4.707216755176492e-06
+          }
+        },
+        "relative_L2_10_to_40pct": 0.1591181219216933,
+        "max_absolute_normalized_stress_difference": 3.2128349056776974e-05,
+        "free_stress_over_peak_Pxx": 4.276371044911343e-11,
+        "reaction_imbalance_over_peak_node_force": 3.3290641929424e-11,
+        "boundary_work_trapezoid_relative_difference": -0.0012026104951037286,
+        "phi_40pct_deg": 22.915377606486633,
+        "epsY_40pct": 0.10062563795573039,
+        "gamma_40pct": -0.011193808277177517
+      }
+    },
+    "mesh": {
+      "peak_normalized_stress_difference": 0.00010250078492331598,
+      "relative_L2_stress_difference": 0.0001007329469152819,
+      "stress_40pct_relative_difference": 0.0001025007849233539,
+      "phi_40pct_difference_deg": 0.0007921838372106737
+    },
+    "limits": [
+      "Independent in-plane periodic beam benchmark, not exact2015 S18 finite3D model.",
+      "Graphical uncertainty is an estimate, not a confidence interval; no origin correction or parameter fit.",
+      "Full10..40% curve retained, including discrepancies.",
+      "No compression, contact or out-of-plane stability calculation in this phase.",
+      "Boundary-work quadrature is trapezoidal over actual24 states; its discrepancy includes load-step integration error."
+    ]
+  },
+  "confirmed": [
+    "Both actual native solves and saved-model reloads succeeded.",
+    "Mesh response difference is about0.0103%, much smaller than literature discrepancy.",
+    "Independent2016 normalized curve is underpredicted by15..18% at20..40% strain.",
+    "10% absolute stress difference is smaller than estimated graphical reading uncertainty."
+  ],
+  "not_established": [
+    "Cause of literature discrepancy; junction, macro loading and finite-vs-periodic differences remain hypotheses.",
+    "2015 S18 discrepancy reduced or resolved. This comparison uses a different paper and material basis.",
+    "Finite-array rotation uniformity, compression behavior or3D stability from this in-plane tensile test."
+  ],
+  "next_bounded_test_recommendation": "First extract paper-specific macroscopic loading direction/shear restriction and junction kinematics. Only if a definite difference is identified, freeze a single-factor constraint or junction comparison. Do not tune material modulus.",
+  "stopped_at_frozen_budget": true,
+  "original_report_pdf_modified": false
+}

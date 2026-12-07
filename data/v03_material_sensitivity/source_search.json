@@ -1,0 +1,39 @@
+{
+  "compression": "Frozen: no compression solve or range extension this stage.",
+  "queries": [
+    "horseshoe lattice",
+    "ncomms7566",
+    "serpentine mechanics"
+  ],
+  "github_API": "All three repository search requests returned403 rate limit; cannot infer repository absence.",
+  "checked_sources": [
+    {
+      "url": "https://www.ebi.ac.uk/biostudies/api/v1/studies/S-EPMC4383007",
+      "finding": "File list contains only ncomms7566-s1.pdf (8070261bytes); no CAD/FE input listed in this record.",
+      "raw_response": "../sources/biostudies_S-EPMC4383007.json"
+    },
+    {
+      "url": "https://www.rogersgroup.northwestern.edu/publications/publications-2015.php",
+      "finding": "Publication entry located; no original FE input located in the checked publication listing."
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aajfe/horseshoe-lattice-inverse-design/main/simulation/fem_sampler.py",
+      "finding": "Geometry and Assembly/Step/Load/BC/Mesh/Job are placeholder comments; parse_abaqus_results is pass. Not original2015 model or working FE reproduction."
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/matertrans/65/3/65_MT-M2023149/_html/-char/ja",
+      "finding": "Later2024 article uses2D beams and VeroCyan, not2015PI3D model; not an equivalent material/boundary specification. Read only, no ML or training."
+    },
+    {
+      "url": "https://rogersgroup.northwestern.edu/files/2015/ncommsskinfabricwsi.pdf",
+      "finding": "Author combined32-page article/SI inspected: no embedded files; supplementary text matched journal copy on21/21pages. No new original FE input or CAD obtained.",
+      "metadata": "../sources/author_copy_metadata.json"
+    }
+  ],
+  "unresolved": [
+    "ExactS18CAD/junction geometry and finite grip constraints",
+    "Original material implementation including plasticity/reversibility and stress/strain conventions",
+    "S18-specific out-of-plane imperfection modes/amplitudes"
+  ],
+  "scope_limit": "No assertion of exhaustive search or public-file nonexistence; no messages sent to authors."
+}

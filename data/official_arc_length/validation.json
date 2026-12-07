@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "source": "Real COMSOL 6.4 batch solve + Java API export",
+  "arc_points": 168,
+  "reference_points": 92,
+  "compared_points": 92,
+  "normalization": {
+    "displacement_m": 0.035,
+    "load_N": 2000
+  },
+  "rms_normalized_distance": 5.275771264249795e-05,
+  "max_normalized_distance": 0.00011991541048989545,
+  "thresholds": {
+    "rms": 0.01,
+    "max": 0.02,
+    "reference_coverage": 0.9
+  },
+  "snapback": true,
+  "negative_load_branch": true,
+  "reached_35mm": true,
+  "displacement_range_m": [
+    0.0,
+    0.03500615970465234
+  ],
+  "load_range_N": [
+    -385.3730489210609,
+    1938.2817989564767
+  ],
+  "limitations": "Reference is the official model stored global-equation table; polyline agreement is not mesh convergence or independent experimental validation."
+}

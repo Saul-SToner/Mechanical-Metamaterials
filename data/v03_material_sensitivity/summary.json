@@ -1,0 +1,155 @@
+{
+  "stage_order": {
+    "1": "Compression expansion frozen.",
+    "2": "Three fixed-geometry material cases completed and compared without screening.",
+    "3": "Primary article/SI/author copy/BioStudies and bounded short GitHub searches reviewed; no original CAD or FE input obtained in inspected sources."
+  },
+  "cases": [
+    {
+      "name": "MatConstantBulk",
+      "job": "MatConstantBulk",
+      "pid": 508,
+      "solve_started": true,
+      "timeout_s": 300,
+      "returncode": 0,
+      "elapsed_s": 33.93996359999983,
+      "complete": true,
+      "real_solve_success": true,
+      "export_success": true,
+      "reloaded_model_and_exact_mesh_match_verified": true
+    },
+    {
+      "name": "MatConstantNu",
+      "job": "MatConstantNu",
+      "pid": 20348,
+      "solve_started": true,
+      "timeout_s": 300,
+      "returncode": 0,
+      "elapsed_s": 35.16773680000006,
+      "complete": true,
+      "real_solve_success": true,
+      "export_success": true,
+      "reloaded_model_and_exact_mesh_match_verified": true
+    },
+    {
+      "name": "MatLinear",
+      "job": "MatLinear",
+      "pid": 10340,
+      "solve_started": true,
+      "timeout_s": 300,
+      "returncode": 0,
+      "elapsed_s": 32.46079110000005,
+      "complete": true,
+      "real_solve_success": true,
+      "export_success": true,
+      "reloaded_model_and_exact_mesh_match_verified": true
+    }
+  ],
+  "mechanical_batch_elapsed_s": 101.56849149999994,
+  "mesh_readback": "All3models:3972meshvertices,6316triangles,66409DOF; native vertex/connectivity arrays exactly equal. All13states, geometric nonlinearity true.",
+  "comparison": {
+    "common_conditions": "Identical periodic solid geometry,20um mesh, plane stress, common initialnu=.34, same free transverse/shear control and13 loads. Current candidates are not original2015 material identification.",
+    "metrics": {
+      "MatLinear": {
+        "states": 13,
+        "stress_10pct_Pa": 115865.90230601149,
+        "S18_relative_error_10pct": 0.4892089143024583,
+        "relative_L2_curve_difference_0_to10pct": 0.4063938741688785,
+        "last_transverse_strain": 0.02363679369304004,
+        "last_macro_shear": 5.6480021916393276e-05,
+        "max_free_Pyy_Pxy_over_peak_Pxx": 1.027732199958987e-07,
+        "boundary_work_Simpson_J": 1.363007076691348e-06,
+        "raw_native_split_energy_J": 1.36300599219852e-06,
+        "work_vs_raw_native_energy_relative_difference": 7.956625533989126e-07,
+        "max_affine_gradient_error": 2.220446049250313e-16
+      },
+      "MatConstantNu": {
+        "states": 13,
+        "stress_10pct_Pa": 121798.08793015848,
+        "S18_relative_error_10pct": 0.5654545011140517,
+        "relative_L2_curve_difference_0_to10pct": 0.4823238242330682,
+        "last_transverse_strain": 0.023683147423464158,
+        "last_macro_shear": 0.00018332251367019563,
+        "max_free_Pyy_Pxy_over_peak_Pxx": 1.3861894684932337e-06,
+        "boundary_work_Simpson_J": 1.4358165381848708e-06,
+        "raw_native_split_energy_J": 1.4350412428270166e-06,
+        "work_vs_raw_native_energy_relative_difference": 0.0005402599832788901,
+        "max_affine_gradient_error": 2.220446049250313e-16
+      },
+      "MatConstantBulk": {
+        "states": 13,
+        "stress_10pct_Pa": 121799.03558430301,
+        "S18_relative_error_10pct": 0.5654666811857694,
+        "relative_L2_curve_difference_0_to10pct": 0.4822917023197309,
+        "last_transverse_strain": 0.023684326805293608,
+        "last_macro_shear": 0.0001830734562103695,
+        "max_free_Pyy_Pxy_over_peak_Pxx": 1.155137224652187e-06,
+        "boundary_work_Simpson_J": 1.4357830436783896e-06,
+        "raw_native_split_energy_J": 1.4351694021101403e-06,
+        "work_vs_raw_native_energy_relative_difference": 0.00042757431098161547,
+        "max_affine_gradient_error": 2.220446049250313e-16
+      }
+    },
+    "material_effect_at10pct": {
+      "constant_nu_over_linear_minus1": 0.05119871770798978,
+      "constant_bulk_over_linear_minus1": 0.05120689659518329,
+      "constant_bulk_over_constant_nu_minus1": 7.78053383787558e-06
+    },
+    "limits": [
+      "Material sensitivity at this geometry is isolated; comparison with S18 still differs in finite boundaries, exact CAD,3D/imperfections and potentially material implementation.",
+      "Do not interpret matched scalar axial curves as proof of local fields, shear direction, finite-array uniformity or stability.",
+      "This run holds a single fine mesh fixed; it does not add new nonlinear mesh-convergence evidence for every material.",
+      "Raw Ws from constant-nu model is not an independently verified energy potential. Reference graph spacing and uncertainty remain."
+    ],
+    "candidate_tight_energy_check": {
+      "potential_energy_J": 1.4357746395009729e-06,
+      "boundary_work_Simpson_J": 1.4357830436783896e-06,
+      "relative_difference": 5.853409849709834e-06,
+      "note": "Uses actual rectangular domain cellWidth=a,H=2b, not primitive-cell volume; high precision native potential postprocessing only."
+    },
+    "source_argument_ranges": {
+      "constant_nu_evaluated_max_Green_argument": 0.028462371858492472,
+      "constant_nu_table_upper": 0.05125,
+      "constant_bulk_evaluated_max_shear_argument": 0.044933804009785513,
+      "constant_bulk_table_upper": 0.08362926397172746,
+      "note": "Native maximum-coupling evaluations fall comfortably inside the tables; not an independent every-Gauss-point certificate."
+    },
+    "initial_stiffness_distinction": {
+      "S7_initial_lattice_stress_over_linear": 1.0385732825376837,
+      "S7_first_Green_table_slope_over_linear_E": 1.0385732825377998,
+      "note": "Part of the5.12% final material effect is the difference between actual first-segment S7 slope and the0.5..2% regression-based linear approximation. No renormalization or refit used."
+    }
+  },
+  "deformation_comparison": {
+    "MatConstantNu": {
+      "compared_to": "MatLinear",
+      "same_evaluation_coordinates": true,
+      "points": 30854,
+      "max_displacement_difference_m": 4.1784045380953304e-07,
+      "max_difference_over_peak_reference_displacement": 0.0020207021954463233,
+      "RMS_displacement_difference_m": 2.2434078980891314e-07,
+      "max_local_inplane_polar_rotation_difference_deg": 0.035107213169635255,
+      "limits": "Native evaluation points, unweighted RMS, not area-weighted statistics or finite-array evidence."
+    },
+    "MatConstantBulk": {
+      "compared_to": "MatConstantNu",
+      "same_evaluation_coordinates": true,
+      "points": 30854,
+      "max_displacement_difference_m": 4.532062014936927e-09,
+      "max_difference_over_peak_reference_displacement": 2.1887556957938877e-05,
+      "RMS_displacement_difference_m": 2.009528459305686e-09,
+      "max_local_inplane_polar_rotation_difference_deg": 0.004513647671612388,
+      "limits": "Native evaluation points, unweighted RMS, not area-weighted statistics or finite-array evidence."
+    }
+  },
+  "conclusions": [
+    "At fixed periodic geometry, changing the linear approximation to either S7 nonlinear extension increases10% stress by5.12%, rather than reducing the discrepancy.",
+    "The two S7 descriptions differ by only0.000778% in10% axial stress, despite being different multiaxial extensions.",
+    "Same-geometry10% mismatch to S18 remains48.92% for linear and56.55% for both S7 extensions; full-curve relative L2 differences are40.64% and48.23%.",
+    "This is not a before/after worsening of the original22.6% finite-array case; model geometry/boundaries differ and all originals remain retained.",
+    "Current evidence does not support fixing the dominant discrepancy through these material choices or fitted modulus. Further work should target exact CAD/finite grip constraints and3D out-of-plane response; buckling is a hypothesis, not an established cause."
+  ],
+  "source_search": "source_search.json",
+  "stopped_after_frozen_three_cases": true,
+  "no_new_compression_or_ML": true
+}

@@ -1,0 +1,6 @@
+{
+  "clipped_text": [],
+  "backend": "Pythonmatplotlib",
+  "statistical_intervals": "none, deterministic calculations; no statistical band for digitization uncertainty",
+  "visual_review": "FinalPNG inspected: readable labels, no clipping; all3curves retained and near-overlap of S7models explicitly disclosed."
+}

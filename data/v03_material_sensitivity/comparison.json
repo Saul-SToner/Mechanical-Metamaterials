@@ -1,0 +1,73 @@
+{
+  "common_conditions": "Identical periodic solid geometry,20um mesh, plane stress, common initialnu=.34, same free transverse/shear control and13 loads. Current candidates are not original2015 material identification.",
+  "metrics": {
+    "MatLinear": {
+      "states": 13,
+      "stress_10pct_Pa": 115865.90230601149,
+      "S18_relative_error_10pct": 0.4892089143024583,
+      "relative_L2_curve_difference_0_to10pct": 0.4063938741688785,
+      "last_transverse_strain": 0.02363679369304004,
+      "last_macro_shear": 5.6480021916393276e-05,
+      "max_free_Pyy_Pxy_over_peak_Pxx": 1.027732199958987e-07,
+      "boundary_work_Simpson_J": 1.363007076691348e-06,
+      "raw_native_split_energy_J": 1.36300599219852e-06,
+      "work_vs_raw_native_energy_relative_difference": 7.956625533989126e-07,
+      "max_affine_gradient_error": 2.220446049250313e-16
+    },
+    "MatConstantNu": {
+      "states": 13,
+      "stress_10pct_Pa": 121798.08793015848,
+      "S18_relative_error_10pct": 0.5654545011140517,
+      "relative_L2_curve_difference_0_to10pct": 0.4823238242330682,
+      "last_transverse_strain": 0.023683147423464158,
+      "last_macro_shear": 0.00018332251367019563,
+      "max_free_Pyy_Pxy_over_peak_Pxx": 1.3861894684932337e-06,
+      "boundary_work_Simpson_J": 1.4358165381848708e-06,
+      "raw_native_split_energy_J": 1.4350412428270166e-06,
+      "work_vs_raw_native_energy_relative_difference": 0.0005402599832788901,
+      "max_affine_gradient_error": 2.220446049250313e-16
+    },
+    "MatConstantBulk": {
+      "states": 13,
+      "stress_10pct_Pa": 121799.03558430301,
+      "S18_relative_error_10pct": 0.5654666811857694,
+      "relative_L2_curve_difference_0_to10pct": 0.4822917023197309,
+      "last_transverse_strain": 0.023684326805293608,
+      "last_macro_shear": 0.0001830734562103695,
+      "max_free_Pyy_Pxy_over_peak_Pxx": 1.155137224652187e-06,
+      "boundary_work_Simpson_J": 1.4357830436783896e-06,
+      "raw_native_split_energy_J": 1.4351694021101403e-06,
+      "work_vs_raw_native_energy_relative_difference": 0.00042757431098161547,
+      "max_affine_gradient_error": 2.220446049250313e-16
+    }
+  },
+  "material_effect_at10pct": {
+    "constant_nu_over_linear_minus1": 0.05119871770798978,
+    "constant_bulk_over_linear_minus1": 0.05120689659518329,
+    "constant_bulk_over_constant_nu_minus1": 7.78053383787558e-06
+  },
+  "limits": [
+    "Material sensitivity at this geometry is isolated; comparison with S18 still differs in finite boundaries, exact CAD,3D/imperfections and potentially material implementation.",
+    "Do not interpret matched scalar axial curves as proof of local fields, shear direction, finite-array uniformity or stability.",
+    "This run holds a single fine mesh fixed; it does not add new nonlinear mesh-convergence evidence for every material.",
+    "Raw Ws from constant-nu model is not an independently verified energy potential. Reference graph spacing and uncertainty remain."
+  ],
+  "candidate_tight_energy_check": {
+    "potential_energy_J": 1.4357746395009729e-06,
+    "boundary_work_Simpson_J": 1.4357830436783896e-06,
+    "relative_difference": 5.853409849709834e-06,
+    "note": "Uses actual rectangular domain cellWidth=a,H=2b, not primitive-cell volume; high precision native potential postprocessing only."
+  },
+  "source_argument_ranges": {
+    "constant_nu_evaluated_max_Green_argument": 0.028462371858492472,
+    "constant_nu_table_upper": 0.05125,
+    "constant_bulk_evaluated_max_shear_argument": 0.044933804009785513,
+    "constant_bulk_table_upper": 0.08362926397172746,
+    "note": "Native maximum-coupling evaluations fall comfortably inside the tables; not an independent every-Gauss-point certificate."
+  },
+  "initial_stiffness_distinction": {
+    "S7_initial_lattice_stress_over_linear": 1.0385732825376837,
+    "S7_first_Green_table_slope_over_linear_E": 1.0385732825377998,
+    "note": "Part of the5.12% final material effect is the difference between actual first-segment S7 slope and the0.5..2% regression-based linear approximation. No renormalization or refit used."
+  }
+}

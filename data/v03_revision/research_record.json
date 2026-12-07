@@ -1,0 +1,61 @@
+{
+  "previous_files_unchanged": 645,
+  "missing_previous_files": [],
+  "changed_previous_files": [],
+  "nonlinear_cases": 7,
+  "nonlinear_target_ranges_completed": 6,
+  "tensile_extension_partial": "real states retained, ends at0.378125; material table exceeded from saved0.3 point",
+  "tangent_spectrum": "6 modes including a pure imaginary mode, none omitted",
+  "actual_solver_process_wall_s": 1082.2653514000049,
+  "planned_max_s": 2700,
+  "models_reopened_and_research_views_saved": 8,
+  "pdf_pages": [
+    {
+      "page": 1,
+      "characters": 639,
+      "cjk_fonts_embedded": true
+    },
+    {
+      "page": 2,
+      "characters": 837,
+      "cjk_fonts_embedded": true
+    },
+    {
+      "page": 3,
+      "characters": 828,
+      "cjk_fonts_embedded": true
+    },
+    {
+      "page": 4,
+      "characters": 579,
+      "cjk_fonts_embedded": true
+    },
+    {
+      "page": 5,
+      "characters": 588,
+      "cjk_fonts_embedded": true
+    },
+    {
+      "page": 6,
+      "characters": 616,
+      "cjk_fonts_embedded": true
+    },
+    {
+      "page": 7,
+      "characters": 838,
+      "cjk_fonts_embedded": true
+    },
+    {
+      "page": 8,
+      "characters": 543,
+      "cjk_fonts_embedded": true
+    },
+    {
+      "page": 9,
+      "characters": 1335,
+      "cjk_fonts_embedded": true
+    }
+  ],
+  "physical_validation_status": "Stress discrepancy unresolved; transverse kinematics improved; 5pct compressed near-planar corrected4x4 state has out-of-plane tangent instability",
+  "scope": "No target fitting, no surrogate FE, no optimization or topology expansion"
+}

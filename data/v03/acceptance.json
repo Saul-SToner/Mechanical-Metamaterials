@@ -1,0 +1,95 @@
+{
+  "interface_connection": "SUCCESS_COMSOL_6.4_NATIVE_JAVA_BATCH",
+  "saved_model_reload": "SUCCESS_ALL_5",
+  "real_solver": "SUCCESS_4_NONLINEAR_PLUS_1_TANGENT_EIGEN",
+  "numerical_verification": {
+    "FiniteComp3DImperfect": {
+      "states": 6,
+      "max_relative_force_imbalance": 7.726514537284313e-10,
+      "external_work_trapezoid_J": 1.0640506806012037e-07,
+      "final_stored_energy_J": 1.0645940126042585e-07,
+      "relative_work_energy_difference": 0.0005103654506994904,
+      "scope": "Reaction sum and work-energy consistency, not literature agreement"
+    },
+    "FiniteComp6x6": {
+      "states": 6,
+      "max_relative_force_imbalance": 2.953238863473829e-11,
+      "external_work_trapezoid_J": 2.1347056272353564e-06,
+      "final_stored_energy_J": 2.135351158582918e-06,
+      "relative_work_energy_difference": 0.00030230688051791077,
+      "scope": "Reaction sum and work-energy consistency, not literature agreement"
+    },
+    "TensileGripFree": {
+      "states": 11,
+      "max_relative_force_imbalance": 1.4781961606989807e-08,
+      "external_work_trapezoid_J": 3.312051406155409e-05,
+      "final_stored_energy_J": 3.312600607048946e-05,
+      "relative_work_energy_difference": 0.00016579146075401674,
+      "scope": "Reaction sum and work-energy consistency, not literature agreement"
+    },
+    "TensileS7Nonlinear": {
+      "states": 11,
+      "max_relative_force_imbalance": 6.05236694281773e-06,
+      "external_work_trapezoid_J": 3.536081150459555e-05,
+      "final_stored_energy_J": 3.535350793100457e-05,
+      "relative_work_energy_difference": 0.0002065869561016509,
+      "scope": "Reaction sum and work-energy consistency, not literature agreement"
+    }
+  },
+  "literature_agreement": "NOT_VALIDATED",
+  "budget_actual_solver_process_wall_s": 468.1188761000003,
+  "budget_max_s": 1800,
+  "jobs": [
+    {
+      "name": "FiniteComp6x6",
+      "job": "C_SIZE",
+      "pid": 3668,
+      "solve_started": true,
+      "timeout_s": 480,
+      "returncode": 0,
+      "elapsed_s": 83.54901410000002,
+      "complete": true
+    },
+    {
+      "name": "ImperfectSolve",
+      "job": "C_IMPERF",
+      "pid": 35336,
+      "solve_started": true,
+      "timeout_s": 480,
+      "returncode": 0,
+      "elapsed_s": 53.041200100000424,
+      "complete": true
+    },
+    {
+      "name": "TangentEigen",
+      "job": "E_TANGENT",
+      "pid": 7796,
+      "solve_started": true,
+      "timeout_s": 480,
+      "returncode": 0,
+      "elapsed_s": 25.108560199999374,
+      "complete": true
+    },
+    {
+      "name": "TensileGripFree",
+      "job": "T_GRIP",
+      "pid": 36724,
+      "solve_started": true,
+      "timeout_s": 480,
+      "returncode": 0,
+      "elapsed_s": 130.26233580000007,
+      "complete": true
+    },
+    {
+      "name": "TensileS7Nonlinear",
+      "job": "T_MATERIAL",
+      "pid": 17680,
+      "solve_started": true,
+      "timeout_s": 480,
+      "returncode": 0,
+      "elapsed_s": 176.1577659000004,
+      "complete": true
+    }
+  ],
+  "no_further_solver_cases_authorized_by_frozen_scope": true
+}

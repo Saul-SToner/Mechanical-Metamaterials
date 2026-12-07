@@ -1,0 +1,6 @@
+{
+  "clipped_text": [],
+  "source": "Native COMSOL results only",
+  "statistical_intervals": "none; deterministic models",
+  "visual_review": "FinalPNG inspected: labels readable,no clipping; sparse modal samples are categorical unconnected points, no invented threshold; all32modes retained in source CSV."
+}

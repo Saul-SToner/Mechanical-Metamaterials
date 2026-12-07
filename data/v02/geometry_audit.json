@@ -1,0 +1,27 @@
+{
+  "R_m": 0.0004,
+  "w_m": 6e-05,
+  "t_m": 5.5e-05,
+  "theta_deg": 180,
+  "a_m": 0.0016,
+  "a1_m": [
+    0.0016,
+    0
+  ],
+  "a2_m": [
+    0.0008,
+    0.0013856406460551018
+  ],
+  "horseshoe_length_m": 0.0025132741228718345,
+  "span_m": 0.0016,
+  "centerline_endpoint_error_m": 0.0,
+  "arc_join_position_error_m": 0,
+  "arc_join_tangent_mismatch_rad": 0,
+  "node_connectivity": "six incident nearest-neighbor horseshoes, repeated chirality; exact annular-sector union in COMSOL",
+  "nonincident_centerline_sample_min_m": 0.0005856406460551014,
+  "reference_strip_clearance_lower_bound_m": 0.0005060056919701651,
+  "sampling_spacing_max_m": 9.817477042468103e-06,
+  "interference_screen_pass": true,
+  "period_translation_definition_error_m": 0,
+  "limitations": "Distance bound checks nonincident initial ligaments; shared-junction overlap is intentional. Not a deformed self-contact test and not a CAD topology proof. Actual CAD domain count and periodic residual are reported separately."
+}

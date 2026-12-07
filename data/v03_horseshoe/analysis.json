@@ -1,0 +1,183 @@
+{
+  "source": "Real COMSOL 6.4 native Java/batch solves",
+  "literature": "Ma et al. 2016 DOI 10.1016/j.jmps.2016.02.012, Fig3a FEA symbols",
+  "cases": {
+    "Horse15": {
+      "states": 32,
+      "last_strain": 0.7000000000000001,
+      "completed_70pct": true,
+      "initial_normalized_slope_from_0_to_0_1pct": 0.002380738933661407,
+      "small_strain_curved_beam_normalized_modulus": 0.002382856290833118,
+      "initial_slope_relative_difference": -0.0008885794665235425,
+      "analytical_basis": "Castigliano: C=pi*R^3/(E*I)+pi*R/(E*A) for two semicircles, I=t*w^3/12. E_eff/E=L/(E*A*C)=wbar^2/[3*pi*(1+wbar^2/12)]. Neglects shear deformation and initial-curvature corrections. Not a substitute FE solution.",
+      "axial_force_imbalance_max_relative": 2.0865212416264878e-07,
+      "transverse_reaction_over_axial_max": 1.8726169009253157e-06,
+      "end_normalized_stress": 0.09352762338397208,
+      "end_energy_J_RAW_spatial_integral": 0.00013476008973376707,
+      "end_reference_strain_energy_J": 0.00012501832111631308,
+      "reference_energy_method": "Native intAll uses frame=spatial. Integrate solid.Ws/det(F_2D) times initial thickness to recover reference-area integral. No new mechanical solve.",
+      "work_energy_relative_difference_raw_spatial_trapezoid": -0.06722827432639722,
+      "work_reference_energy_difference_trapezoid": 0.005455843035580443,
+      "work_reference_energy_difference_simpson": 0.00013289346202105534,
+      "work_reference_energy_difference_cubic_spline": 4.350852961021445e-06
+    },
+    "Horse20Engineering": {
+      "states": 32,
+      "last_strain": 0.7000000000000001,
+      "completed_70pct": true,
+      "initial_normalized_slope_from_0_to_0_1pct": 0.004219672588942158,
+      "small_strain_curved_beam_normalized_modulus": 0.004230031710083597,
+      "initial_slope_relative_difference": -0.0024489464503884006,
+      "analytical_basis": "Castigliano: C=pi*R^3/(E*I)+pi*R/(E*A) for two semicircles, I=t*w^3/12. E_eff/E=L/(E*A*C)=wbar^2/[3*pi*(1+wbar^2/12)]. Neglects shear deformation and initial-curvature corrections. Not a substitute FE solution.",
+      "axial_force_imbalance_max_relative": 6.138219694263697e-06,
+      "transverse_reaction_over_axial_max": 6.409728789889906e-05,
+      "end_normalized_stress": 0.07942319969657415,
+      "RMS_absolute_normalized_difference_10_to_70pct": 0.000821381010161869,
+      "RMS_relative_difference_10_to_70pct": 0.03769707706355527,
+      "comparison_at_loads": {
+        "0.1": {
+          "COMSOL": 0.00045899090565673195,
+          "published_FEA": 0.0004767583932503521,
+          "relative_difference": -0.0372672780283706
+        },
+        "0.3": {
+          "COMSOL": 0.0018332247938262951,
+          "published_FEA": 0.001891259864452619,
+          "relative_difference": -0.030685931487855478
+        },
+        "0.5": {
+          "COMSOL": 0.006490130085966441,
+          "published_FEA": 0.0064834939027853455,
+          "relative_difference": 0.0010235504622351232
+        },
+        "0.6": {
+          "COMSOL": 0.02649174519019073,
+          "published_FEA": 0.02507696730500266,
+          "relative_difference": 0.05641742352576373
+        },
+        "0.7": {
+          "COMSOL": 0.07942319969657408,
+          "published_FEA": 0.07635366510453506,
+          "relative_difference": 0.04020153568052742
+        }
+      },
+      "end_energy_J_RAW_spatial_integral": 0.00018371371936004184,
+      "end_reference_strain_energy_J": 0.00016795322195307672,
+      "reference_energy_method": "Native intAll uses frame=spatial. Integrate solid.Ws/det(F_2D) times initial thickness to recover reference-area integral. No new mechanical solve.",
+      "work_energy_relative_difference_raw_spatial_trapezoid": -0.07530136174461766,
+      "work_reference_energy_difference_trapezoid": 0.011471075967352862,
+      "work_reference_energy_difference_simpson": 0.007416175829501714,
+      "work_reference_energy_difference_cubic_spline": 0.007423834006733188,
+      "constitutive_caution": "Tensile uniaxial branch is converted exactly; compression uses COMSOL default symmetric tensile-only extension. General multiaxial finite-strain material validity is unverified. Remaining ~0.74% energy mismatch is retained, not assumed to be quadrature error."
+    },
+    "Horse20Fine": {
+      "states": 32,
+      "last_strain": 0.7000000000000001,
+      "completed_70pct": true,
+      "initial_normalized_slope_from_0_to_0_1pct": 0.004220181379618013,
+      "small_strain_curved_beam_normalized_modulus": 0.004230031710083597,
+      "initial_slope_relative_difference": -0.0023286658684148476,
+      "analytical_basis": "Castigliano: C=pi*R^3/(E*I)+pi*R/(E*A) for two semicircles, I=t*w^3/12. E_eff/E=L/(E*A*C)=wbar^2/[3*pi*(1+wbar^2/12)]. Neglects shear deformation and initial-curvature corrections. Not a substitute FE solution.",
+      "axial_force_imbalance_max_relative": 2.1142352007759415e-08,
+      "transverse_reaction_over_axial_max": 2.9067601762432355e-06,
+      "end_normalized_stress": 0.09643457426906894,
+      "RMS_absolute_normalized_difference_10_to_70pct": 0.004878505347570654,
+      "RMS_relative_difference_10_to_70pct": 0.11717553508790993,
+      "comparison_at_loads": {
+        "0.1": {
+          "COMSOL": 0.0004646479943378169,
+          "published_FEA": 0.0004767583932503521,
+          "relative_difference": -0.025401543179913832
+        },
+        "0.3": {
+          "COMSOL": 0.0019059872470767385,
+          "published_FEA": 0.001891259864452619,
+          "relative_difference": 0.007787075113753206
+        },
+        "0.5": {
+          "COMSOL": 0.0069971582509602,
+          "published_FEA": 0.0064834939027853455,
+          "relative_difference": 0.07922647200364952
+        },
+        "0.6": {
+          "COMSOL": 0.03014161481218179,
+          "published_FEA": 0.02507696730500266,
+          "relative_difference": 0.20196411494179256
+        },
+        "0.7": {
+          "COMSOL": 0.09643457426906886,
+          "published_FEA": 0.07635366510453506,
+          "relative_difference": 0.26299862799043394
+        }
+      },
+      "end_energy_J_RAW_spatial_integral": 0.00021243347686516817,
+      "end_reference_strain_energy_J": 0.0001952195647481359,
+      "reference_energy_method": "Native intAll uses frame=spatial. Integrate solid.Ws/det(F_2D) times initial thickness to recover reference-area integral. No new mechanical solve.",
+      "work_energy_relative_difference_raw_spatial_trapezoid": -0.0768086435606995,
+      "work_reference_energy_difference_trapezoid": 0.004595773550120308,
+      "work_reference_energy_difference_simpson": 5.3872150114209205e-06,
+      "work_reference_energy_difference_cubic_spline": 7.506699955195373e-06
+    },
+    "Horse20": {
+      "states": 32,
+      "last_strain": 0.7000000000000001,
+      "completed_70pct": true,
+      "initial_normalized_slope_from_0_to_0_1pct": 0.0042210811668971495,
+      "small_strain_curved_beam_normalized_modulus": 0.004230031710083597,
+      "initial_slope_relative_difference": -0.002115951794193771,
+      "analytical_basis": "Castigliano: C=pi*R^3/(E*I)+pi*R/(E*A) for two semicircles, I=t*w^3/12. E_eff/E=L/(E*A*C)=wbar^2/[3*pi*(1+wbar^2/12)]. Neglects shear deformation and initial-curvature corrections. Not a substitute FE solution.",
+      "axial_force_imbalance_max_relative": 2.0373432788145137e-07,
+      "transverse_reaction_over_axial_max": 6.186282113249018e-06,
+      "end_normalized_stress": 0.0969704421299377,
+      "RMS_absolute_normalized_difference_10_to_70pct": 0.005045882782229081,
+      "RMS_relative_difference_10_to_70pct": 0.12134444379151603,
+      "comparison_at_loads": {
+        "0.1": {
+          "COMSOL": 0.0004647615695314993,
+          "published_FEA": 0.0004767583932503521,
+          "relative_difference": -0.025163319385030913
+        },
+        "0.3": {
+          "COMSOL": 0.0019067886637299278,
+          "published_FEA": 0.001891259864452619,
+          "relative_difference": 0.008210822621038005
+        },
+        "0.5": {
+          "COMSOL": 0.007010914110434999,
+          "published_FEA": 0.0064834939027853455,
+          "relative_difference": 0.08134814585436256
+        },
+        "0.6": {
+          "COMSOL": 0.030379880066892982,
+          "published_FEA": 0.02507696730500266,
+          "relative_difference": 0.21146547337215016
+        },
+        "0.7": {
+          "COMSOL": 0.09697044212993762,
+          "published_FEA": 0.07635366510453506,
+          "relative_difference": 0.27001686162905636
+        }
+      },
+      "end_energy_J_RAW_spatial_integral": 0.00021340164007353836,
+      "end_reference_strain_energy_J": 0.0001963429946984804,
+      "reference_energy_method": "Native intAll uses frame=spatial. Integrate solid.Ws/det(F_2D) times initial thickness to recover reference-area integral. No new mechanical solve.",
+      "work_energy_relative_difference_raw_spatial_trapezoid": -0.0757192976672989,
+      "work_reference_energy_difference_trapezoid": 0.004583932668553281,
+      "work_reference_energy_difference_simpson": 7.050085299109554e-06,
+      "work_reference_energy_difference_cubic_spline": 7.392078330559215e-06
+    }
+  },
+  "definition": "Normalized nominal stress = total axial reaction / (initial beam width * initial thickness * Es). Applied strain is endpoint displacement / initial span 4R.",
+  "support_caveat": "Continuum point pins allow rotation but create local stress singularities; global reaction convergence is assessed. No maximum-strain verification is claimed.",
+  "stability": "2D in-plane response only; no 3D stability claim.",
+  "mesh": {
+    "hmax_um": [
+      26.666666666666668,
+      13.333333333333334
+    ],
+    "max_global_curve_relative_change": 0.007842863572422365,
+    "change_at_70pct": -0.005526094850126673,
+    "limited_to": "two meshes; global reaction only; point support stress does not converge"
+  },
+  "previous_files_unchanged": 1068
+}

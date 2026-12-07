@@ -1,0 +1,90 @@
+{
+  "source": "Ma2016 original PDF, page10 Fig8a red filled-square FEA markers explicitly labelled Horizontal; no theory line used.",
+  "marker_count": 29,
+  "x_tick_drawing_indices": [
+    11,
+    13,
+    15,
+    17,
+    19
+  ],
+  "y_tick_drawing_indices": [
+    21,
+    23,
+    25,
+    27,
+    29,
+    31
+  ],
+  "x_fit": [
+    207.0163192749023,
+    93.49987945556644
+  ],
+  "y_fit": [
+    -23698.529052734346,
+    195.09178670247383
+  ],
+  "graphical_uncertainty_estimate": {
+    "coordinate_pt": 0.1,
+    "strain": 0.0004830537048975711,
+    "normalized_stress": 4.2196711777966645e-06,
+    "note": "Placement/calibration estimate, not a statistical interval or experimental error bar. Does not include unknown original plotting errors."
+  },
+  "point_comparison": [
+    {
+      "strain": 0.1,
+      "COMSOL": 1.9962222836495844e-05,
+      "Fig8_horizontal": 2.0428927091502524e-05,
+      "Fig6": 2.279475695273847e-05,
+      "COMSOL_over_Fig8_minus1": -0.022845265094749267,
+      "Fig6_over_Fig8_minus1": 0.11580783712425213,
+      "absolute_COMSOL_minus_Fig8": -4.667042550066797e-07
+    },
+    {
+      "strain": 0.2,
+      "COMSOL": 4.542038994365338e-05,
+      "Fig8_horizontal": 4.69679489505679e-05,
+      "Fig6": 5.4265782086949655e-05,
+      "COMSOL_over_Fig8_minus1": -0.03294925670574356,
+      "Fig6_over_Fig8_minus1": 0.1553790041813934,
+      "absolute_COMSOL_minus_Fig8": -1.5475590069145194e-06
+    },
+    {
+      "strain": 0.3,
+      "COMSOL": 8.174652939206813e-05,
+      "Fig8_horizontal": 8.29148355104187e-05,
+      "Fig6": 9.623701903508966e-05,
+      "COMSOL_over_Fig8_minus1": -0.014090435217757435,
+      "Fig6_over_Fig8_minus1": 0.16067309839862065,
+      "absolute_COMSOL_minus_Fig8": -1.1683061183505707e-06
+    },
+    {
+      "strain": 0.4,
+      "COMSOL": 0.0001443766273066188,
+      "Fig8_horizontal": 0.00014682280746606782,
+      "Fig6": 0.00017650497636339578,
+      "COMSOL_over_Fig8_minus1": -0.016660764098345937,
+      "Fig6_over_Fig8_minus1": 0.2021632020909816,
+      "absolute_COMSOL_minus_Fig8": -2.446180159449015e-06
+    }
+  ],
+  "relative_L2_COMSOL_vs_Fig8_10_to_40pct": 0.016884790772683664,
+  "paper_model_facts": [
+    "Section4.1 states a periodic triangular representative cell, vanishing vertical and shear load, and common tangent-angle compatibility at junctions (Eq20).",
+    "Nominal lattice stress is boundary reaction divided by initial gross boundary cross-section; Eq21 defines engineering strain from horizontal span.",
+    "Section3 states Timoshenko beam FEA. This is a2016 benchmark, not the2015 S18 solid/shell model.",
+    "Fig8 explicitly distinguishes horizontal and vertical loading; Fig6 caption gives geometry but does not separately label direction. Do not infer an exact Fig6 input file from the caption."
+  ],
+  "comparison_to_current_model": [
+    "Horizontal endpoint strain, common periodic section rotation and free transverse/shear response follow the stated ideal periodic model in broad form; no explicit evidence currently justifies replacing joints with hinges or imposing zero shear strain.",
+    "Current beam branch along x sets Fyx=0 as orientation gauge. Free gamma is not an imposed zero-shear-strain condition.",
+    "Finite-sized FE boundary implementation, section evolution and detailed original solver configuration are not supplied in the inspected figure captions and equations. Exact equality remains unverified."
+  ],
+  "interpretation": [
+    "The1..3% values are graphical point estimates, and their absolute differences are below the stated0.1pt stress-reading estimate at these four strains.",
+    "Prior15.9% curve discrepancy is specific to extracted Fig6, not a universal error estimate against all2016 results.",
+    "Fig6 and Fig8 extracted references disagree; retain both. No correction, rescaling, origin subtraction or preferred-reference fitting was applied.",
+    "The source of the difference between figures is unresolved. Do not call it a paper error, material effect or boundary effect without further evidence.",
+    "No new mechanical solve: read-only postprocessing is sufficient for this finding. No2015 S18 or compression conclusion is changed."
+  ]
+}

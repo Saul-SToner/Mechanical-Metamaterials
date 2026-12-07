@@ -1,0 +1,73 @@
+{
+  "paper": "Ma et al2016,JMPS90:179-202,doi10.1016/j.jmps.2016.02.012",
+  "figure": "6(a),PDFpage8,blue filled-square FEA markers",
+  "source": "../../v03_horseshoe/sources/Ma2016.pdf",
+  "w_over_R": 0.15,
+  "arc_angle_deg": 180,
+  "x_calibration": [
+    199.44652175903317,
+    104.70472793579098
+  ],
+  "y_calibration": [
+    -21243.976048060827,
+    455.58622196742465
+  ],
+  "x_major_tick_data": [
+    [
+      0.0,
+      104.70373916625977
+    ],
+    [
+      0.2,
+      144.5949478149414
+    ],
+    [
+      0.4,
+      184.48351287841797
+    ],
+    [
+      0.6,
+      224.37349700927734
+    ],
+    [
+      0.8,
+      264.260986328125
+    ]
+  ],
+  "y_major_tick_data": [
+    [
+      0.0,
+      455.5860290527344
+    ],
+    [
+      0.001,
+      434.3424987792969
+    ],
+    [
+      0.002,
+      413.0987548828125
+    ],
+    [
+      0.003,
+      391.85401916503906
+    ],
+    [
+      0.004,
+      370.61000061035156
+    ],
+    [
+      0.005,
+      349.3657531738281
+    ],
+    [
+      0.006,
+      328.1230010986328
+    ]
+  ],
+  "marker_count": 40,
+  "estimated_graphical_coordinate_uncertainty_pt": 0.1,
+  "estimated_normalized_stress_uncertainty": 4.707216755176492e-06,
+  "estimated_strain_uncertainty": 0.0005013875354558339,
+  "uncertainty_note": "Graphical calibration/marker placement estimate, not a statistical confidence interval. No origin shift/subtraction or curve fitting to COMSOL. The near-origin graphic offset is retained.",
+  "last_marker_exclusion": "Partly clipped80%edge marker excluded; comparisons limited to10..40%."
+}

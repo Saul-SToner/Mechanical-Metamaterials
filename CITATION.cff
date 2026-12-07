@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please discuss citation and sharing with the repository owner before reusing this private research snapshot."
+title: "Mechanical-Metamaterials"
+type: software
+version: 0.1.0
+date-released: 2026-12-07
+authors:
+  - name: "Mechanical-Metamaterials contributors"
+repository-code: "https://github.com/Saul-SToner/Mechanical-Metamaterials"
+abstract: "Computational research on nonlinear curved-beam lattice mechanics, local rotation and buckling stability."

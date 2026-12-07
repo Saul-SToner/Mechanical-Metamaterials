@@ -1,0 +1,9 @@
+{
+  "exact_piecewise_input_path_work_J": 6.042381408210257e-05,
+  "reaction_work_trapezoid_J": 6.042425323791364e-05,
+  "native_Ws_J": 5.878803068192829e-05,
+  "homogeneous_split_prediction_J": 5.878004411650652e-05,
+  "native_Ws_relative_difference_from_path_work": -0.02707183293579607,
+  "native_Ws_relative_difference_from_split_prediction": 0.0001358720555899584,
+  "basis": "Actual native energy equations are preserved in logs/CouponEnergyEquations_stdout.txt; no new FE model or constitutive fitting."
+}

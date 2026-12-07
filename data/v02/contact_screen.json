@@ -1,0 +1,28 @@
+{
+  "FiniteComp2D": {
+    "geometry": "finite array, actual COMSOL last-step centerline interpolations",
+    "valid_probe_points": 3018,
+    "sampled_links": 60,
+    "initial_nonincident_min_sampled_centerline_distance_m": 0.000585640646055101,
+    "deformed_nonincident_min_sampled_centerline_distance_m": 0.0004772081381802988,
+    "max_consecutive_sample_spacing_m": 3.927714996039683e-05,
+    "assumed_conservative_strip_width_m": 6.6e-05,
+    "estimated_clearance_lower_m": 0.00033265383825950513,
+    "nonincident_interference_screen_pass": true,
+    "limitations": "Sample-based warning screen, not surface contact validation. Width inflation is an assumption. Shared-junction ligaments, within-ligament self-contact, unsampled intervals and periodic images are not certified."
+  },
+  "FiniteComp3D": {
+    "geometry": "finite array, actual COMSOL last-step centerline interpolations",
+    "valid_probe_points": 657,
+    "sampled_links": 15,
+    "initial_nonincident_min_sampled_centerline_distance_m": 0.0005856406460551017,
+    "deformed_nonincident_min_sampled_centerline_distance_m": 0.00042597315933096857,
+    "max_consecutive_sample_spacing_m": 3.9270422916570364e-05,
+    "assumed_conservative_strip_width_m": 6.6e-05,
+    "estimated_clearance_lower_m": 0.0002814323134978278,
+    "nonincident_interference_screen_pass": true,
+    "limitations": "Sample-based warning screen, not surface contact validation. Width inflation is an assumption. Shared-junction ligaments, within-ligament self-contact, unsampled intervals and periodic images are not certified.",
+    "max_abs_field_w_m": 6.810340041401276e-08,
+    "max_abs_midplane_probe_w_m": 5.492569533096452e-08
+  }
+}

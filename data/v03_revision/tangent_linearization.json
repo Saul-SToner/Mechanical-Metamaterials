@@ -1,0 +1,94 @@
+{
+  "reference": "saved C_S7_Tangent.mph/dmodel.xml",
+  "stored_reference_solution": "sol1, last state, strain -0.05",
+  "settings": [
+    {
+      "T": "30",
+      "value": "on",
+      "name": "p:geometricNonlinearity"
+    },
+    {
+      "T": "30",
+      "value": "on",
+      "name": "p:geometricNonlinearity"
+    },
+    {
+      "T": "30",
+      "value": "on",
+      "name": "p:uselinpsol"
+    },
+    {
+      "T": "30",
+      "value": "sol",
+      "name": "p:linpmethod"
+    },
+    {
+      "T": "30",
+      "value": "current",
+      "name": "p:linpsol",
+      "Reference": "/sol/sol1",
+      "ReferenceContainerList": "/sol",
+      "CompositeIndex": "1"
+    },
+    {
+      "T": "30",
+      "value": "current",
+      "name": "p:linpsoluse",
+      "Reference": "/sol/sol1",
+      "ReferenceContainerList": "/sol",
+      "CompositeIndex": "1"
+    },
+    {
+      "T": "30",
+      "value": "last",
+      "name": "p:linpsolnum",
+      "CompositeIndex": "0"
+    },
+    {
+      "T": "30",
+      "value": "zero",
+      "name": "p:linpsol",
+      "ReferenceContainerList": "/sol",
+      "CompositeIndex": "0"
+    },
+    {
+      "T": "30",
+      "value": "current",
+      "name": "p:linpsoluse",
+      "ReferenceContainerList": "/sol",
+      "CompositeIndex": "0"
+    },
+    {
+      "T": "30",
+      "value": "1",
+      "name": "p:linpsolnum",
+      "CompositeIndex": "1"
+    },
+    {
+      "T": "30",
+      "value": "sol",
+      "name": "p:linpmethod"
+    },
+    {
+      "T": "30",
+      "value": "zero",
+      "name": "p:linpsol",
+      "Reference": "/sol/sol1",
+      "ReferenceContainerList": "/sol",
+      "CompositeIndex": "1"
+    },
+    {
+      "T": "30",
+      "value": "current",
+      "name": "p:linpsoluse",
+      "ReferenceContainerList": "/sol",
+      "CompositeIndex": "0"
+    },
+    {
+      "T": "30",
+      "value": "last",
+      "name": "p:linpsolnum",
+      "CompositeIndex": "0"
+    }
+  ]
+}

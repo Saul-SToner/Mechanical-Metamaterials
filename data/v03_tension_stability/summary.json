@@ -1,0 +1,238 @@
+{
+  "cases": [
+    {
+      "name": "ModesClamped0",
+      "job": "ModesClamped0",
+      "pid": 31352,
+      "solve_started": true,
+      "timeout_s": 180,
+      "returncode": 0,
+      "elapsed_s": 24.740696299999854,
+      "complete": true,
+      "real_solve_success": true,
+      "reloaded_and_source_verified": true
+    },
+    {
+      "name": "ModesClamped10",
+      "job": "ModesClamped10",
+      "pid": 7320,
+      "solve_started": true,
+      "timeout_s": 180,
+      "returncode": 0,
+      "elapsed_s": 26.163315499999953,
+      "complete": true,
+      "real_solve_success": true,
+      "reloaded_and_source_verified": true
+    },
+    {
+      "name": "ModesClamped2",
+      "job": "ModesClamped2",
+      "pid": 24952,
+      "solve_started": true,
+      "timeout_s": 180,
+      "returncode": 0,
+      "elapsed_s": 24.498509300000023,
+      "complete": true,
+      "real_solve_success": true,
+      "reloaded_and_source_verified": true
+    },
+    {
+      "name": "ModesFree10",
+      "job": "ModesFree10",
+      "pid": 5008,
+      "solve_started": true,
+      "timeout_s": 180,
+      "returncode": 0,
+      "elapsed_s": 24.89695359999996,
+      "complete": true,
+      "real_solve_success": true,
+      "reloaded_and_source_verified": true
+    },
+    {
+      "name": "Tension3DClamped",
+      "job": "Tension3DClamped",
+      "pid": 27344,
+      "solve_started": true,
+      "timeout_s": 300,
+      "returncode": 0,
+      "elapsed_s": 39.55389370000012,
+      "complete": true,
+      "real_solve_success": true,
+      "reloaded_and_source_verified": true
+    },
+    {
+      "name": "Tension3DFreeTransverse",
+      "job": "Tension3DFreeTransverse",
+      "pid": 9444,
+      "solve_started": true,
+      "timeout_s": 300,
+      "returncode": 0,
+      "elapsed_s": 44.50561020000032,
+      "complete": true,
+      "real_solve_success": true,
+      "reloaded_and_source_verified": true
+    }
+  ],
+  "mechanical_jobs": 6,
+  "successful_real_solves": 6,
+  "mechanical_batch_elapsed_s": 184.35897860000023,
+  "analysis": {
+    "source": "Real COMSOL6.4, existing2x2finite3Dclipped geometry,40um mesh; linear Green-strain elastic E5.5286GPa,nu.34.",
+    "preloads": {
+      "Tension3DClamped": {
+        "states": [
+          0.0,
+          0.02,
+          0.05,
+          0.1
+        ],
+        "stress_10pct_Pa": 47930.722017176886,
+        "last_raw_max_abs_w_m": 1.458579927653659e-07,
+        "max_force_imbalance_over_peak": 7.897159263504721e-09,
+        "coarse_boundary_work_Simpson_J": 1.101601678763195e-06,
+        "final_reference_energy_J": 1.0999921979789029e-06,
+        "coarse_work_energy_relative_difference": 0.0014631747272839668,
+        "max_reference_mean_stress_vs_reaction_difference_over_peak": 0.004231564734362829,
+        "raw_w_limit": "Includes thickness contraction and mesh-asymmetry effects; not identified as a buckling amplitude."
+      },
+      "Tension3DFreeTransverse": {
+        "states": [
+          0.0,
+          0.02,
+          0.05,
+          0.1
+        ],
+        "stress_10pct_Pa": 44328.37544117991,
+        "last_raw_max_abs_w_m": 1.4277583085811267e-07,
+        "max_force_imbalance_over_peak": 1.1456956343677392e-10,
+        "coarse_boundary_work_Simpson_J": 1.0125250071544575e-06,
+        "final_reference_energy_J": 1.0112063742686096e-06,
+        "coarse_work_energy_relative_difference": 0.0013040195546647482,
+        "max_reference_mean_stress_vs_reaction_difference_over_peak": 0.0011902671934345477,
+        "raw_w_limit": "Includes thickness contraction and mesh-asymmetry effects; not identified as a buckling amplitude."
+      }
+    },
+    "modes": {
+      "ModesClamped0": {
+        "mode_count": 8,
+        "strain": 0.0,
+        "min_real_frequency_Hz": 1549.2158990983019,
+        "max_imag_frequency_Hz": 0.0,
+        "negative_squared_frequency_modes_detected": 0,
+        "min_real_squared_angular_frequency_per_s2": 94750961.87155373,
+        "lowest_frequency_outofplane_L2_fraction": 0.999913183444296,
+        "lowest_sampled_outofplane_dominated_frequency_Hz": 1549.2158990983019,
+        "outofplane_dominated_classification": "Volume displacement L2 fraction >0.9; all returned modes retained."
+      },
+      "ModesClamped2": {
+        "mode_count": 8,
+        "strain": 0.02,
+        "min_real_frequency_Hz": 1579.3084471573202,
+        "max_imag_frequency_Hz": 0.0,
+        "negative_squared_frequency_modes_detected": 0,
+        "min_real_squared_angular_frequency_per_s2": 98467668.12622352,
+        "lowest_frequency_outofplane_L2_fraction": 0.9999126182128183,
+        "lowest_sampled_outofplane_dominated_frequency_Hz": 1579.3084471573202,
+        "outofplane_dominated_classification": "Volume displacement L2 fraction >0.9; all returned modes retained."
+      },
+      "ModesClamped10": {
+        "mode_count": 8,
+        "strain": 0.1,
+        "min_real_frequency_Hz": 1696.167737547984,
+        "max_imag_frequency_Hz": 0.0,
+        "negative_squared_frequency_modes_detected": 0,
+        "min_real_squared_angular_frequency_per_s2": 113578815.03060047,
+        "lowest_frequency_outofplane_L2_fraction": 0.9999093955554875,
+        "lowest_sampled_outofplane_dominated_frequency_Hz": 1696.167737547984,
+        "outofplane_dominated_classification": "Volume displacement L2 fraction >0.9; all returned modes retained."
+      },
+      "ModesFree10": {
+        "mode_count": 8,
+        "strain": 0.1,
+        "min_real_frequency_Hz": 1519.4687945285905,
+        "max_imag_frequency_Hz": 0.0,
+        "negative_squared_frequency_modes_detected": 0,
+        "min_real_squared_angular_frequency_per_s2": 91147194.87273836,
+        "lowest_frequency_outofplane_L2_fraction": 0.00028749466458413654,
+        "lowest_sampled_outofplane_dominated_frequency_Hz": 1689.4748249386978,
+        "outofplane_dominated_classification": "Volume displacement L2 fraction >0.9; all returned modes retained."
+      }
+    },
+    "boundary_effect_at10pct": -0.07515736096581238,
+    "limits": [
+      "Only2x2array, one mesh, no intentional imperfection, no contact or postbuckling path study. Not the S18 finite10x6model.",
+      "Eight eigenfrequencies closest to zero are sampled per state. This is not an exhaustive spectrum or proof of stability over the whole0..10%interval.",
+      "No critical strain can be assigned if no sign change was observed; no interpolation or extrapolation to a fictitious threshold.",
+      "Boundary sensitivity is specific to this small-array geometry. A lower small-array stress is not evidence of improved S18 reproduction.",
+      "Coarse four-point work quadrature and one-mesh stress mismatch limit quantitative accuracy."
+    ],
+    "midplane_cut_maximum_w_m": {
+      "Tension3DClamped": [
+        0.0,
+        2.307871253639552e-08,
+        5.8047057697164707e-08,
+        1.1635017155704974e-07
+      ],
+      "Tension3DFreeTransverse": [
+        0.0,
+        2.377534291760118e-08,
+        5.960035137871576e-08,
+        1.1952644978561268e-07
+      ]
+    },
+    "midplane_limit": "Maximum on cut plane at initial mid-thickness, not a converged buckling amplitude. Native Eval was unsupported for CutPlane; read-only MaxSurface re-evaluation succeeded without re-solving."
+  },
+  "normalized_2D_3D_comparison": {
+    "comparison": [
+      {
+        "strain": 0.0,
+        "old_2D_nominal_stress_over_E": 0.0,
+        "new_3D_nominal_stress_over_E": 0.0,
+        "relative_difference": null
+      },
+      {
+        "strain": 0.02,
+        "old_2D_nominal_stress_over_E": 1.50525405301527e-06,
+        "new_3D_nominal_stress_over_E": 1.5069222301649055e-06,
+        "relative_difference": 0.0011082362783172428
+      },
+      {
+        "strain": 0.05,
+        "old_2D_nominal_stress_over_E": 3.9493527688440976e-06,
+        "new_3D_nominal_stress_over_E": 3.953881493884398e-06,
+        "relative_difference": 0.0011467005621850213
+      },
+      {
+        "strain": 0.1,
+        "old_2D_nominal_stress_over_E": 8.653649421267117e-06,
+        "new_3D_nominal_stress_over_E": 8.66959194386537e-06,
+        "relative_difference": 0.0018422889375520057
+      }
+    ],
+    "basis": "Both are real COMSOL2x2clipped finite models, sameR400/w60/t55,nu.34 and in-plane end clamps; old2D hasE2.5GPa and new3DE5.5286GPa. Compare sigma/E for homogeneous linear constitutive parameters under displacement control. This is normalized postprocessing, not a new same-E2D solve.",
+    "limits": "Old2D and3D meshes are not identical discretizations; does not identify S18 geometry or certify stability."
+  },
+  "native_readback": "../logs/StabilityReadback_stdout.txt",
+  "mesh": "Same2x2geometry/mesh for both end conditions,17613tetrahedra,108733DOF;40umhmax,one mesh only.",
+  "mode_linearization": "Stored sol1 states explicitly selected: index1=0%,index2=2%,index4=10%; geometric nonlinearity true; each saved mode model reopened and checked.",
+  "findings": [
+    "No negative squared-frequency directions found among4x8sampled low modes. No critical strain was identified.",
+    "Out-of-plane dominated lowest clamped sampled frequencies1549,1579,1696Hz at0,2,10%; free-transverse10% has1689Hzout-of-plane and1519Hzin-plane.",
+    "Free in-plane transverse grip displacement lowers10%stress by7.52% for this2x2model. This is not an S18boundary reconstruction.",
+    "Normalized small-array2D/3D axial stresses differ by0.184%at10%on their computed branches, using actual legacy2Ddata divided by itsE; not an extra same-Esolve.",
+    "No demonstrated reduction in the actual literature reproduction discrepancy. Small-array dimensional stresses must not be substituted for S18results."
+  ],
+  "numerical_limits": [
+    "No mesh or size convergence for the3Dstability screen.",
+    "Reference meanPxx and reaction-based nominal stress differ by up to0.423%in the clamped screen; report reaction-based curves and do not claim high-precision stress reproduction.",
+    "Boundary work uses only4states; its0.13..0.15%energy discrepancy is a coarse quadrature check.",
+    "Absence of sampled negative directions does not exclude other modes, intervening-load behavior, defects, or longer-wavelength large-array instabilities."
+  ],
+  "next_priority": "Obtain exact original geometry/grip/material implementation, or separately bound a matched finite-size/3D comparison. Do not infer buckling as the cause from these negative screening results.",
+  "sources": [
+    "https://doc.comsol.com/6.4/doc/com.comsol.help.sme/sme_ug_modeling.05.004.html",
+    "https://doc.comsol.com/6.4/doc/com.comsol.help.comsol/comsol_ref_solver.36.025.html"
+  ],
+  "stopped_within_frozen_six_jobs": true,
+  "report_PDF_modified": false
+}

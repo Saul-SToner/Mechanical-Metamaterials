@@ -1,0 +1,168 @@
+{
+  "source": "COMSOL6.4 native solver; Python performs postprocessing only",
+  "periodic": {
+    "PeriodicFree": {
+      "states": 13,
+      "normalized_initial_modulus_at_0_1pct": 0.00018977308137509916,
+      "relative_difference_from_beam_theory_modulus": 0.03685811525457394,
+      "initial_Poisson_ratio": -0.2257964170389182,
+      "difference_from_beam_theory_Poisson": -0.04323002574514692,
+      "stress_at_10pct_Pa": 116052.94718526707,
+      "lateral_strain_at_10pct": 0.02378798924801269,
+      "gamma_at_10pct": -0.00011337535495669135,
+      "macro_polar_rotation_at_10pct_deg": 0.0030586524486115917,
+      "max_transverse_and_shear_stress_relative_to_axial": 2.2942033619020599e-07,
+      "reference_energy_J": 1.3651075525791903e-06,
+      "work_simpson_J": 1.3651085324236076e-06,
+      "work_energy_relative_difference": 7.177781820022489e-07,
+      "periodic_trace_valid_pairs_min": [
+        29,
+        30
+      ],
+      "max_periodic_trace_residual_m": 2.2029950068809181e-07,
+      "max_corner_gradient_error": 1.9273048868645448e-16
+    },
+    "PeriodicFreeFine": {
+      "states": 13,
+      "normalized_initial_modulus_at_0_1pct": 0.0001895102099605158,
+      "relative_difference_from_beam_theory_modulus": 0.0354218717288628,
+      "initial_Poisson_ratio": -0.22451928592900008,
+      "difference_from_beam_theory_Poisson": -0.041952894635228805,
+      "stress_at_10pct_Pa": 115867.94621601618,
+      "lateral_strain_at_10pct": 0.02363898767859448,
+      "gamma_at_10pct": 5.662067569938853e-05,
+      "macro_polar_rotation_at_10pct_deg": -0.0015276258200229349,
+      "max_transverse_and_shear_stress_relative_to_axial": 2.280195958100806e-07,
+      "reference_energy_J": 1.3630272460426533e-06,
+      "work_simpson_J": 1.3630282226122566e-06,
+      "work_energy_relative_difference": 7.164710802420871e-07,
+      "periodic_trace_valid_pairs_min": [
+        29,
+        29
+      ],
+      "max_periodic_trace_residual_m": 3.811410547274622e-08,
+      "max_corner_gradient_error": 1.977381474706219e-16
+    }
+  },
+  "finite": {
+    "T_TransverseFreeNu30": {
+      "shape": [
+        10,
+        6
+      ],
+      "states": 11,
+      "envelope_height_m": 0.00917384387633061,
+      "centerline_height_m": 0.00831384387633061,
+      "end_force_N": 0.058870754606248334,
+      "end_envelope_nominal_Pa": 116677.08442683639,
+      "end_centerline_nominal_Pa": 128746.38643679502,
+      "end_envelope_nominal_over_E": 2.11042660867511e-05,
+      "end_central_lateral_strain": 0.025767104610551834,
+      "relative_difference_from2015S18_at10pct": 0.4996349293889739,
+      "RMS_relative_difference_from2015S18_1to10pct": 0.3402101101356145,
+      "max_relative_force_imbalance": 2.0726964949473826e-11,
+      "height_definition_ratio": 0.9062552173774309,
+      "material_rotation_definition": "Polar rotation of local material deformation gradient; distinct from macroscopic lattice rotation.",
+      "material_rotation_all_at10pct": {
+        "n": 74,
+        "mean_deg": 4.4712493714424815,
+        "SD_deg": 1.8364678863390471,
+        "min_deg": -0.2689023651414856,
+        "max_deg": 8.477155012548764
+      },
+      "material_rotation_boundary_at10pct": {
+        "n": 32,
+        "mean_deg": 4.290588512409808,
+        "SD_deg": 2.760837701669077,
+        "min_deg": -0.2689023651414856,
+        "max_deg": 8.477155012548764
+      },
+      "material_rotation_interior_at10pct": {
+        "n": 42,
+        "mean_deg": 4.608895740229278,
+        "SD_deg": 0.3016653344965672,
+        "min_deg": 3.717406448750344,
+        "max_deg": 5.1153927729595345
+      }
+    },
+    "T_LargeArray": {
+      "shape": [
+        10,
+        10
+      ],
+      "states": 13,
+      "envelope_height_m": 0.014716406460551019,
+      "centerline_height_m": 0.013856406460551019,
+      "end_force_N": 0.09511684752650745,
+      "end_envelope_nominal_Pa": 117514.91319504697,
+      "end_centerline_nominal_Pa": 124808.49437249472,
+      "end_envelope_nominal_over_E": 2.125581050823121e-05,
+      "end_central_lateral_strain": 0.022981398737332483,
+      "relative_difference_from2015S18_at10pct": 0.5104034302632257,
+      "RMS_relative_difference_from2015S18_1to10pct": 0.34847554882035736,
+      "max_relative_force_imbalance": 3.0862911141421955e-11,
+      "height_definition_ratio": 0.9415618206587779,
+      "material_rotation_definition": "Polar rotation of local material deformation gradient; distinct from macroscopic lattice rotation.",
+      "reference_energy_J": 7.318456298492486e-05,
+      "work_energy_relative_difference": 5.261287057134467e-07,
+      "material_rotation_all_at10pct": {
+        "n": 116,
+        "mean_deg": 4.25370213294277,
+        "SD_deg": 1.7328590221258067,
+        "min_deg": -0.26406250480099036,
+        "max_deg": 8.667939826350763
+      },
+      "material_rotation_boundary_at10pct": {
+        "n": 40,
+        "mean_deg": 3.840061933243578,
+        "SD_deg": 2.8474224450790127,
+        "min_deg": -0.26406250480099036,
+        "max_deg": 8.667939826350763
+      },
+      "material_rotation_interior_at10pct": {
+        "n": 76,
+        "mean_deg": 4.471407501205502,
+        "SD_deg": 0.42249674248599484,
+        "min_deg": 3.2873045225253223,
+        "max_deg": 5.38794351496042
+      }
+    }
+  },
+  "theory_initial": {
+    "paper": "Ma2016, Eqs28-29, theta180 w/R0.15",
+    "normalized_modulus": 0.00018302704929739133,
+    "Poisson_ratio": -0.18256639129377128,
+    "note": "Curved-beam analytical model; separate from a finite-width continuum joint. Initial slopes only; do not extend linear predictions to10% as a nonlinear reference."
+  },
+  "mesh": {
+    "max_relative_axial_curve_change": 0.001594108325017829,
+    "initial_Poisson_change": 0.001277131109918117,
+    "gamma_10pct_coarse": -0.00011337535495669135,
+    "gamma_10pct_fine": 5.662067569938853e-05,
+    "small_shear_rotation_direction_converged": false,
+    "warning": "Tiny tensile macro shear changes sign on refinement; no physical rotation-direction claim is made from it. Global axial curve convergence does not certify local shear/rotation convergence."
+  },
+  "size_comparison": {
+    "stress_change_10pct_envelope": 0.007180748236265355,
+    "stress_change_10pct_centerline": -0.03058642788575283,
+    "lateral_strain_change_10pct": -0.0027857058732193504
+  },
+  "interpretation": {
+    "confirmed": [
+      "Free-stress periodic constraints verified at corners and along opposite boundary traces.",
+      "Small-strain normalized axial stiffness is close to the curved-beam analytical prediction; finite-width continuum geometry remains distinct from ideal curved beams."
+    ],
+    "unresolved": [
+      "The effective Poisson ratio differs from the analytical curved-beam prediction.",
+      "Tiny tensile periodic shear rotation has not converged in direction.",
+      "Original CAD, exact finite-specimen gauge/cross-section convention and complete3D material implementation are unavailable."
+    ],
+    "not_supported": [
+      "Mesh refinement or periodic transverse freedom alone removes the dimensional2015S18 stress discrepancy."
+    ],
+    "not_performed": [
+      "No new compression,3D stability, optimization, parameter fitting or machine learning."
+    ]
+  },
+  "previous_files_unchanged": 1211
+}

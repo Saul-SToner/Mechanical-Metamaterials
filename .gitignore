@@ -1,0 +1,20 @@
+# Native model binaries are distributed as private Release assets.
+*.mph
+*.mphbin
+*.class
+*.class.status
+*.recovery
+*.status
+*.log
+__pycache__/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+studies/*/models/
+studies/*/results/
+downloads/
+scratch/
+.DS_Store
+Thumbs.db

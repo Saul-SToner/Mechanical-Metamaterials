@@ -1,0 +1,8 @@
+{
+  "backend": "Python matplotlib",
+  "clipped_text": [],
+  "data": "real COMSOL native evaluations only",
+  "deformation_scale": 1,
+  "statistical_intervals": "none; deterministic calculations",
+  "visual_review": "Inspected final PNG: readable labels, no text clipping, legend clear of native centerlines, undeformed/deformed geometry shown at true scale1."
+}

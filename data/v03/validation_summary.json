@@ -1,0 +1,186 @@
+{
+  "literature_comparison": {
+    "V02 S7 elastic": {
+      "endpoint_Pa": 95391.87677569712,
+      "endpoint_relative_error": 0.2260590080351824,
+      "RMS_relative_error": 0.15071588837722502,
+      "min_relative_error": -0.2002328411160689,
+      "max_relative_error": 0.2260590080351824,
+      "relative_curve_errors": [
+        -0.2002328411160689,
+        -0.14308404749602857,
+        -0.0581192557237769,
+        0.0312685855665077,
+        0.0972428818393504,
+        0.12079309294961435,
+        0.140561765461134,
+        0.1594462632127082,
+        0.20469596284791094,
+        0.2260590080351824
+      ],
+      "endpoint_change_vs_baseline": 0.0,
+      "passes_preexisting_15pct_all_points": false
+    },
+    "Right transverse grip free": {
+      "endpoint_Pa": 94124.67637906941,
+      "endpoint_relative_error": 0.20977185116411656,
+      "RMS_relative_error": 0.1442025013727597,
+      "min_relative_error": -0.21123690711923182,
+      "max_relative_error": 0.20977185116411656,
+      "relative_curve_errors": [
+        -0.21123690711923182,
+        -0.15478753709668394,
+        -0.07091906032837114,
+        0.017358507145529452,
+        0.0825084620874965,
+        0.10578275226934877,
+        0.125340992512832,
+        0.14394885458256304,
+        0.1886771498867697,
+        0.20977185116411656
+      ],
+      "endpoint_change_vs_baseline": -0.013284154159241335,
+      "passes_preexisting_15pct_all_points": false
+    },
+    "Independent S7 nonlinear": {
+      "endpoint_Pa": 100142.68576357131,
+      "endpoint_relative_error": 0.28712051926568194,
+      "RMS_relative_error": 0.18893934813378827,
+      "min_relative_error": -0.16943091517447692,
+      "max_relative_error": 0.28712051926568194,
+      "relative_curve_errors": [
+        -0.16943091517447692,
+        -0.11109302097211217,
+        -0.01997759796329614,
+        0.0836992242761864,
+        0.1586406596422175,
+        0.18617113426102427,
+        0.20750530995104624,
+        0.22505875620086624,
+        0.26935659214897495,
+        0.28712051926568194
+      ],
+      "endpoint_change_vs_baseline": 0.049803077038154564,
+      "passes_preexisting_15pct_all_points": false
+    }
+  },
+  "scope": "Full available 0-10% COMSOL loading curves; publication extends to 60% and is not fully reproduced",
+  "size": {
+    "4": {
+      "all": {
+        "n": 19,
+        "mean": -2.346407462930447,
+        "sd": 1.0347483119396557,
+        "min": -3.1984897395487497,
+        "max": -0.005590883780054263
+      },
+      "boundary": {
+        "n": 12,
+        "mean": -2.101945358271435,
+        "sd": 1.1853351629473776,
+        "min": -3.189307201671129,
+        "max": -0.005590883780054263
+      },
+      "interior": {
+        "n": 7,
+        "mean": -2.765485356631611,
+        "sd": 0.46852646146474775,
+        "min": -3.1984897395487497,
+        "max": -2.170735743374999
+      },
+      "criterion": "d/a<=0.5 including numeric tolerance1e-9; same displacement clamp rule"
+    },
+    "6": {
+      "all": {
+        "n": 42,
+        "mean": -2.2659835101785513,
+        "sd": 0.9619153251179334,
+        "min": -3.337642424528616,
+        "max": -0.004784435617501058
+      },
+      "boundary": {
+        "n": 20,
+        "mean": -1.9779001064232187,
+        "sd": 1.2446127366260433,
+        "min": -3.3321070432031927,
+        "max": -0.004784435617501058
+      },
+      "interior": {
+        "n": 22,
+        "mean": -2.5278775135924896,
+        "sd": 0.46278805972411136,
+        "min": -3.337642424528616,
+        "max": -1.8675100840834757
+      },
+      "criterion": "d/a<=0.5 including numeric tolerance1e-9; same displacement clamp rule"
+    }
+  },
+  "constitutive_domain": {
+    "max_equivalent_Green_strain": 0.01376006297037988,
+    "table_upper_Green_strain": 0.05125,
+    "extrapolation_required": false,
+    "poisson_ratio_assumed": 0.34,
+    "tension_compression_symmetry_assumed": true,
+    "multiaxial_identification": "Not determined by S7 alone"
+  },
+  "imperfection": {
+    "initial_z_warp_max_abs_m": 5.500000000000066e-07,
+    "warp_formula_max_error_m": 1.6490751388629498e-12,
+    "initial_max_displacement_m": 0.0,
+    "initial_max_abs_Ws_Jm3": 0.0,
+    "final_max_abs_elastic_w_m": 2.37304340076276e-07,
+    "final_max_abs_total_out_of_plane_from_flat_m": 7.229172103977225e-07,
+    "stress_free_geometry_gate": true,
+    "limitation": "One sine amplitude and 2x2 3D; not a full imperfection sensitivity or mode-amplitude study"
+  },
+  "tangent_stability": {
+    "columns": "raw export includes eigenvalue followed by real(freq),imag(freq),max_w_over_disp,strainLoad",
+    "rows": [
+      [
+        986.1096828429374,
+        986.1096828429374,
+        0.0,
+        0.9998898635192341,
+        -0.05
+      ],
+      [
+        1022.9997150699215,
+        1022.9997150699215,
+        0.0,
+        0.9998722158532884,
+        -0.05
+      ],
+      [
+        1442.7935524724637,
+        1442.7935524724637,
+        0.0,
+        0.0004201700208097059,
+        -0.05
+      ],
+      [
+        1827.3097085238746,
+        1827.3097085238746,
+        0.0,
+        0.0008110578515008468,
+        -0.05
+      ],
+      [
+        2225.625178808607,
+        2225.625178808607,
+        0.0,
+        0.9998263453565721,
+        -0.05
+      ],
+      [
+        2313.778992228202,
+        2313.778992228202,
+        0.0,
+        0.9998147853119217,
+        -0.05
+      ]
+    ],
+    "all_exported_real_frequencies_positive": true,
+    "any_nonzero_imaginary_frequency": false,
+    "limitation": "Six modes near zero, tangent of existing 5% 2x2 perfect equilibrium; not global stability proof"
+  }
+}

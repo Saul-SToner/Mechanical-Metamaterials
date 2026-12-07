@@ -1,0 +1,45 @@
+{
+  "formal_geometry": {
+    "R_m": 0.0004,
+    "w_m": 6e-05,
+    "theta_deg": 180,
+    "lattice_span_m": 0.0016,
+    "triangular_row_spacing_m": 0.0013856406460551018,
+    "rectangular_periodic_cell_height_m": 0.0027712812921102037,
+    "periodic_cell_node_count_effective": 2,
+    "horseshoe_edges_per_rectangular_cell_effective": 6
+  },
+  "area_comparison": {
+    "actual_native_periodic_solid_area_m2": 8.859189660092359e-07,
+    "actual_relative_density": 0.1997990443381356,
+    "slender_sum_of_arc_areas_relative_density": 0.2040524284763495,
+    "relative_area_difference_from_overlapping_arc_sum": -0.020844565144231386,
+    "union_area_deficit_per_node_over_w_squared": 2.6194053089756384,
+    "straight_three_strip_intersection_limit_3sqrt3_over2": 2.598076211353316,
+    "interpretation": "Native union has the expected finite-width intersections; no separate enlarged hub was added. Area deficit alone does not establish equivalence to the original CAD or its stiffness."
+  },
+  "literature_small_strain": {
+    "paper": "Ma2016, Eqs28-29, theta180 w/R0.15",
+    "normalized_modulus": 0.00018302704929739133,
+    "Poisson_ratio": -0.18256639129377128,
+    "note": "Curved-beam analytical model; separate from a finite-width continuum joint. Initial slopes only; do not extend linear predictions to10% as a nonlinear reference."
+  },
+  "stress_conventions": {
+    "2015_S18": "Digitized dimensional FEA curve; raw model/material files and exact gauge/cross-section definitions unavailable. Both envelope and centerline height normalizations retained.",
+    "2016": "Homogenized nominal gross-cell stress; E=3.23GPa nu0.3 is independently reported, not an adjustment to fit2015S18.",
+    "current_finite_reference": "Reaction/(initial envelope height *55um); alternative centerline height also exported.",
+    "current_periodic": "Reference mean first Piola stress using spatial integral divided by detF2D and reference cell area.",
+    "modulus_comparison": "Use sigma/E only within a stated constitutive law; it cannot reconcile nonlinear S7 and the2016 linear-elastic idealization automatically."
+  },
+  "unmatched_geometry": [
+    "Solid end tab length in current model is one lattice span; reference drawing shows larger pads, but actual constrained portion and CAD dimensions are not provided.",
+    "Node fillets and precise beam-width tolerances cannot be determined reliably from the small reference image."
+  ],
+  "reference_image_check": {
+    "source": "2015 Supplementary Fig18a; original image425 with alpha mask424, not image423 (which belongs to theta120).",
+    "horizontal_repeat_peak_pixels": 61,
+    "two_row_repeat_peak_pixels": 108,
+    "interpretation": "Consistent with the pictured ten horizontal repeats; no evidence of a factor-of-two row-count error. Projection/resampling and visible outlines prevent precise width/radius metrology.",
+    "not_used_to_fit_physical_geometry": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "V02": {
+    "lateral_strain_at_10pct": -0.0042512821283077745,
+    "RMS_absolute_difference_1_to_10pct": 0.02376329525356691,
+    "reference_gauge_caveat": "S3 states central-region length change but does not provide its precise material-point gauge; current gauge is fixed to (W/2,0) and (W/2,H)"
+  },
+  "T_FreeEdges": {
+    "lateral_strain_at_10pct": 0.025787714545107247,
+    "RMS_absolute_difference_1_to_10pct": 0.005566843744425352,
+    "reference_gauge_caveat": "S3 states central-region length change but does not provide its precise material-point gauge; current gauge is fixed to (W/2,0) and (W/2,H)"
+  },
+  "T_EndTabs": {
+    "lateral_strain_at_10pct": 0.025761277348017756,
+    "RMS_absolute_difference_1_to_10pct": 0.005582964548136209,
+    "reference_gauge_caveat": "S3 states central-region length change but does not provide its precise material-point gauge; current gauge is fixed to (W/2,0) and (W/2,H)"
+  },
+  "T_S7Full": {
+    "lateral_strain_at_10pct": 0.025751553542999097,
+    "RMS_absolute_difference_1_to_10pct": 0.00543223916848688,
+    "reference_gauge_caveat": "S3 states central-region length change but does not provide its precise material-point gauge; current gauge is fixed to (W/2,0) and (W/2,H)"
+  }
+}

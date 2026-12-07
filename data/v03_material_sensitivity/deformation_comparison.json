@@ -1,0 +1,22 @@
+{
+  "MatConstantNu": {
+    "compared_to": "MatLinear",
+    "same_evaluation_coordinates": true,
+    "points": 30854,
+    "max_displacement_difference_m": 4.1784045380953304e-07,
+    "max_difference_over_peak_reference_displacement": 0.0020207021954463233,
+    "RMS_displacement_difference_m": 2.2434078980891314e-07,
+    "max_local_inplane_polar_rotation_difference_deg": 0.035107213169635255,
+    "limits": "Native evaluation points, unweighted RMS, not area-weighted statistics or finite-array evidence."
+  },
+  "MatConstantBulk": {
+    "compared_to": "MatConstantNu",
+    "same_evaluation_coordinates": true,
+    "points": 30854,
+    "max_displacement_difference_m": 4.532062014936927e-09,
+    "max_difference_over_peak_reference_displacement": 2.1887556957938877e-05,
+    "RMS_displacement_difference_m": 2.009528459305686e-09,
+    "max_local_inplane_polar_rotation_difference_deg": 0.004513647671612388,
+    "limits": "Native evaluation points, unweighted RMS, not area-weighted statistics or finite-array evidence."
+  }
+}

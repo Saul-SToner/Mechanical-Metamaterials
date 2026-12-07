@@ -1,0 +1,41 @@
+{
+  "interface_connection": true,
+  "model_reloaded": true,
+  "new_real_solves_completed": 3,
+  "saved_states_per_new_model": 13,
+  "literature_full_numerical_reproduction": false,
+  "solver_wall_s": 270.0591288000005,
+  "budget_s": 1200,
+  "failed_setup_attempts_retained": [
+    {
+      "mechanical_solve_started": false,
+      "reason": "Favg2D rejected2x2 string matrix during setup, before mesh run and study.run",
+      "original_dispatch_record_retained": true,
+      "fix": "Use the flat four-component property representation as in the previously validated periodic model",
+      "physical_case_budget_not_consumed": true
+    }
+  ],
+  "mesh_axial_curve_change": 0.001594108325017829,
+  "size_10x6_to10x10_envelope_stress_change": 0.007180748236265355,
+  "macro_gradient_and_stress_constraints_checked": true,
+  "trace_displacement_residuals_m": {
+    "PeriodicFree": 2.2029950068809181e-07,
+    "PeriodicFreeFine": 3.811410547274622e-08
+  },
+  "energy_relative_differences": {
+    "PeriodicFree": 7.177781820022489e-07,
+    "PeriodicFreeFine": 7.164710802420871e-07,
+    "T_LargeArray": 5.261287057134467e-07
+  },
+  "rotation_direction_convergence": false,
+  "important_limits": [
+    "No direct claim that the finite-width continuum node matches the original CAD.",
+    "No claim that periodic-cell consistency validates a finite-array rotation distribution.",
+    "No3D or compression cases added.",
+    "Distinct2015S18 and2016 reference assumptions retained."
+  ],
+  "previous_files_unchanged": 1211,
+  "existing_PDF_unchanged": true,
+  "figure_QA": "Both PNG figures visually reviewed; labels and table readable, no cropping; geometric triangles correctly labeled as COMSOL evaluation mesh.",
+  "stopped_after_frozen_cases": true
+}

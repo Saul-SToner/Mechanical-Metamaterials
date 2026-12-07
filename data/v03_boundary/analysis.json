@@ -1,0 +1,433 @@
+{
+  "source": "COMSOL 6.4 native Java/batch solutions only",
+  "tension": {
+    "T_TransverseFree": {
+      "states": 11,
+      "range": [
+        0.0,
+        0.1
+      ],
+      "initial_envelope_height_m": 0.00917384387633061,
+      "centerline_height_m": 0.00831384387633061,
+      "normalization_ratio_H_over_H0": 0.9062552173774309,
+      "max_relative_force_imbalance": 2.1439800190273807e-11,
+      "end_stress_envelope_Pa": 116674.45122934415,
+      "end_stress_centerline_Pa": 128743.48085628994,
+      "end_force_N": 0.058869425996400424,
+      "end_tab_energy_fraction": 0.001090842697398018,
+      "max_equivalent_uniaxial_Green": null,
+      "material_table_extrapolated": null,
+      "external_work_J": 4.533125906328103e-05,
+      "stored_energy_J": 4.533853542554049e-05,
+      "relative_work_energy_difference": 0.00016048957451242352,
+      "max_computed_load_within_material_table": null,
+      "requested_max_strain": 0.1,
+      "requested_range_completed": true,
+      "stress_at_10pct_Pa": 116674.45122934415,
+      "relative_error_at_10pct": 0.4996010852545003,
+      "RMS_relative_error_1_to_10pct": 0.3401869588822139,
+      "RMS_relative_error_all_computed": 0.3401869588822139,
+      "max_abs_relative_error_all_computed": 0.4996010852545003,
+      "parent": "T_EndTabs",
+      "stress_change_vs_parent_final": 3.395671337447226e-07,
+      "material_law": "geometrically nonlinear, linear elastic; same independent S7 modulus as parent",
+      "central_lateral_strain_final": 0.02576273440419803
+    },
+    "T_TransverseFreeNu30": {
+      "states": 11,
+      "range": [
+        0.0,
+        0.1
+      ],
+      "initial_envelope_height_m": 0.00917384387633061,
+      "centerline_height_m": 0.00831384387633061,
+      "normalization_ratio_H_over_H0": 0.9062552173774309,
+      "max_relative_force_imbalance": 2.0726964949473826e-11,
+      "end_stress_envelope_Pa": 116677.08442683639,
+      "end_stress_centerline_Pa": 128746.38643679502,
+      "end_force_N": 0.058870754606248334,
+      "end_tab_energy_fraction": 0.0010850139919288248,
+      "max_equivalent_uniaxial_Green": null,
+      "material_table_extrapolated": null,
+      "external_work_J": 4.533210261383611e-05,
+      "stored_energy_J": 4.5341353628952955e-05,
+      "relative_work_energy_difference": 0.00020403041321948034,
+      "max_computed_load_within_material_table": null,
+      "requested_max_strain": 0.1,
+      "requested_range_completed": true,
+      "stress_at_10pct_Pa": 116677.08442683639,
+      "relative_error_at_10pct": 0.4996349293889739,
+      "RMS_relative_error_1_to_10pct": 0.3402101101356145,
+      "RMS_relative_error_all_computed": 0.3402101101356145,
+      "max_abs_relative_error_all_computed": 0.4996349293889739,
+      "parent": "T_EndTabs",
+      "stress_change_vs_parent_final": 2.2908333120241764e-05,
+      "material_law": "geometrically nonlinear, linear elastic; same independent S7 modulus as parent",
+      "central_lateral_strain_final": 0.025767104610551827
+    }
+  },
+  "compression": {
+    "C_TransverseFree": {
+      "states": 6,
+      "range": [
+        -0.05,
+        0.0
+      ],
+      "initial_envelope_height_m": 0.006402562584220408,
+      "centerline_height_m": 0.005542562584220407,
+      "normalization_ratio_H_over_H0": 0.8656787827237278,
+      "max_relative_force_imbalance": 9.280506968060865e-12,
+      "end_stress_envelope_Pa": -52065.946340118266,
+      "end_stress_centerline_Pa": -60144.648776420996,
+      "end_force_N": -0.018334551397209773,
+      "end_tab_energy_fraction": 0.002093295088879455,
+      "max_equivalent_uniaxial_Green": 0.0090118694757998,
+      "material_table_extrapolated": false,
+      "external_work_J": 2.9534542802902963e-06,
+      "stored_energy_J": 2.9562432039632796e-06,
+      "relative_work_energy_difference": 0.0009434012970395145,
+      "material_rotation_all_final": {
+        "n": 23,
+        "mean": -1.8714787958673846,
+        "sd": 1.3201475286357656,
+        "min": -4.150489550754642,
+        "max": 0.23367832269325964
+      },
+      "material_rotation_matched_final": {
+        "n": 19,
+        "mean": -2.2878896462509983,
+        "sd": 1.0532142148218733,
+        "min": -4.150489550754642,
+        "max": 0.12039287141164134
+      },
+      "material_rotation_matched_boundary": {
+        "n": 12,
+        "mean": -2.366082670870362,
+        "sd": 1.3147927680519418,
+        "min": -4.150489550754642,
+        "max": 0.12039287141164134
+      },
+      "material_rotation_matched_interior": {
+        "n": 7,
+        "mean": -2.153844461189232,
+        "sd": 0.1376520551643571,
+        "min": -2.291909799748212,
+        "max": -1.9567851974638675
+      },
+      "max_abs_node_w_m": 0.0,
+      "max_node_tilt_deg": 0.0,
+      "valid_node_count": 23,
+      "paired_rotation_change_vs_V02_deg": {
+        "n": 19,
+        "mean": 0.05851781667944868,
+        "sd": 0.8266847279223682,
+        "min": -1.3857050586840558,
+        "max": 1.1898567086497271
+      },
+      "node_absolute_rotation_monotone_count": 23,
+      "cell_final": {
+        "L1_m": {
+          "all": {
+            "n": 12,
+            "mean": 0.0015222543400975053,
+            "sd": 6.148125798331304e-06,
+            "min": 0.0015108162146809066,
+            "max": 0.0015308348447733604
+          },
+          "matched": {
+            "n": 10,
+            "mean": 0.001522573320044833,
+            "sd": 6.32244798891411e-06,
+            "min": 0.0015108162146809066,
+            "max": 0.0015308348447733604
+          },
+          "matched_boundary": {
+            "n": 4,
+            "mean": 0.0015204902491861342,
+            "sd": 8.284962094551695e-06,
+            "min": 0.0015108162146809066,
+            "max": 0.0015308339915064697
+          },
+          "matched_interior": {
+            "n": 6,
+            "mean": 0.0015239620339506318,
+            "sd": 4.005063532792158e-06,
+            "min": 0.00151895363797493,
+            "max": 0.0015308348447733604
+          }
+        },
+        "L2_m": {
+          "all": {
+            "n": 12,
+            "mean": 0.0015694043378589706,
+            "sd": 7.162236579845663e-06,
+            "min": 0.001561268778690017,
+            "max": 0.0015856600539346254
+          },
+          "matched": {
+            "n": 10,
+            "mean": 0.0015694864681350296,
+            "sd": 7.0414378523625595e-06,
+            "min": 0.001561269177353058,
+            "max": 0.0015856600539346254
+          },
+          "matched_boundary": {
+            "n": 4,
+            "mean": 0.0015685095692265273,
+            "sd": 6.527205732460305e-06,
+            "min": 0.001561269177353058,
+            "max": 0.0015791091987247346
+          },
+          "matched_interior": {
+            "n": 6,
+            "mean": 0.0015701377340740308,
+            "sd": 7.291988774696974e-06,
+            "min": 0.001564115360134509,
+            "max": 0.0015856600539346254
+          }
+        },
+        "included_deg": {
+          "all": {
+            "n": 12,
+            "mean": 60.80915727718837,
+            "sd": 0.33845007074498473,
+            "min": 60.26007609495761,
+            "max": 61.38164129852352
+          },
+          "matched": {
+            "n": 10,
+            "mean": 60.883989436635645,
+            "sd": 0.3205741067120569,
+            "min": 60.26007609495761,
+            "max": 61.38164129852352
+          },
+          "matched_boundary": {
+            "n": 4,
+            "mean": 60.694312663423844,
+            "sd": 0.2926019247689144,
+            "min": 60.26007609495761,
+            "max": 60.9730558968681
+          },
+          "matched_interior": {
+            "n": 6,
+            "mean": 61.01044061877686,
+            "sd": 0.27244739903781234,
+            "min": 60.52561400865186,
+            "max": 61.38164129852352
+          }
+        },
+        "direction1_deg": {
+          "all": {
+            "n": 12,
+            "mean": 0.046271699820172256,
+            "sd": 0.4524691324109109,
+            "min": -0.42681033194273427,
+            "max": 1.2891521703157311
+          },
+          "matched": {
+            "n": 10,
+            "mean": -0.11449953847088659,
+            "sd": 0.22812533628339393,
+            "min": -0.42681033194273427,
+            "max": 0.4110751878048376
+          },
+          "matched_boundary": {
+            "n": 4,
+            "mean": -0.21735101955048391,
+            "sd": 0.16095113179680878,
+            "min": -0.42681033194273427,
+            "max": -0.05302555059921113
+          },
+          "matched_interior": {
+            "n": 6,
+            "mean": -0.04593188441782173,
+            "sd": 0.2402317545976208,
+            "min": -0.32083947224786247,
+            "max": 0.4110751878048376
+          }
+        },
+        "direction2_change_deg": {
+          "all": {
+            "n": 12,
+            "mean": 0.8554289770085385,
+            "sd": 0.4178306208433076,
+            "min": -0.06065734209440876,
+            "max": 1.6502815383285565
+          },
+          "matched": {
+            "n": 10,
+            "mean": 0.769489898164764,
+            "sd": 0.3721798090775464,
+            "min": -0.06065734209440876,
+            "max": 1.470381864973767
+          },
+          "matched_boundary": {
+            "n": 4,
+            "mean": 0.4769616438733557,
+            "sd": 0.3499335415697714,
+            "min": -0.06065734209440876,
+            "max": 0.9200303462688737
+          },
+          "matched_interior": {
+            "n": 6,
+            "mean": 0.9645087343590362,
+            "sd": 0.23269399495518134,
+            "min": 0.792382234989212,
+            "max": 1.470381864973767
+          }
+        },
+        "polar_deg": {
+          "all": {
+            "n": 12,
+            "mean": -0.045571561591498035,
+            "sd": 0.37672284036362136,
+            "min": -0.701485974994308,
+            "max": 0.8225579636077185
+          },
+          "matched": {
+            "n": 10,
+            "mean": -0.1656050722947551,
+            "sd": 0.26361929432009923,
+            "min": -0.701485974994308,
+            "max": 0.2688441939995853
+          },
+          "matched_boundary": {
+            "n": 4,
+            "mean": -0.377201895255213,
+            "sd": 0.2555284181528716,
+            "min": -0.701485974994308,
+            "max": -0.06413826479099184
+          },
+          "matched_interior": {
+            "n": 6,
+            "mean": -0.02454052365444979,
+            "sd": 0.15015776714123047,
+            "min": -0.20779958904829174,
+            "max": 0.2688441939995853
+          }
+        },
+        "stretch_shear_2U12": {
+          "all": {
+            "n": 12,
+            "mean": 0.0030492529567507816,
+            "sd": 0.00715050695156254,
+            "min": -0.00875529965403134,
+            "max": 0.015429650292371167
+          },
+          "matched": {
+            "n": 10,
+            "mean": 0.0017018760540770963,
+            "sd": 0.0066402789922621035,
+            "min": -0.00875529965403134,
+            "max": 0.012716133770464592
+          },
+          "matched_boundary": {
+            "n": 4,
+            "mean": 0.005321713018704764,
+            "sd": 0.004538614637625165,
+            "min": 0.0003670769253317314,
+            "max": 0.012716133770464592
+          },
+          "matched_interior": {
+            "n": 6,
+            "mean": -0.000711348589008016,
+            "sd": 0.00672287341798398,
+            "min": -0.00875529965403134,
+            "max": 0.01230087927844399
+          }
+        },
+        "closure_m": {
+          "all": {
+            "n": 12,
+            "mean": 1.6084569073439664e-05,
+            "sd": 6.015674977389855e-06,
+            "min": 6.088868134804809e-06,
+            "max": 2.527051847405918e-05
+          },
+          "matched": {
+            "n": 10,
+            "mean": 1.424745553404924e-05,
+            "sd": 4.814155954215033e-06,
+            "min": 6.088868134804809e-06,
+            "max": 2.0215271670886517e-05
+          },
+          "matched_boundary": {
+            "n": 4,
+            "mean": 1.6182353689052626e-05,
+            "sd": 4.0317231398963235e-06,
+            "min": 1.2149859109923609e-05,
+            "max": 2.0215271670886517e-05
+          },
+          "matched_interior": {
+            "n": 6,
+            "mean": 1.2957523430713645e-05,
+            "sd": 4.861120192227677e-06,
+            "min": 6.088868134804809e-06,
+            "max": 1.6660978495071085e-05
+          }
+        },
+        "cell_normal_tilt_deg": {
+          "all": {
+            "n": 12,
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "matched": {
+            "n": 10,
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "matched_boundary": {
+            "n": 4,
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          },
+          "matched_interior": {
+            "n": 6,
+            "mean": 0.0,
+            "sd": 0.0,
+            "min": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "cell_absolute_rotation_monotone_count": 12,
+      "valid_cell_count": 12,
+      "parent": "C_S7",
+      "stress_change_vs_parent_final": -0.00017592576482450273,
+      "central_lateral_strain_final": -0.01280526084309326
+    }
+  },
+  "stability": {},
+  "definitions": {
+    "stress": "reaction / (initial active-network envelope height * initial thickness); centerline height convention also retained",
+    "material_rotation": "yaw of full F=RU at material connection center, positive CCW",
+    "lattice_rotation": "polar rotation of projected F_lattice=[a1,a2][A1,A2]^-1",
+    "spatial_SD": "population SD ddof0, spatial points not independent experimental replicates",
+    "matched_nodes": 19,
+    "matched_primitive_cells": 10,
+    "boundary": "fixed reference centerline box min(X,W-X,Y,H-Y)/a<=0.5 plus tolerance1e-9; kept unchanged for paired comparisons"
+  },
+  "reference": {
+    "DOI": "10.1038/ncomms7566",
+    "source": "Supplementary Figure18c green theta180 10x6 curve",
+    "points": 40,
+    "graphical_uncertainty_Pa": 2500,
+    "graphical_uncertainty_strain": 0.0005,
+    "warning": "Reference is published FEA, not raw experimental data; pointwise small-strain relative errors have large digitization sensitivity"
+  },
+  "preserved_previous_files": 962,
+  "unchanged_existing_PDF": true,
+  "interpretation_limits": [
+    "This is a transverse-boundary sensitivity study, not a complete 2016 reproduction.",
+    "All current new solutions are 2D; no new stability claim.",
+    "Single left corner y pin only removes rigid transverse translation; x constraints remove planar rigid rotation.",
+    "Same 10x6 geometry and modulus retained; 2016 paper uses larger arrays and 3.23GPa, therefore its full benchmark remains outstanding."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "interface_connection": true,
+  "model_reloaded": true,
+  "real_COMSOL_solves_completed": 3,
+  "saved_states": [
+    11,
+    11,
+    6
+  ],
+  "literature_numerical_agreement_validated": false,
+  "internal_force_energy_checks": true,
+  "maximum_work_energy_relative_difference": 0.0009434012970395145,
+  "wall_s_solve_processes": 279.34550890000037,
+  "previous_files_unchanged": 962,
+  "existing_PDF_unchanged": true,
+  "figure_visual_review": "Four panels inspected; labels readable, overlapping tensile curves retained; spatial SD clearly identified in figure notes.",
+  "scope": "3 frozen solves completed; no further parameter scans or 3D stability claims."
+}

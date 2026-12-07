@@ -1,0 +1,13 @@
+{
+  "source": "TangentEigen5pct.mph/model.xml",
+  "required": "study tangent/eig references stored sol1 last solution, with geometric nonlinearity enabled",
+  "relevant_saved_properties": [],
+  "initial_solutions_strains": [
+    0,
+    -0.01,
+    -0.02,
+    -0.03,
+    -0.04,
+    -0.05
+  ]
+}

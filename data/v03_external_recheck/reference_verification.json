@@ -1,0 +1,177 @@
+{
+  "method": "Original PDF vector paths, axis ticks independently calibrated for each panel; filled square markers only, duplicate outline paths excluded. Full-square bounding boxes required; clipped Fig5b low-strain markers excluded.",
+  "provenance": {
+    "Fig6a": {
+      "PDF_page": 8,
+      "xtick_drawing_indices": [
+        860,
+        862,
+        864,
+        866,
+        868
+      ],
+      "xvalues": [
+        0.0,
+        0.2,
+        0.4,
+        0.6000000000000001,
+        0.8
+      ],
+      "ytick_drawing_indices": [
+        870,
+        872,
+        874,
+        876,
+        878,
+        880,
+        882
+      ],
+      "yvalues": [
+        0.0,
+        0.001,
+        0.002,
+        0.003,
+        0.004,
+        0.005,
+        0.006
+      ],
+      "x_fit": [
+        199.44652175903317,
+        104.70472793579098
+      ],
+      "y_fit": [
+        -21243.976048060827,
+        455.58622196742465
+      ],
+      "stress_scale_divisor": 1,
+      "count": 40,
+      "min_strain": -0.0001871558117652251,
+      "max_strain": 0.7811204786561722,
+      "estimated_stress_reading_uncertainty_0p1pt": 4.707216755176492e-06
+    },
+    "Fig8a_horizontal": {
+      "PDF_page": 10,
+      "xtick_drawing_indices": [
+        11,
+        13,
+        15,
+        17,
+        19
+      ],
+      "xvalues": [
+        0.0,
+        0.2,
+        0.4,
+        0.6000000000000001,
+        0.8
+      ],
+      "ytick_drawing_indices": [
+        21,
+        23,
+        25,
+        27,
+        29,
+        31
+      ],
+      "yvalues": [
+        0.0,
+        0.001,
+        0.002,
+        0.003,
+        0.004,
+        0.005
+      ],
+      "x_fit": [
+        207.0163192749023,
+        93.49987945556644
+      ],
+      "y_fit": [
+        -23698.529052734346,
+        195.09178670247383
+      ],
+      "stress_scale_divisor": 1,
+      "count": 29,
+      "min_strain": -9.022614138279517e-05,
+      "max_strain": 0.7838421572487374,
+      "estimated_stress_reading_uncertainty_0p1pt": 4.2196711777966645e-06
+    },
+    "Fig5b_width15": {
+      "PDF_page": 8,
+      "xtick_drawing_indices": [
+        264,
+        266,
+        268,
+        270,
+        272
+      ],
+      "xvalues": [
+        0.0,
+        0.2,
+        0.4,
+        0.6000000000000001,
+        0.8
+      ],
+      "ytick_drawing_indices": [
+        274,
+        276,
+        278,
+        280,
+        282
+      ],
+      "yvalues": [
+        0.0,
+        5.0,
+        10.0,
+        15.0,
+        20.0
+      ],
+      "x_fit": [
+        221.11473846435524,
+        307.95560607910164
+      ],
+      "y_fit": [
+        -6.559368286132816,
+        220.53710937500003
+      ],
+      "stress_scale_divisor": 3230,
+      "count": 38,
+      "min_strain": 0.2658365822231912,
+      "max_strain": 0.78384146050071,
+      "estimated_stress_reading_uncertainty_0p1pt": 4.719928958316542e-06
+    }
+  },
+  "comparison": [
+    {
+      "strain": 0.3,
+      "Fig6a": 9.623701903508966e-05,
+      "Fig8a_horizontal": 8.29148355104187e-05,
+      "Fig5b_width15": 8.330977872191236e-05,
+      "Fig5b_over_Fig8_minus1": 0.004763239401759822,
+      "Fig6_over_Fig8_minus1": 0.16067309839862065
+    },
+    {
+      "strain": 0.4,
+      "Fig6a": 0.00017650497636339578,
+      "Fig8a_horizontal": 0.00014682280746606782,
+      "Fig5b_width15": 0.00014635462681291702,
+      "Fig5b_over_Fig8_minus1": -0.0031887460894588493,
+      "Fig6_over_Fig8_minus1": 0.2021632020909816
+    }
+  ],
+  "old_extractions_reproduced_to_absolute_tolerance": 1e-12,
+  "checked": [
+    "No percent-versus-fraction mistake.",
+    "No MPa-versus-Pa mistake: Fig5b divided by3230MPa; Fig6 and Fig8 already normalized.",
+    "No substitution of theory curves for FEA markers.",
+    "Fig6 Section5.1 explicitly says horizontal stretching, w/R0.15 and angle180deg. Fig8 caption and red label identify same geometry and horizontal direction. Direction difference does not explain the compared curves.",
+    "Section4.3 states FEA uses sufficiently large arrays, e.g. at least10x10, with prescribed stretching-direction displacement and free transverse boundaries. Current model is periodic; exact original array/solver files are unavailable in the reviewed material."
+  ],
+  "finding": "The discrepancy exists between extracted published figure data and is independently supported by a third panel. Fig5b and Fig8 agree closely at30..40%; Fig6 differs. This is not evidence that two different COMSOL runs disagree.",
+  "limits": [
+    "This verifies figure-data inconsistency, not its origin or a proven paper mistake.",
+    "Clipped Fig5b markers below26.58% were excluded; no extrapolation to10% or20% is reported.",
+    "Graphical uncertainties are estimates, not statistical intervals.",
+    "No claim that2015 S18 error is reduced. No new mechanical solve and no changes to existing models or PDF."
+  ],
+  "next_step": "Seek original numerical data or independent source-version confirmation before attributing the discrepancy. Retain all three references; do not alter material or boundary conditions to fit Fig6."
+}

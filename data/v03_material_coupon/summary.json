@@ -1,0 +1,119 @@
+{
+  "cases": [
+    {
+      "name": "S7Coupon2D",
+      "job": "S7Coupon2D",
+      "pid": 22756,
+      "solve_started": true,
+      "timeout_s": 300,
+      "returncode": 0,
+      "elapsed_s": 23.1589606,
+      "complete": true,
+      "real_solve_success": true,
+      "stress_recovery_validated": true,
+      "reloaded_MPH_verified": true,
+      "energy_conservativity_validated": false
+    },
+    {
+      "name": "S7Coupon3D",
+      "job": "S7Coupon3D",
+      "pid": 28024,
+      "solve_started": true,
+      "timeout_s": 300,
+      "returncode": 0,
+      "elapsed_s": 31.90207250000003,
+      "complete": true,
+      "real_solve_success": true,
+      "stress_recovery_validated": true,
+      "reloaded_MPH_verified": true,
+      "energy_conservativity_validated": false
+    }
+  ],
+  "successful_real_solves": 2,
+  "mechanical_batch_elapsed_s": 55.06103310000003,
+  "verification": {
+    "source": "Real COMSOL6.4 homogeneous 3D and2D plane-stress coupon solves; Python only compares results.",
+    "checks": {
+      "S7Coupon3D": {
+        "states": 51,
+        "engineering_strain_interval": [
+          0.0,
+          0.05
+        ],
+        "max_pointwise_relative_nominal_stress_error_nonzero": 8.515410598874951e-14,
+        "max_nominal_stress_absolute_error_Pa": 9.685754776000977e-07,
+        "max_reaction_and_reference_mean_stress_difference_over_peak": 4.798866111331308e-15,
+        "max_left_right_force_imbalance_over_peak": 4.710062299860406e-15,
+        "max_spatial_Pxx_spread_over_peak": 3.2703383869813356e-14,
+        "max_axial_Green_strain_error": 7.979727989493313e-16,
+        "max_internal_eax_error_from_axial_Green": 6.036837696399289e-16,
+        "max_axial_stretch_error": 8.881784197001252e-16,
+        "max_transverse_stretch_error_constant_Green_nu_assumption": 5.551115123125783e-16,
+        "max_transverse_Pyy_Pzz_over_peak": 1.3606037033675513e-14,
+        "zero_state_energy_J": 0.0,
+        "boundary_work_trapezoid_J": 6.042425323791364e-05,
+        "last_native_Ws_integral_J": 5.878803068192829e-05,
+        "work_vs_native_Ws_relative_difference": 0.027832579812685054,
+        "energy_note": "Reported separately: stress recovery is the primary test; nonlinear-elastic stored-energy definition must be checked if work differs."
+      },
+      "S7Coupon2D": {
+        "states": 51,
+        "engineering_strain_interval": [
+          0.0,
+          0.05
+        ],
+        "max_pointwise_relative_nominal_stress_error_nonzero": 2.930988785010413e-14,
+        "max_nominal_stress_absolute_error_Pa": 7.599592208862305e-07,
+        "max_reaction_and_reference_mean_stress_difference_over_peak": 3.3769798561220315e-15,
+        "max_left_right_force_imbalance_over_peak": 4.815399156406797e-15,
+        "max_spatial_Pxx_spread_over_peak": 3.5547156380231914e-14,
+        "max_axial_Green_strain_error": 7.840950111415168e-16,
+        "max_internal_eax_error_from_axial_Green": 5.759281940243e-16,
+        "max_axial_stretch_error": 8.881784197001252e-16,
+        "max_transverse_stretch_error_constant_Green_nu_assumption": 3.3306690738754696e-16,
+        "max_transverse_Pyy_Pzz_over_peak": 1.7789320114534717e-14,
+        "zero_state_energy_J": 0.0,
+        "boundary_work_trapezoid_J": 6.042425323791376e-05,
+        "last_native_Ws_integral_J": 5.878803001584487e-05,
+        "work_vs_native_Ws_relative_difference": 0.02783259145829331,
+        "energy_note": "Reported separately: stress recovery is the primary test; nonlinear-elastic stored-energy definition must be checked if work differs."
+      }
+    },
+    "dimension_comparison": {
+      "max_stress_2D_3D_difference_over_peak": 4.6211303294301704e-15
+    },
+    "interpretation_limits": [
+      "This tests faithful reproduction of the currently interpreted S7 curve, not whether the original experiment reported nominal/engineering measures.",
+      "Uniform uniaxial agreement does not validate the assumed multiaxial law, compressive behavior or loading-unloading paths.",
+      "No lattice geometry, finite-array or out-of-plane stability validation occurs in this test."
+    ],
+    "energy_followup": {
+      "exact_piecewise_linear_input_table_work_J": 6.042381408210257e-05,
+      "reaction_trapezoid_work_J": 6.042425323791364e-05,
+      "reaction_quadrature_relative_difference_to_exact": 7.267926027898497e-06,
+      "native_Ws_integral_J": 5.878803068192829e-05,
+      "native_Ws_relative_difference_to_path_work": -0.02707183293579607,
+      "separated_isochoric_volumetric_prediction_J": 5.878004411650652e-05,
+      "native_relative_difference_to_separated_prediction": 0.0001358720555899584,
+      "prediction_formula": "U_sep=[2(1+nu)/3]*integral(S dE)*V + [(1-2nu)/3]*0.5*S_final*E_final*V, for homogeneous uniaxial Green-strain proportional path and constant nu.",
+      "native_equations": "Ws=Wsvol+Wsiso; Wsvol=integrate(-pp,eelvol,0,eelvol); Wsiso=integrate(2*Gs,II2eel,0,II2eel); eax=sqrt(3)*sqrt(II2eel+eps^2)/(1+nu).",
+      "interpretation": "Native split energy differs from actual uniaxial loading-path work for this chosen nonlinear constant-Poisson extension. The split prediction explains almost all observed gap; the remaining0.014% prediction/native difference is not separately attributed. Do not call this model a validated conservative hyperelastic model.",
+      "reference_frame_check": "3D intV(1)=1.1e-11m3 matches initial volume; frame=material; native Ws_tot agrees with direct Ws integration. A simple missing-J integration factor does not explain the gap."
+    },
+    "stress_recovery_pass": true,
+    "conservative_energy_model_validated": false
+  },
+  "confirmed": [
+    "Current interpreted S7 table is faithfully recovered in uniform3D and plane-stress coupons over0..5%; no observed engineering/Green or stress conversion error.",
+    "Axial reaction, reference mean first-Piola stress, transverse stress freedom and homogeneous stretches agree.",
+    "2D/3D differences are numerical in this homogeneous test, not evidence of general lattice equivalence."
+  ],
+  "unresolved": [
+    "Original S7 experimental stress/strain measures are not fully specified.",
+    "The assumed multiaxial constant-nu nonlinear elastic material is not established as the original paper model.",
+    "Native split energy is not the actual uniaxial loading-path work; no blanket energy-validation claim.",
+    "No lattice literature error reduction follows from coupon recovery."
+  ],
+  "next_priority": "Resolve energy-consistent material representation using documented physical assumptions, and establish original finite-specimen CAD/loading; do not change E to fit S18.",
+  "stopped_after_frozen_two_cases": true
+}

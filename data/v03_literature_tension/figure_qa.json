@@ -1,0 +1,6 @@
+{
+  "clipped_text": [],
+  "backend": "Pythonmatplotlib",
+  "statistical_intervals": "none, deterministic calculations; no statistical band for digitization uncertainty",
+  "visual_review": "FinalPNG inspected: labels readable, no clipping or curve obscuration; sparse original reference vertices marked, all comparison curves unfiltered."
+}

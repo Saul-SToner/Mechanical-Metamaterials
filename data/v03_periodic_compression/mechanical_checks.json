@@ -1,0 +1,103 @@
+{
+  "metrics": {
+    "CompressionFine": {
+      "states": 7,
+      "segment_count_per_semicircle": 128,
+      "initial_normalized_secant_modulus": 0.0001830360305352037,
+      "initial_secant_Poisson_ratio": -0.18256870255444727,
+      "one_percent_compression_nominal_stress_Pa": -10036.525992341487,
+      "one_percent_compression_transverse_strain": -0.0018174398950729566,
+      "one_percent_compression_joint_rotation_deg": -0.428665762374647,
+      "one_percent_compression_macro_shear": 6.036549554127605e-06,
+      "max_endpoint_affine_constraint_error_m": 1.0662027223563506e-19,
+      "max_joint_rotation_constraint_error_rad": 4.336808689942018e-19,
+      "max_joint_rotation_spread_rad": 4.336808689942018e-19,
+      "max_force_imbalance_relative_to_peak_node_force": 7.749591077652931e-08,
+      "max_free_Pyy_Pxy_over_peak_Pxx": 4.244605823504163e-08,
+      "max_free_moment_sum_Nm": 3.5296126617265977e-16,
+      "max_PFtranspose_antisymmetry_over_peak_Pxx": 8.78049254991362e-08,
+      "native_energy_integral_discrepancy_J": 0.0,
+      "zero_state_energy_J": 5.353001565410432e-28,
+      "boundary_work_trapezoid_J": 6.133386318491924e-09,
+      "final_native_energy_J": 6.135997033459322e-09,
+      "boundary_work_relative_difference": -0.00042547526557823456,
+      "joint_rotation_signed_decreases_at_all_sampled_steps": true,
+      "joint_rotation_magnitude_increases_at_all_sampled_steps": true,
+      "sampled_load_compression_magnitude_monotone": true,
+      "compression_to_tension_end_rotation_magnitude_ratio": 0.9911057775748104,
+      "compression_to_tension_end_stress_magnitude_ratio": 0.9833144265216734,
+      "last_lattice_vectors": [
+        {
+          "case": "CompressionFine",
+          "axial_strain": -0.01,
+          "reference_direction_deg": 0,
+          "deformed_x_m": 0.0015840000000000001,
+          "deformed_y_m": 0.0,
+          "length_m": 0.0015840000000000001,
+          "vector_direction_change_deg": 0.0,
+          "joint_section_rotation_deg": -0.428665762374647,
+          "macro_polar_rotation_deg": -0.00017396230065199714
+        },
+        {
+          "case": "CompressionFine",
+          "axial_strain": -0.01,
+          "reference_direction_deg": 60,
+          "deformed_x_m": 0.0007920083644884243,
+          "deformed_y_m": 0.0013831223274647266,
+          "length_m": 0.0015938333106542452,
+          "vector_direction_change_deg": 0.20353316050949166,
+          "joint_section_rotation_deg": -0.428665762374647,
+          "macro_polar_rotation_deg": -0.00017396230065199714
+        },
+        {
+          "case": "CompressionFine",
+          "axial_strain": -0.01,
+          "reference_direction_deg": 120,
+          "deformed_x_m": -0.0007919916355115756,
+          "deformed_y_m": 0.0013831223274647269,
+          "length_m": 0.0015938249977496724,
+          "vector_direction_change_deg": -0.20405503860803187,
+          "joint_section_rotation_deg": -0.428665762374647,
+          "macro_polar_rotation_deg": -0.00017396230065199714
+        }
+      ]
+    },
+    "CompressionCoarse": {
+      "states": 7,
+      "segment_count_per_semicircle": 64,
+      "initial_normalized_secant_modulus": 0.00018311007156930812,
+      "initial_secant_Poisson_ratio": -0.18260084552033615,
+      "one_percent_compression_nominal_stress_Pa": -10040.573013960568,
+      "one_percent_compression_transverse_strain": -0.0018177681870037686,
+      "one_percent_compression_joint_rotation_deg": -0.4287421329424633,
+      "one_percent_compression_macro_shear": 6.038786101085933e-06,
+      "max_endpoint_affine_constraint_error_m": 9.147955830346444e-20,
+      "max_joint_rotation_constraint_error_rad": 4.336808689942018e-19,
+      "max_joint_rotation_spread_rad": 4.336808689942018e-19,
+      "max_force_imbalance_relative_to_peak_node_force": 4.36700593505676e-09,
+      "max_free_Pyy_Pxy_over_peak_Pxx": 2.2344746029110416e-09,
+      "max_free_moment_sum_Nm": 2.3383032723224605e-17,
+      "max_PFtranspose_antisymmetry_over_peak_Pxx": 8.075555389820208e-08,
+      "native_energy_integral_discrepancy_J": 0.0,
+      "zero_state_energy_J": 2.376523743500198e-29,
+      "boundary_work_trapezoid_J": 6.135859511344293e-09,
+      "final_native_energy_J": 6.138466722398177e-09,
+      "boundary_work_relative_difference": -0.00042473327164449515
+    }
+  },
+  "comparisons": {
+    "initial_modulus_difference_from_linear": -8.53083952746525e-05,
+    "one_percent_compression_stress_difference_from_linear": -0.008267695382174423,
+    "max_stress_curve_mesh_difference_over_peak_fine": 0.0004032293267778872,
+    "max_nonzero_pointwise_stress_mesh_difference": 0.00040451617032950305,
+    "one_percent_compression_joint_rotation_mesh_difference_deg": 7.63705678163779e-05,
+    "one_percent_compression_shear_mesh_difference": -2.2365469583279576e-09
+  },
+  "limits": [
+    "Seven small-compression states only; trapezoidal boundary work is approximate.",
+    "Periodic constraints impose affine endpoint displacement and common endpoint rotation; equality is not independent evidence of finite-array uniformity.",
+    "Cross-section rotation, macro polar rotation and lattice-vector direction are distinct.",
+    "No finite array, contact, out-of-plane stability, Timoshenko nonlinear comparison or 10% literature reproduction in this run."
+  ],
+  "sampled_monotonicity_limit": "Monotonicity is checked at six nonzero small-compression states, not proven between them or at larger compression."
+}

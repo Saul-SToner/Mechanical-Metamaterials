@@ -1,0 +1,106 @@
+{
+  "source": "Real COMSOL6.4, existing2x2finite3Dclipped geometry,40um mesh; linear Green-strain elastic E5.5286GPa,nu.34.",
+  "preloads": {
+    "Tension3DClamped": {
+      "states": [
+        0.0,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "stress_10pct_Pa": 47930.722017176886,
+      "last_raw_max_abs_w_m": 1.458579927653659e-07,
+      "max_force_imbalance_over_peak": 7.897159263504721e-09,
+      "coarse_boundary_work_Simpson_J": 1.101601678763195e-06,
+      "final_reference_energy_J": 1.0999921979789029e-06,
+      "coarse_work_energy_relative_difference": 0.0014631747272839668,
+      "max_reference_mean_stress_vs_reaction_difference_over_peak": 0.004231564734362829,
+      "raw_w_limit": "Includes thickness contraction and mesh-asymmetry effects; not identified as a buckling amplitude."
+    },
+    "Tension3DFreeTransverse": {
+      "states": [
+        0.0,
+        0.02,
+        0.05,
+        0.1
+      ],
+      "stress_10pct_Pa": 44328.37544117991,
+      "last_raw_max_abs_w_m": 1.4277583085811267e-07,
+      "max_force_imbalance_over_peak": 1.1456956343677392e-10,
+      "coarse_boundary_work_Simpson_J": 1.0125250071544575e-06,
+      "final_reference_energy_J": 1.0112063742686096e-06,
+      "coarse_work_energy_relative_difference": 0.0013040195546647482,
+      "max_reference_mean_stress_vs_reaction_difference_over_peak": 0.0011902671934345477,
+      "raw_w_limit": "Includes thickness contraction and mesh-asymmetry effects; not identified as a buckling amplitude."
+    }
+  },
+  "modes": {
+    "ModesClamped0": {
+      "mode_count": 8,
+      "strain": 0.0,
+      "min_real_frequency_Hz": 1549.2158990983019,
+      "max_imag_frequency_Hz": 0.0,
+      "negative_squared_frequency_modes_detected": 0,
+      "min_real_squared_angular_frequency_per_s2": 94750961.87155373,
+      "lowest_frequency_outofplane_L2_fraction": 0.999913183444296,
+      "lowest_sampled_outofplane_dominated_frequency_Hz": 1549.2158990983019,
+      "outofplane_dominated_classification": "Volume displacement L2 fraction >0.9; all returned modes retained."
+    },
+    "ModesClamped2": {
+      "mode_count": 8,
+      "strain": 0.02,
+      "min_real_frequency_Hz": 1579.3084471573202,
+      "max_imag_frequency_Hz": 0.0,
+      "negative_squared_frequency_modes_detected": 0,
+      "min_real_squared_angular_frequency_per_s2": 98467668.12622352,
+      "lowest_frequency_outofplane_L2_fraction": 0.9999126182128183,
+      "lowest_sampled_outofplane_dominated_frequency_Hz": 1579.3084471573202,
+      "outofplane_dominated_classification": "Volume displacement L2 fraction >0.9; all returned modes retained."
+    },
+    "ModesClamped10": {
+      "mode_count": 8,
+      "strain": 0.1,
+      "min_real_frequency_Hz": 1696.167737547984,
+      "max_imag_frequency_Hz": 0.0,
+      "negative_squared_frequency_modes_detected": 0,
+      "min_real_squared_angular_frequency_per_s2": 113578815.03060047,
+      "lowest_frequency_outofplane_L2_fraction": 0.9999093955554875,
+      "lowest_sampled_outofplane_dominated_frequency_Hz": 1696.167737547984,
+      "outofplane_dominated_classification": "Volume displacement L2 fraction >0.9; all returned modes retained."
+    },
+    "ModesFree10": {
+      "mode_count": 8,
+      "strain": 0.1,
+      "min_real_frequency_Hz": 1519.4687945285905,
+      "max_imag_frequency_Hz": 0.0,
+      "negative_squared_frequency_modes_detected": 0,
+      "min_real_squared_angular_frequency_per_s2": 91147194.87273836,
+      "lowest_frequency_outofplane_L2_fraction": 0.00028749466458413654,
+      "lowest_sampled_outofplane_dominated_frequency_Hz": 1689.4748249386978,
+      "outofplane_dominated_classification": "Volume displacement L2 fraction >0.9; all returned modes retained."
+    }
+  },
+  "boundary_effect_at10pct": -0.07515736096581238,
+  "limits": [
+    "Only2x2array, one mesh, no intentional imperfection, no contact or postbuckling path study. Not the S18 finite10x6model.",
+    "Eight eigenfrequencies closest to zero are sampled per state. This is not an exhaustive spectrum or proof of stability over the whole0..10%interval.",
+    "No critical strain can be assigned if no sign change was observed; no interpolation or extrapolation to a fictitious threshold.",
+    "Boundary sensitivity is specific to this small-array geometry. A lower small-array stress is not evidence of improved S18 reproduction.",
+    "Coarse four-point work quadrature and one-mesh stress mismatch limit quantitative accuracy."
+  ],
+  "midplane_cut_maximum_w_m": {
+    "Tension3DClamped": [
+      0.0,
+      2.307871253639552e-08,
+      5.8047057697164707e-08,
+      1.1635017155704974e-07
+    ],
+    "Tension3DFreeTransverse": [
+      0.0,
+      2.377534291760118e-08,
+      5.960035137871576e-08,
+      1.1952644978561268e-07
+    ]
+  },
+  "midplane_limit": "Maximum on cut plane at initial mid-thickness, not a converged buckling amplitude. Native Eval was unsupported for CutPlane; read-only MaxSurface re-evaluation succeeded without re-solving."
+}

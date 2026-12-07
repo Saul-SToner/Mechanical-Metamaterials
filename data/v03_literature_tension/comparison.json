@@ -1,0 +1,206 @@
+{
+  "literature_reference": "2015 Supplementary Fig18 theta180, 10x6 green curve, exact PDF vector extraction; current models have documented geometry/material/boundary differences.",
+  "reference_stress_10pct_Pa": 77803.65883740548,
+  "reference_limits": "Original curve vertices spaced about1.6% strain. Values between vertices are interpolated, not independent data. Existing stress extraction uncertainty estimate2500Pa is not a statistical confidence interval.",
+  "metrics": {
+    "TensileEuler10": {
+      "stress_10pct_Pa": 111487.00715839874,
+      "relative_error_10pct": 0.4329275618179462,
+      "relative_L2_curve_error_0_to_10pct": 0.35579864618025625,
+      "signed_errors_at_strains": {
+        "0.01": {
+          "stress_Pa": 10206.8329208756,
+          "reference_Pa": 10783.090148194591,
+          "relative_error": -0.05344082442039799
+        },
+        "0.02": {
+          "stress_Pa": 20593.172270391482,
+          "reference_Pa": 20330.266942698123,
+          "relative_error": 0.012931720396705648
+        },
+        "0.05": {
+          "stress_Pa": 52931.07311028223,
+          "reference_Pa": 40971.460994955625,
+          "relative_error": 0.29190104099043634
+        },
+        "0.1": {
+          "stress_Pa": 111487.00715839874,
+          "reference_Pa": 77803.65883740548,
+          "relative_error": 0.4329275618179462
+        }
+      }
+    },
+    "TensileTimoshenko10": {
+      "stress_10pct_Pa": 110374.20953337157,
+      "relative_error_10pct": 0.4186249230776177,
+      "relative_L2_curve_error_0_to_10pct": 0.34288639951556543,
+      "signed_errors_at_strains": {
+        "0.01": {
+          "stress_Pa": 10113.101498328508,
+          "reference_Pa": 10783.090148194591,
+          "relative_error": -0.06213326983807688
+        },
+        "0.02": {
+          "stress_Pa": 20402.586576091704,
+          "reference_Pa": 20330.266942698123,
+          "relative_error": 0.0035572397350913665
+        },
+        "0.05": {
+          "stress_Pa": 52428.58819940452,
+          "reference_Pa": 40971.460994955625,
+          "relative_error": 0.2796367746285515
+        },
+        "0.1": {
+          "stress_Pa": 110374.20953337157,
+          "reference_Pa": 77803.65883740548,
+          "relative_error": 0.4186249230776178
+        }
+      }
+    },
+    "PeriodicSolid": {
+      "stress_10pct_Pa": 115867.94621601618,
+      "relative_error_10pct": 0.4892351844038293,
+      "relative_L2_curve_error_0_to_10pct": 0.40641638070018443,
+      "signed_errors_at_strains": {
+        "0.01": {
+          "stress_Pa": 10562.251201916893,
+          "reference_Pa": 10783.090148194591,
+          "relative_error": -0.020480116853578645
+        },
+        "0.02": {
+          "stress_Pa": 21319.783366813506,
+          "reference_Pa": 20330.266942698123,
+          "relative_error": 0.048672082216351775
+        },
+        "0.05": {
+          "stress_Pa": 54874.58750438245,
+          "reference_Pa": 40971.460994955625,
+          "relative_error": 0.339336849890185
+        },
+        "0.1": {
+          "stress_Pa": 115867.94621601618,
+          "reference_Pa": 77803.65883740548,
+          "relative_error": 0.4892351844038292
+        }
+      }
+    },
+    "OriginalFinite10x6": {
+      "stress_10pct_Pa": 95391.87677569712,
+      "relative_error_10pct": 0.2260590080351824,
+      "relative_L2_curve_error_0_to_10pct": 0.16647710817089983,
+      "signed_errors_at_strains": {
+        "0.01": {
+          "stress_Pa": 8623.961371810896,
+          "reference_Pa": 10783.090148194591,
+          "relative_error": -0.20023284111606887
+        },
+        "0.02": {
+          "stress_Pa": 17421.330061862165,
+          "reference_Pa": 20330.266942698123,
+          "relative_error": -0.14308404749602854
+        },
+        "0.05": {
+          "stress_Pa": 44955.64393527365,
+          "reference_Pa": 40971.460994955625,
+          "relative_error": 0.09724288183935048
+        },
+        "0.1": {
+          "stress_Pa": 95391.87677569712,
+          "reference_Pa": 77803.65883740548,
+          "relative_error": 0.2260590080351823
+        }
+      }
+    },
+    "RevisedFinite10x6": {
+      "stress_10pct_Pa": 116677.08442683639,
+      "relative_error_10pct": 0.49963492938897386,
+      "relative_L2_curve_error_0_to_10pct": 0.4136511643256489,
+      "signed_errors_at_strains": {
+        "0.01": {
+          "stress_Pa": 10558.914766982256,
+          "reference_Pa": 10783.090148194591,
+          "relative_error": -0.02078953047145482
+        },
+        "0.02": {
+          "stress_Pa": 21329.895328513354,
+          "reference_Pa": 20330.266942698123,
+          "relative_error": 0.04916946681677792
+        },
+        "0.05": {
+          "stress_Pa": 55032.294589773184,
+          "reference_Pa": 40971.460994955625,
+          "relative_error": 0.34318604348887427
+        },
+        "0.1": {
+          "stress_Pa": 116677.08442683639,
+          "reference_Pa": 77803.65883740548,
+          "relative_error": 0.4996349293889739
+        }
+      }
+    },
+    "RevisedFinite10x10": {
+      "stress_10pct_Pa": 117514.91319504697,
+      "relative_error_10pct": 0.5104034302632257,
+      "relative_L2_curve_error_0_to_10pct": 0.4232342427484448,
+      "signed_errors_at_strains": {
+        "0.01": {
+          "stress_Pa": 10623.96069454568,
+          "reference_Pa": 10783.090148194591,
+          "relative_error": -0.014757314597388826
+        },
+        "0.02": {
+          "stress_Pa": 21463.415530392438,
+          "reference_Pa": 20330.266942698123,
+          "relative_error": 0.055737024550053915
+        },
+        "0.05": {
+          "stress_Pa": 55393.98405713715,
+          "reference_Pa": 40971.460994955625,
+          "relative_error": 0.352013882637898
+        },
+        "0.1": {
+          "stress_Pa": 117514.91319504697,
+          "reference_Pa": 77803.65883740548,
+          "relative_error": 0.5104034302632257
+        }
+      }
+    }
+  },
+  "numerical_checks": {
+    "TensileEuler10": {
+      "states": 16,
+      "max_free_Pyy_Pxy_over_peak_Pxx": 3.273941629853333e-09,
+      "max_reaction_imbalance_over_peak_node_force": 4.963788775057316e-09,
+      "max_moment_sum_Nm": 2.2851722042636484e-16,
+      "native_energy_integral_difference_J": 0.0,
+      "boundary_work_relative_difference": 0.00043669980350702353,
+      "energy_check_note": "Trapezoid quadrature over 16 actual load states.",
+      "ten_percent_joint_section_rotation_deg": 4.523471340206504
+    },
+    "TensileTimoshenko10": {
+      "states": 16,
+      "max_free_Pyy_Pxy_over_peak_Pxx": 7.268778209212444e-11,
+      "max_reaction_imbalance_over_peak_node_force": 8.829056609491302e-11,
+      "max_moment_sum_Nm": 1.88623649441692e-18,
+      "native_energy_integral_difference_J": 0.0,
+      "boundary_work_relative_difference": 8.887555703673833e-05,
+      "energy_check_note": "Trapezoid quadrature over 16 actual load states.",
+      "ten_percent_joint_section_rotation_deg": 4.480759348904993
+    }
+  },
+  "controlled_element_change": {
+    "Timoshenko_over_Euler_10pct_minus1": -0.009981410869215779,
+    "note": "Same periodic geometry, E, nu, mesh subdivision, load and solver scaling; changing only beam formulation."
+  },
+  "material_distinction": {
+    "current_E_Pa": 5528601845.106771,
+    "Ma2016_E_Pa": 3230000000.0,
+    "current_over_Ma_E_minus1": 0.7116414381135516,
+    "note": "Do not treat different papers/material descriptions as interchangeable or fit an intermediate E. Original2015 uses measured nonlinear PI curve; current linear initial-slope approximation is not that law."
+  },
+  "limits": [
+    "No nonlinear mesh refinement to10% this run; prior convergence was limited to1%.",
+    "Periodic beam vs finite3D reference is a model comparison, not exact reproduction.",
+    "Beam rotation is not a finite-array uniformity or out-of-plane stability result."
+  ]
+}

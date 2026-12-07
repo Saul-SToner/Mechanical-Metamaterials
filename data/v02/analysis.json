@@ -1,0 +1,556 @@
+{
+  "cases": [
+    {
+      "name": "FiniteComp2D",
+      "config": {
+        "name": "FiniteComp2D",
+        "nx": 4,
+        "ny": 4,
+        "dim": 2,
+        "periodic": false,
+        "hmax": 40.0,
+        "loads": "range(0,-0.01,-0.05)"
+      },
+      "steps": 6,
+      "stress_final_Pa": -16956.15877315399,
+      "max_Green_E11_final": 0.006906131186792388,
+      "max_mises_final_Pa": 19252415.464427996,
+      "area_fraction_initial": 0.19159696915441313,
+      "stress_measure": "RIGHT_CLAMP_NODAL_REACTION_DIVIDED_BY_INITIAL_MACRO_AREA",
+      "equilibrium_checks": {
+        "max_relative_force_imbalance": 2.955550471777648e-11,
+        "max_virial_vs_clamp_force_relative_error": 2.25321291556695e-15,
+        "final_external_work_trapezoid_J": 8.402567131975737e-07,
+        "final_stored_energy_J": 8.405357292241416e-07,
+        "relative_work_energy_difference": 0.0003319502275357174,
+        "max_raw_volume_average_PK_relative_difference": 0.02436901243242913
+      },
+      "valid_nodes": 19,
+      "missing_nodes": 4,
+      "triangle_cells": 24,
+      "final_rotation_stats": [
+        5,
+        -0.05,
+        -0.07540379419429136,
+        0.4591696859398742,
+        1.504296603418334,
+        -2.346407462930447,
+        1.0347483119396557,
+        3.1928988557686955,
+        -2.6206997094267908,
+        0.646085928463322,
+        1.6477126619726497,
+        0.0
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness"
+    },
+    {
+      "name": "FiniteComp2DSmall",
+      "config": {
+        "name": "FiniteComp2DSmall",
+        "nx": 2,
+        "ny": 2,
+        "dim": 2,
+        "periodic": false,
+        "primitive": false,
+        "hmax": 40.0,
+        "loads": "range(0,-0.01,-0.05)"
+      },
+      "steps": 6,
+      "stress_final_Pa": -8534.722924099533,
+      "max_Green_E11_final": 0.006254483363540906,
+      "max_mises_final_Pa": 17343123.490927864,
+      "area_fraction_initial": 0.16690468353427948,
+      "stress_measure": "RIGHT_CLAMP_NODAL_REACTION_DIVIDED_BY_INITIAL_MACRO_AREA",
+      "equilibrium_checks": {
+        "max_relative_force_imbalance": 1.5797805171054788e-11,
+        "max_virial_vs_clamp_force_relative_error": 1.5067537973321051e-15,
+        "final_external_work_trapezoid_J": 1.062745391549378e-07,
+        "final_stored_energy_J": 1.063308669503248e-07,
+        "relative_work_energy_difference": 0.0005297407705075257,
+        "max_raw_volume_average_PK_relative_difference": 0.02524070225047811
+      },
+      "valid_nodes": 4,
+      "missing_nodes": 4,
+      "triangle_cells": 2,
+      "final_rotation_stats": [
+        5,
+        -0.05,
+        0.06573030198976332,
+        9.134840420352286e-06,
+        1.8269680840704572e-05,
+        -3.384075060462844,
+        0.004199267597348907,
+        0.008607926079547745,
+        -3.3798781195787204,
+        0.0001969211407186755,
+        0.000393842281437351,
+        0.0
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness"
+    },
+    {
+      "name": "FiniteComp3D",
+      "config": {
+        "name": "FiniteComp3D",
+        "nx": 2,
+        "ny": 2,
+        "dim": 3,
+        "periodic": false,
+        "primitive": false,
+        "hmax": 40.0,
+        "loads": "range(0,-0.01,-0.05)"
+      },
+      "steps": 6,
+      "stress_final_Pa": -8543.65647278027,
+      "max_Green_E11_final": 0.00623199750529424,
+      "max_mises_final_Pa": 17326778.18264942,
+      "area_fraction_initial": 0.16690466343423113,
+      "stress_measure": "RIGHT_CLAMP_NODAL_REACTION_DIVIDED_BY_INITIAL_MACRO_AREA",
+      "equilibrium_checks": {
+        "max_relative_force_imbalance": 7.683871061910804e-10,
+        "max_virial_vs_clamp_force_relative_error": 3.3005743141218762e-15,
+        "final_external_work_trapezoid_J": 1.0640515504238971e-07,
+        "final_stored_energy_J": 1.064594812690627e-07,
+        "relative_work_energy_difference": 0.0005102995620999562,
+        "max_raw_volume_average_PK_relative_difference": 0.012945677352799029
+      },
+      "valid_nodes": 4,
+      "missing_nodes": 4,
+      "triangle_cells": 2,
+      "final_rotation_stats": [
+        5,
+        -0.05,
+        0.0660624644622281,
+        0.00017763313258185864,
+        0.0003552662651637173,
+        -3.382971147000414,
+        0.005019344695699098,
+        0.012508949034095274,
+        -3.3793018203938217,
+        0.004831672717677815,
+        0.00966334543535563,
+        1.8119472596322418e-08
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness"
+    },
+    {
+      "name": "PeriodicCell2D",
+      "config": {
+        "name": "PeriodicCell2D",
+        "nx": 1,
+        "ny": 2,
+        "dim": 2,
+        "periodic": true,
+        "hmax": 40.0,
+        "loads": "range(0,-0.01,-0.05)"
+      },
+      "steps": 6,
+      "stress_final_Pa": -23893.858136199957,
+      "max_Green_E11_final": 0.010106252243118306,
+      "max_mises_final_Pa": 65169894.80147049,
+      "area_fraction_initial": 0.19982773779060461,
+      "stress_measure": "BOUNDARY_REACTION_VIRIAL_FIRST_PIOLA_Pxx",
+      "equilibrium_checks": {
+        "final_external_work_trapezoid_J": 1.476965666568898e-07,
+        "final_stored_energy_J": 1.477521447817389e-07,
+        "relative_work_energy_difference": 0.0003761578211348379,
+        "max_raw_volume_average_PK_relative_difference": 0.024625035915454237
+      },
+      "valid_nodes": 5,
+      "missing_nodes": 0,
+      "triangle_cells": 2,
+      "final_rotation_stats": [
+        5,
+        -0.05,
+        1.5014118802175389e-07,
+        0.002451083739340417,
+        0.004902167478680834,
+        -1.7625755665273886,
+        0.027951839885561595,
+        0.08543278003038801,
+        -1.7556748413747207,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness",
+      "periodic_residual_max_m": 2.710506753151866e-19
+    },
+    {
+      "name": "PeriodicSuper2D",
+      "config": {
+        "name": "PeriodicSuper2D",
+        "nx": 2,
+        "ny": 4,
+        "dim": 2,
+        "periodic": true,
+        "hmax": 40.0,
+        "loads": "range(0,-0.01,-0.05)"
+      },
+      "steps": 6,
+      "stress_final_Pa": -23928.10296048859,
+      "max_Green_E11_final": 0.010128024215395402,
+      "max_mises_final_Pa": 65263372.77046245,
+      "area_fraction_initial": 0.1998277331398494,
+      "stress_measure": "BOUNDARY_REACTION_VIRIAL_FIRST_PIOLA_Pxx",
+      "equilibrium_checks": {
+        "final_external_work_trapezoid_J": 5.916247713798626e-07,
+        "final_stored_energy_J": 5.918481320028121e-07,
+        "relative_work_energy_difference": 0.0003773951641846573,
+        "max_raw_volume_average_PK_relative_difference": 0.024605913740271712
+      },
+      "valid_nodes": 13,
+      "missing_nodes": 0,
+      "triangle_cells": 12,
+      "final_rotation_stats": [
+        5,
+        -0.05,
+        -2.827757991644843e-05,
+        0.0025276864085805504,
+        0.0063861448113818,
+        -1.7570581838179167,
+        0.01804214772396191,
+        0.0861239071389257,
+        -1.7541212955596535,
+        0.001430780690118313,
+        0.0037778708515352477,
+        0.0
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness",
+      "periodic_residual_max_m": 2.913063588592254e-09
+    },
+    {
+      "name": "Primitive2D",
+      "config": {
+        "name": "Primitive2D",
+        "nx": 1,
+        "ny": 1,
+        "dim": 2,
+        "periodic": true,
+        "primitive": true,
+        "hmax": 40.0,
+        "loads": "range(0,-0.01,-0.05)"
+      },
+      "steps": 6,
+      "stress_final_Pa": -23820.41874901078,
+      "max_Green_E11_final": 0.009058295905351663,
+      "max_mises_final_Pa": 56868932.17295033,
+      "area_fraction_initial": 0.1998277442346429,
+      "stress_measure": "BOUNDARY_REACTION_VIRIAL_FIRST_PIOLA_Pxx",
+      "equilibrium_checks": {
+        "final_external_work_trapezoid_J": 7.36140915848761e-08,
+        "final_stored_energy_J": 7.363421695982512e-08,
+        "relative_work_energy_difference": 0.00027331552883899944,
+        "max_raw_volume_average_PK_relative_difference": 0.02478856484566779
+      },
+      "valid_nodes": 4,
+      "missing_nodes": 0,
+      "triangle_cells": 2,
+      "final_rotation_stats": [
+        5,
+        -0.05,
+        -3.58336585128378e-15,
+        1.7260008034897214e-15,
+        3.4520016069794427e-15,
+        -1.756354342013132,
+        0.002075701775322015,
+        0.005827962625718719,
+        null,
+        null,
+        null,
+        0.0
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness",
+      "periodic_residual_max_m": 2.5759642569944174e-19
+    },
+    {
+      "name": "Tensile10x6",
+      "config": {
+        "name": "Tensile10x6",
+        "nx": 10,
+        "ny": 6,
+        "dim": 2,
+        "periodic": false,
+        "hmax": 40.0,
+        "loads": "range(0,0.01,0.1)"
+      },
+      "steps": 11,
+      "stress_final_Pa": 43135.624270793545,
+      "max_Green_E11_final": 0.013299926665253873,
+      "max_mises_final_Pa": 46054059.6495374,
+      "area_fraction_initial": 0.19763286068998168,
+      "stress_measure": "RIGHT_CLAMP_NODAL_REACTION_DIVIDED_BY_INITIAL_MACRO_AREA",
+      "equilibrium_checks": {
+        "max_relative_force_imbalance": 6.378687619161594e-11,
+        "max_virial_vs_clamp_force_relative_error": 2.1162757501656195e-15,
+        "final_external_work_trapezoid_J": 1.5180186283155338e-05,
+        "final_stored_energy_J": 1.518271088259539e-05,
+        "relative_work_energy_difference": 0.00016628120363845473,
+        "max_raw_volume_average_PK_relative_difference": 0.04745024599161741
+      },
+      "valid_nodes": 70,
+      "missing_nodes": 4,
+      "triangle_cells": 110,
+      "final_rotation_stats": [
+        10,
+        0.1,
+        0.31716853664988803,
+        0.7087555153419572,
+        3.5402057818330417,
+        5.076952767325404,
+        1.5946877327089264,
+        6.620315745609516,
+        5.205869234188957,
+        0.9196017156492846,
+        3.8915099723669733,
+        0.0
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness"
+    },
+    {
+      "name": "Tensile2D",
+      "config": {
+        "name": "Tensile2D",
+        "nx": 2,
+        "ny": 2,
+        "dim": 2,
+        "periodic": false,
+        "hmax": 40.0,
+        "loads": "range(0,0.01,0.1)"
+      },
+      "steps": 11,
+      "stress_final_Pa": 21634.123553167792,
+      "max_Green_E11_final": 0.014805520510889979,
+      "max_mises_final_Pa": 38012337.9287685,
+      "area_fraction_initial": 0.16690468353427948,
+      "stress_measure": "RIGHT_CLAMP_NODAL_REACTION_DIVIDED_BY_INITIAL_MACRO_AREA",
+      "equilibrium_checks": {
+        "max_relative_force_imbalance": 2.510788106890986e-11,
+        "max_virial_vs_clamp_force_relative_error": 2.889816196407759e-15,
+        "final_external_work_trapezoid_J": 4.971411087208889e-07,
+        "final_stored_energy_J": 4.971775190163855e-07,
+        "relative_work_energy_difference": 7.323399410461893e-05,
+        "max_raw_volume_average_PK_relative_difference": 0.047595263881318774
+      },
+      "valid_nodes": 4,
+      "missing_nodes": 4,
+      "triangle_cells": 2,
+      "final_rotation_stats": [
+        10,
+        0.1,
+        0.001587859312458446,
+        1.3923272810726479e-05,
+        2.7846545621452957e-05,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        0.0
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness"
+    },
+    {
+      "name": "Tensile2DFine",
+      "config": {
+        "name": "Tensile2DFine",
+        "nx": 2,
+        "ny": 2,
+        "dim": 2,
+        "periodic": false,
+        "hmax": 25.0,
+        "loads": "range(0,0.01,0.1)"
+      },
+      "steps": 11,
+      "stress_final_Pa": 21597.864284780255,
+      "max_Green_E11_final": 0.014755519537730716,
+      "max_mises_final_Pa": 38465950.71013509,
+      "area_fraction_initial": 0.1669046553282582,
+      "stress_measure": "RIGHT_CLAMP_NODAL_REACTION_DIVIDED_BY_INITIAL_MACRO_AREA",
+      "equilibrium_checks": {
+        "max_relative_force_imbalance": 3.387710803586758e-11,
+        "max_virial_vs_clamp_force_relative_error": 3.358430092008197e-15,
+        "final_external_work_trapezoid_J": 4.963334619732914e-07,
+        "final_stored_energy_J": 4.963684031646135e-07,
+        "relative_work_energy_difference": 7.03936654696932e-05,
+        "max_raw_volume_average_PK_relative_difference": 0.04757771020548236
+      },
+      "valid_nodes": 4,
+      "missing_nodes": 4,
+      "triangle_cells": 2,
+      "final_rotation_stats": [
+        10,
+        0.1,
+        0.0029750886401622607,
+        6.26501727639115e-05,
+        0.000125300345527823,
+        7.512927357983008,
+        0.004381644719518733,
+        0.009078066484042857,
+        7.508548684026646,
+        0.00017795847501478335,
+        0.0003559169500295667,
+        0.0
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness"
+    },
+    {
+      "name": "TensileS7Elastic",
+      "config": {
+        "name": "TensileS7Elastic",
+        "nx": 10,
+        "ny": 6,
+        "dim": 2,
+        "periodic": false,
+        "primitive": false,
+        "hmax": 40,
+        "loads": "range(0,0.01,0.1)",
+        "E_Pa": 5528601845.106771,
+        "material_source": "S7 measured curve, origin regression 0.5%-2% constituent strain; linear approximation"
+      },
+      "steps": 11,
+      "stress_final_Pa": 95391.87677569712,
+      "max_Green_E11_final": 0.013299926665253868,
+      "max_mises_final_Pa": 101845823.66123533,
+      "area_fraction_initial": 0.19763286068998168,
+      "stress_measure": "RIGHT_CLAMP_NODAL_REACTION_DIVIDED_BY_INITIAL_MACRO_AREA",
+      "equilibrium_checks": {
+        "max_relative_force_imbalance": 6.094646197131194e-11,
+        "max_virial_vs_clamp_force_relative_error": 1.3983176232960733e-15,
+        "final_external_work_trapezoid_J": 3.357008235777736e-05,
+        "final_stored_energy_J": 3.357566535969595e-05,
+        "relative_work_energy_difference": 0.00016628119975520457,
+        "max_raw_volume_average_PK_relative_difference": 0.04745024596580575
+      },
+      "valid_nodes": 70,
+      "missing_nodes": 4,
+      "triangle_cells": 110,
+      "final_rotation_stats": [
+        10,
+        0.1,
+        0.31716853665025513,
+        0.7087555153424112,
+        3.540205781835769,
+        5.076952767326413,
+        1.5946877327098679,
+        6.620315745609703,
+        5.205869234188859,
+        0.9196017156494378,
+        3.891509972367155,
+        0.0
+      ],
+      "scope": "Equilibrium observations; convergence does not establish stability or branch uniqueness"
+    }
+  ],
+  "mesh": {
+    "same_geometry_hmax_um": [
+      40,
+      25
+    ],
+    "max_relative_stress_change": 0.0016788358288318702,
+    "final_relative_stress_change": 0.0016788358288318702,
+    "predeclared_tolerance": 0.03,
+    "pass": true,
+    "limitation": "Two levels, 2x2 finite array, global stress only; does not establish convergence of peak notch stress, large array, rotation, or 3D buckling."
+  },
+  "literature_comparison": {
+    "Tensile2D": {
+      "strain_interval": [
+        0.01,
+        0.1
+      ],
+      "relative_errors": [
+        -0.828132201457767,
+        -0.8148998661382676,
+        -0.795461864381899,
+        -0.7748048619032641,
+        -0.7590180656890452,
+        -0.7523797307061455,
+        -0.7464494539526441,
+        -0.7406064992740379,
+        -0.7286684784067601,
+        -0.7219395093182069
+      ],
+      "rms_relative_error": 0.7670051988395835,
+      "endpoint_reference_Pa": 77803.65883740548,
+      "endpoint_COMSOL_Pa": 21634.123553167792,
+      "predeclared_acceptance_relative": 0.15,
+      "pass": false,
+      "interpretation": "Graph-derived published FEA; 2D linear constitutive approximation, not full 3D nonlinear experimental reproduction."
+    },
+    "Tensile2DFine": {
+      "strain_interval": [
+        0.01,
+        0.1
+      ],
+      "relative_errors": [
+        -0.828398585237499,
+        -0.8151886743058727,
+        -0.79578327772903,
+        -0.7751614295247885,
+        -0.7594027255160705,
+        -0.7527784017130041,
+        -0.7468614253747501,
+        -0.7410320839089315,
+        -0.729118273559804,
+        -0.7224055448354223
+      ],
+      "rms_relative_error": 0.7673789575839279,
+      "endpoint_reference_Pa": 77803.65883740548,
+      "endpoint_COMSOL_Pa": 21597.864284780255,
+      "predeclared_acceptance_relative": 0.15,
+      "pass": false,
+      "interpretation": "Graph-derived published FEA; 2D linear constitutive approximation, not full 3D nonlinear experimental reproduction."
+    },
+    "Tensile10x6": {
+      "strain_interval": [
+        0.01,
+        0.1
+      ],
+      "relative_errors": [
+        -0.6383501736677722,
+        -0.6125078380961563,
+        -0.5740872780088965,
+        -0.533666641913149,
+        -0.503833467933519,
+        -0.49318420626067266,
+        -0.48424493325739904,
+        -0.4757054786825591,
+        -0.45524384074919416,
+        -0.4455836021678799
+      ],
+      "rms_relative_error": 0.5254229217519308,
+      "endpoint_reference_Pa": 77803.65883740548,
+      "endpoint_COMSOL_Pa": 43135.624270793545,
+      "predeclared_acceptance_relative": 0.15,
+      "pass": false,
+      "interpretation": "Graph-derived published FEA; 2D linear constitutive approximation, not full 3D nonlinear experimental reproduction."
+    },
+    "TensileS7Elastic": {
+      "strain_interval": [
+        0.01,
+        0.1
+      ],
+      "relative_errors": [
+        -0.2002328411160689,
+        -0.14308404749602857,
+        -0.0581192557237769,
+        0.0312685855665077,
+        0.0972428818393504,
+        0.12079309294961435,
+        0.140561765461134,
+        0.1594462632127082,
+        0.20469596284791094,
+        0.2260590080351824
+      ],
+      "rms_relative_error": 0.15071588837722502,
+      "endpoint_reference_Pa": 77803.65883740548,
+      "endpoint_COMSOL_Pa": 95391.87677569712,
+      "predeclared_acceptance_relative": 0.15,
+      "pass": false,
+      "interpretation": "Graph-derived published FEA; 2D linear constitutive approximation, not full 3D nonlinear experimental reproduction."
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "real_COMSOL_solves_completed": 4,
+  "stored_states_per_case": 32,
+  "interface_connection": true,
+  "model_reloaded": true,
+  "global_initial_stiffness_check": "Both widths within 0.25% of slender curved-beam small-strain theory",
+  "mesh_global_curve_max_relative_change": 0.007842863572422365,
+  "literature_full_reproduction_validated": false,
+  "engineering_variant_global_energy_residual_simpson": 0.007416175829501714,
+  "energy_warning": "Uniaxial-data diagnostic retains an approximately0.74% work-energy mismatch and unknown multiaxial finite-strain validity. Do not adopt it solely because of closer curve agreement.",
+  "legacy_stress_measure_check": {
+    "last_strain": 0.1,
+    "raw_spatial_Pxx_average_Pa": 99918.24479184378,
+    "reference_area_Pxx_average_Pa": 95392.10237211981,
+    "reaction_nominal_Pa": 95391.87677569712,
+    "raw_spatial_average_error_vs_reaction": 0.047450245965805715,
+    "reference_area_average_error_vs_reaction": 2.3649437490558256e-06,
+    "reaction_difference_from_S18": 0.2260590080351823,
+    "original_model_not_saved": true
+  },
+  "previous_files_verified_unchanged": 1068,
+  "existing_PDF_unchanged": true,
+  "wall_s_for_four_mechanical_jobs": 119.70390780000025,
+  "figure_visual_review": "Comparison and actual deformation PNGs inspected; labels readable and no cropping; deterministic states, native connectivity, scale1.",
+  "stage_stopped": true
+}
