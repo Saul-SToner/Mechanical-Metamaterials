@@ -1,13 +1,13 @@
-# Attribution and sharing
+# 资料来源与共享范围
 
-The repository is private. No collaborators have been invited. No third-party paper PDF, COMSOL vendor MPH, third-party repository source, license key/server details or unrelated local log is included.
+本仓库为私有科研仓库，目前未邀请合作者。仓库不包含第三方论文 PDF、COMSOL 官方商业模型、第三方仓库源码、许可证密钥或服务器信息，也不包含与本项目无关的本地日志。
 
-The Chinese progress report is an existing project-authored report dated2026-12-05, not a copy of a paper. Its reproduced S18 crop is credited to Jang et al., Nature Communications6,6566(2015), DOI10.1038/ncomms7566, under CC BY4.0, and identified as cropped. The original article's license statement was checked locally; the paper itself is excluded. [CC BY4.0](https://creativecommons.org/licenses/by/4.0/).
+仓库中的中文阶段性汇报为项目自行撰写，日期 2026-12-05，不是论文副本。其中复现的 S18 局部图注明来源为 Jang 等，*Nature Communications* 6, 6566 (2015)，DOI 10.1038/ncomms7566，按 CC BY 4.0 使用并说明为裁剪图像；原文许可声明已在本地核对，论文本身不随仓库分发。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
 
-Digitized numeric literature curves are labelled by paper and figure in data/literature. They are graphical readings, not original experiment files or author-supplied simulation data. The2016 figure extracts and their comparisons are retained for private scholarly analysis; no2016 paper image or PDF is distributed. Rights must be revisited before any public release.
+`data/literature` 中的数值曲线均按论文与图号标注，属于图读数据，不是原始实验文件或作者提供的仿真数据。2016 年文献的图线提取与对照仅用于内部学术分析，不随仓库分发该论文的图像或 PDF；若未来公开共享，需重新确认使用权限。
 
-COMSOL's official incremental arc-length model is linked as a learning reference only. Project-generated response data are included; the commercial model file and exported vendor model source are excluded. Required modules do not supply any license entitlement.
+COMSOL 官方增量弧长模型仅作为学习参考链接。仓库包含本项目自行生成的响应数据，不包含该商业模型文件及其导出源码。所需模块不附带任何许可证授权。
 
-GitHub reviews informed numerical checks; no external repository was installed or its code incorporated. Selected references: MPh, fenics_arclength, DifFlexMM, UnitcellEngine and OpenSG. Review notes are not claims that these tools produced the finite-element results here.
+仓库调研仅用于数值检查参考，未安装或引入任何外部仓库代码。参考过的项目包括 MPh、fenics_arclength、DifFlexMM、UnitcellEngine 与 OpenSG；相关笔记不代表这些工具参与生成了本仓库的有限元结果。
 
-Public release, collaborators, third-party permissions and a future open-source license remain subject to research-owner/supervisor decisions. Access to this private repository is not permission to redistribute.
+公开范围、合作者邀请、第三方授权及未来开源许可证均由研究负责人与导师决定。获得本私有仓库访问权限不代表拥有再分发权利。

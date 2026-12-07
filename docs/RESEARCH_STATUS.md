@@ -1,27 +1,27 @@
-# Research status
+# 研究状态
 
-This snapshot collects completed studies rather than claiming an exact reproduction of every paper figure. All finite-element responses were computed with real COMSOL 6.4. Python handles geometry preparation, data reduction and plotting.
+本快照汇总已完成的研究，不宣称逐图精确复现文献。全部有限元结果由真实 COMSOL 6.4 计算，Python 用于几何准备、数据整理与绘图。
 
-| Study | Existing evidence | Main restriction |
+| 研究内容 | 现有证据 | 主要限制 |
 |---|---|---|
-| Official incremental arc-length example | 168 computed points; snap-back and a negative-load branch; normalized distance to the model's stored reference about 5.28e-5 RMS | Learning/solver exercise, not an independent experiment; vendor MPH excluded |
-| Isolated horseshoe members | Nonlinear solid-element tensile calculations for selected widths and strain measures | Not a topology survey or full material identification |
-| Triangular periodic beam | Nonlinear tension to40%; two meshes; compression to1% | Ideal in-plane periodic model |
-| Finite triangular arrays | Original clipped and complete-edge/end-tab models, 2D and selected3D states | Free boundaries change kinematics; exact source CAD unavailable |
-| Material comparison | Homogeneous coupons, measured-curve interpretations, constant-Poisson and constant-bulk alternatives | Constitutive assumptions remain; no material fitting to lattice curves |
-|4x4 compression stability |5% state contains a514.18iHz out-of-plane tangent mode | Not a stable postbuckling path or a located critical load |
-|2x2 tensile stability | Selected0%,2%,10% preload states and returned eigenmodes examined | Does not establish compression stability or all-mode/global stability |
+| 官方增量弧长算例 | 168 个计算点；含回跳与负载荷分支；与模型内置参考表的归一化距离 RMS 约 5.28×10⁻⁵ | 软件学习算例，不是独立实验；不随仓库分发官方 MPH |
+| 单曲梁构件 | 若干宽度与应力度量下的非线性实体单元拉伸计算 | 不是拓扑调查，也不是完整材料参数识别 |
+| 三角周期梁 | 非线性拉伸至 40%；两级网格；压缩至 1% | 理想面内周期模型 |
+| 有限三角阵列 | 原矩形裁切与完整边缘/端块模型，二维及部分三维状态 | 自由边界改变运动学；原始 CAD 不可得 |
+| 材料对照 | 均匀试样、实测曲线解释、恒定泊松比与恒定体积模量替代方案 | 本构假设仍存在；未对晶格曲线调参 |
+| 4×4 压缩稳定性 | 5% 状态含 514.18i Hz 面外切线模态 | 不是稳定后屈曲路径，也未定位临界载荷 |
+| 2×2 拉伸稳定性 | 考察 0%、2%、10% 预载状态及返回特征模态 | 不能证明压缩稳定性或全模态/全局稳定性 |
 
-No completed Kagome, honeycomb, kirigami or electromagnetic model was identified in the reviewed local results. These are future directions, not current simulation achievements. Geometry variants, array sizes and discretizations within the triangular family are not different lattice topologies.
+在已复核的本地结果中，没有已完成的 Kagome、蜂窝、剪纸或电磁模型；这些属于未来方向，不是当前仿真成果。三角晶格族内的几何变体、阵列规模与离散方式不算不同晶格拓扑。
 
-## Literature comparisons retained
+## 保留的文献对照
 
-The original2015 S18 comparison is still unresolved:95.392kPa versus a digitized77.804kPa at10% tension (+22.6%). Complete-edge reconstructions change the transverse response but have approximately+50% to+58% axial stress differences. These are different models, not a single evolving error statistic.
+2015 年 S18 对照仍未解决：10% 拉伸处为 95.392 kPa，图读参考为 77.804 kPa（+22.6%）。完整边缘重建改变了横向响应，但轴向应力偏差约为 +50% 至 +58%。这些是不同模型的结果，不是同一个误差统计的演化。
 
-For the2016 independent beam benchmark, the10–40% normalized curve has an estimated relative L2 difference of1.69% against Fig8 horizontal FEA and15.91% against Fig6. Two-mesh stress differences are about0.0103%. Fig5b and Fig8 agree closely at30–40%, while Fig6 differs. All references and the verification record are retained. Graph reading uncertainty is not a statistical confidence interval. The Fig6 discrepancy is deferred, with origin unresolved; it is not declared a paper error.
+2016 年独立梁基准中，10%–40% 归一化曲线相对 L2 差异约为：对 Fig.8 水平拉伸有限元 1.69%，对 Fig.6 为 15.91%；两级网格应力差约 0.0103%。Fig.5b 与 Fig.8 在 30%–40% 接近，Fig.6 存在差异。全部参考与核对记录均保留；图读不确定性不是统计置信区间。Fig.6 的差异暂缓处理，来源尚未解释，也不判定为论文错误。
 
-## Incomplete and unsuccessful studies
+## 未完成与未成功的研究
 
-T_S7Full requested60% tension and retained a final partial equilibrium near37.8125%. Saved states from30% exceed the material table;25% is the last saved state within the table, not proof of multiaxial constitutive validity. Solver failure does not identify physical buckling. Early beam attempts with automatic variable scaling failed; later successful studies used explicit displacement, rotation and global-variable scales. Earlier contact/API and postprocessing errors remain in the local research archive. A failed run is never relabelled as a successful full-range simulation.
+T_S7Full 目标为 60% 拉伸，最终保留约 37.8125% 的部分平衡态；30% 及之后的状态超出材料表范围，25% 是表内最后一个保存状态，但不构成多轴本构有效性的证明。求解失败不等同于物理屈曲。早期梁算例因变量自动缩放失败，后续成功算例均使用显式的位移、转角与全局变量尺度。早期的接触/API 与后处理错误保留在本地研究档案中。失败算例不会被重新表述为成功的全区间仿真。
 
-Raw personal-machine and license logs are not shared; selected numerical summaries and an unsuccessful-case index preserve scientific context. The full original archive remains local.
+个人机器与许可证原始日志不共享；数值摘要与失败算例索引保留了必要的科学背景，完整原始档案保留在本地。

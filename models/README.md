@@ -1,198 +1,200 @@
-# COMSOL model index / 模型索引
+# COMSOL 模型索引
 
-[Release v0.1.0](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/tag/v0.1.0) · [Opening/re-solving instructions](../docs/REPRODUCIBILITY.md)
+[Release v0.1.0](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/tag/v0.1.0) · [打开与复现说明](../docs/REPRODUCIBILITY.md)
 
-All ten are self-built research MPH files with saved real COMSOL solutions. Files require COMSOL6.4 and suitable licensed modules. Nonlinear-material cases additionally record Nonlinear Structural Materials features, and several3D geometries record CAD-kernel requirements. Reduced license bundles were not tested. They are distributed as private Release assets. The original official commercial example is intentionally excluded. Figures and conclusions retain their physical limits.
+下列十个模型均为自行建立的研究用 MPH 文件，包含真实的 COMSOL 已保存解。打开文件需要 COMSOL 6.4 及相应的已授权模块：非线性材料算例另需非线性结构材料模块，部分三维几何涉及 CAD 内核相关产品；未测试精简许可组合。模型通过私有 Release 分发，官方商业算例有意排除在外。已有图件与结论均保留其物理适用范围。
 
-| Model | Purpose | Size | Download |
+所有模型均使用当前已授权的 COMSOL 安装原生重开验证；记录的产品字符串可能包含其他可用授权项。各模型的保存状态、自由度与校验值见 [manifest.json](manifest.json)。
+
+| 模型 | 用途 | 体积 | 下载 |
 |---|---|---:|---|
-| Horse20Fine | Isolated horseshoe tensile member | 8.3 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/Horse20Fine.mph) |
-| MaTimoshenko256 | Periodic triangular tensile beam benchmark | 1.7 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/MaTimoshenko256.mph) |
-| CompressionFine | Periodic triangular small-compression beam | 0.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/CompressionFine.mph) |
-| T_EndTabs | 10x6 complete-edge triangular tensile array with tabs | 57.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/T_EndTabs.mph) |
-| C_S7 | 4x4 complete-edge triangular compression array with tabs | 10.1 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7.mph) |
-| C_S7_3D | 3D4x4 compressed complete-edge array | 43.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7_3D.mph) |
-| C_S7_Tangent | Prestressed3D4x4 compression stability | 113.0 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7_Tangent.mph) |
-| T_S7Full_partial | Partial10x6 nonlinear tensile extension | 85.7 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/T_S7Full_partial.mph) |
-| ModesClamped10 | 2x2 clipped3D array,10%tension stability screen | 23.7 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/ModesClamped10.mph) |
-| S7ConstantBulk3D_energy_checked | Homogeneous3D constitutive coupon | 0.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/S7ConstantBulk3D_energy_checked.mph) |
+| Horse20Fine | 单马蹄形拉伸构件 | 8.3 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/Horse20Fine.mph) |
+| MaTimoshenko256 | 三角周期梁拉伸基准 | 1.7 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/MaTimoshenko256.mph) |
+| CompressionFine | 三角周期梁小幅压缩 | 0.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/CompressionFine.mph) |
+| T_EndTabs | 10×6 完整边缘三角拉伸阵列（含端块） | 57.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/T_EndTabs.mph) |
+| C_S7 | 4×4 完整边缘三角压缩阵列（含端块） | 10.1 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7.mph) |
+| C_S7_3D | 三维 4×4 压缩完整边缘阵列 | 43.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7_3D.mph) |
+| C_S7_Tangent | 预应力三维 4×4 压缩稳定性 | 113.0 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7_Tangent.mph) |
+| T_S7Full_partial | 10×6 非线性拉伸扩展（部分） | 85.7 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/T_S7Full_partial.mph) |
+| ModesClamped10 | 2×2 裁切三维阵列，10% 拉伸稳定性筛查 | 23.7 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/ModesClamped10.mph) |
+| S7ConstantBulk3D_energy_checked | 均匀三维本构试样 | 0.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/S7ConstantBulk3D_energy_checked.mph) |
 
 ## Horse20Fine
 
-**Structure and purpose:** Isolated horseshoe tensile member.
+**结构与应用：** 单马蹄形拉伸构件，用于曲梁几何非线性基准。
 
-**Material/geometry:** Two semicircular arcs; R400um,w80um,t55um,theta180deg; E3.23GPa,nu0.3.
+**材料/几何：** 两段半圆弧；R = 400 μm，w = 80 μm，t = 55 μm，θ = 180°；E = 3.23 GPa，ν = 0.3。
 
-**Loading and constraints:** Prescribed end-to-end extension to70%; simply supported in-plane end-point translations, rotations free.
+**加载与约束：** 端到端拉伸至 70%；面内端点平移简支，转动自由。
 
-**COMSOL and physics:** 6.4.0.293; Plane-stress solid.
+**COMSOL 与物理场：** 6.4.0.293；平面应力实体。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module. Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** Geometric benchmark, not calibrated PI failure behavior; no out-of-plane motion or fracture.
+**局限：** 几何基准，未标定 PI 材料的破坏行为；不含面外运动或断裂。
 
-**Rebuild:** [Horse20Fine.java](../studies/v03_horseshoe/scripts/Horse20Fine.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [Horse20Fine.java](../studies/v03_horseshoe/scripts/Horse20Fine.java)；相关的稳定性/能量后处理算例见复现说明。
 
 ## MaTimoshenko256
 
-**Structure and purpose:** Periodic triangular tensile beam benchmark.
+**结构与应用：** 三角周期梁拉伸基准。
 
-**Material/geometry:** R400um,w60um,t55um,theta180deg; E3.23GPa,nu0.3;256segments/arc.
+**材料/几何：** R = 400 μm，w = 60 μm，t = 55 μm，θ = 180°；E = 3.23 GPa，ν = 0.3；每弧 256 段。
 
-**Loading and constraints:** Horizontal engineering strain0..40%; affine periodic endpoint translations; free transverse strain/shear; common node section angle.
+**加载与约束：** 水平工程应变 0–40%；仿射周期端点平移；横向应变/剪切自由；节点截面转角共用。
 
-**COMSOL and physics:** 6.4.0.293; Timoshenko beam + Global Equations.
+**COMSOL 与物理场：** 6.4.0.293；Timoshenko 梁 + 全局方程。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module. Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** Ideal in-plane periodic model; literature figure inconsistency retained; not2015S18 or finite-array validation.
+**局限：** 理想面内周期模型；文献图线差异保留；不是 2015 年 S18 或有限阵列验证。
 
-**Rebuild:** [MaTimoshenko256.java](../studies/v03_external_recheck/scripts/MaTimoshenko256.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [MaTimoshenko256.java](../studies/v03_external_recheck/scripts/MaTimoshenko256.java)；相关后处理算例见复现说明。
 
 ## CompressionFine
 
-**Structure and purpose:** Periodic triangular small-compression beam.
+**结构与应用：** 三角周期梁小幅压缩。
 
-**Material/geometry:** R400um,w60um,t55um,theta180deg; E5.528601845GPa,nu0.3;128segments/arc.
+**材料/几何：** R = 400 μm，w = 60 μm，t = 55 μm，θ = 180°；E = 5.528601845 GPa，ν = 0.3；每弧 128 段。
 
-**Loading and constraints:** Engineering strain0..−1%; affine periodic endpoints; free transverse strain/shear and common section rotation.
+**加载与约束：** 工程应变 0 至 −1%；仿射周期端点；横向应变/剪切自由，截面转角共用。
 
-**COMSOL and physics:** 6.4.0.293; Euler-Bernoulli beam + Global Equations.
+**COMSOL 与物理场：** 6.4.0.293；Euler–Bernoulli 梁 + 全局方程。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module. Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** Small-compression branch only; no finite-array uniformity, contact or3D stability evidence.
+**局限：** 仅小压缩分支；不含有限阵列一致性、接触或三维稳定性证据。
 
-**Rebuild:** [CompressionFine.java](../studies/v03_periodic_compression/scripts/CompressionFine.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [CompressionFine.java](../studies/v03_periodic_compression/scripts/CompressionFine.java)；相关后处理算例见复现说明。
 
 ## T_EndTabs
 
-**Structure and purpose:** 10x6 complete-edge triangular tensile array with tabs.
+**结构与应用：** 10×6 完整边缘三角拉伸阵列，含同材料端块。
 
-**Material/geometry:** R400um,w60um,t55um,theta180deg; linear E5.528601845GPa,nu0.34; same-material tabs.
+**材料/几何：** R = 400 μm，w = 60 μm，t = 55 μm，θ = 180°；线弹性 E = 5.528601845 GPa，ν = 0.34；端块与网络同材料。
 
-**Loading and constraints:** Engineering strain0..10%; left tab fixed; right ux=strain*W,uy=0; top/bottom edges free.
+**加载与约束：** 工程应变 0–10%；左端块固定；右端 ux = εW，uy = 0；上下边缘自由。
 
-**COMSOL and physics:** 6.4.0.293; 2D plane-stress solid.
+**COMSOL 与物理场：** 6.4.0.293；二维平面应力实体。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module. Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** Geometry/edge reconstruction, not originalCAD;10%stress differs by about+50% fromS18; no out-of-plane deformation.
+**局限：** 几何/边缘重建，不是原始 CAD；10% 应力相对 S18 偏差约 +50%；不含面外变形。
 
-**Rebuild:** [T_EndTabs.java](../studies/v03_revision/scripts/T_EndTabs.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [T_EndTabs.java](../studies/v03_revision/scripts/T_EndTabs.java)；相关后处理算例见复现说明。
 
 ## C_S7
 
-**Structure and purpose:** 4x4 complete-edge triangular compression array with tabs.
+**结构与应用：** 4×4 完整边缘三角压缩阵列，含端块。
 
-**Material/geometry:** R400um,w60um,t55um; measuredS7-derived uniaxial nonlinear elasticity,nu0.34 assumed.
+**材料/几何：** R = 400 μm，w = 60 μm，t = 55 μm；由 S7 实测曲线导出的单轴非线性弹性，假设 ν = 0.34。
 
-**Loading and constraints:** Engineering strain0..−5%; left tab fixed; right axial displacement with transverse restraint; free wavy edges.
+**加载与约束：** 工程应变 0 至 −5%；左端块固定；右端施加轴向位移并约束横向；起伏边缘自由。
 
-**COMSOL and physics:** 6.4.0.293; 2D plane-stress solid.
+**COMSOL 与物理场：** 6.4.0.293；二维平面应力实体。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module; Nonlinear Structural Materials Module (recorded nonlinear-material feature). Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块；非线性结构材料模块。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** Constitutive multiaxial extension assumed; corresponding3D5%equilibrium is unstable.
+**局限：** 假定多轴推广形式；对应的三维 5% 平衡态不稳定。
 
-**Rebuild:** [C_S7.java](../studies/v03_revision/scripts/C_S7.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [C_S7.java](../studies/v03_revision/scripts/C_S7.java)；相关后处理算例见复现说明。
 
 ## C_S7_3D
 
-**Structure and purpose:** 3D4x4 compressed complete-edge array.
+**结构与应用：** 三维 4×4 压缩完整边缘阵列。
 
-**Material/geometry:** Same geometry and S7 law as C_S7; thickness55um; density1400kg/m3 assumed.
+**材料/几何：** 几何与 S7 本构同 C_S7；厚度 55 μm；假设密度 1400 kg/m³。
 
-**Loading and constraints:** Engineering strain0..−5%; left tab fixed; right ux prescribed,uy=uz=0; no prescribed initial imperfection.
+**加载与约束：** 工程应变 0 至 −5%；左端块固定；右端 ux 给定，uy = uz = 0；未施加初始缺陷。
 
-**COMSOL and physics:** 6.4.0.293; 3D solid.
+**COMSOL 与物理场：** 6.4.0.293；三维实体。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module; Nonlinear Structural Materials Module (recorded nonlinear-material feature); CAD-kernel entitlement recorded; CAD Import/Design or compatible bundle may be required for rebuilding geometry. Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块；非线性结构材料模块；几何重建可能涉及 CAD 内核授权（CAD Import/Design 或兼容组合）。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** Near-planar equilibrium branch;5%state has an unstable tangent mode; not a stable postbuckling path.
+**局限：** 近似平面平衡分支；5% 状态存在不稳定切线模态；不是稳定的后屈曲路径。
 
-**Rebuild:** [C_S7_3D.java](../studies/v03_revision/scripts/C_S7_3D.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [C_S7_3D.java](../studies/v03_revision/scripts/C_S7_3D.java)；相关后处理算例见复现说明。
 
 ## C_S7_Tangent
 
-**Structure and purpose:** Prestressed3D4x4 compression stability.
+**结构与应用：** 预应力三维 4×4 压缩稳定性分析。
 
-**Material/geometry:** C_S7_3D geometry/material; stored5%compression equilibrium; density1400kg/m3.
+**材料/几何：** 几何与材料同 C_S7_3D；基于已保存的 5% 压缩平衡态；密度 1400 kg/m³。
 
-**Loading and constraints:** Eigenfrequency linearization about saved last sol1 state; six returned modes near zero.
+**加载与约束：** 围绕 sol1 最后一个状态做特征频率线性化；返回六个近零模态。
 
-**COMSOL and physics:** 6.4.0.293; 3D solid, prestressed eigenfrequency.
+**COMSOL 与物理场：** 6.4.0.293；三维实体，预应力特征频率。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module; Nonlinear Structural Materials Module (recorded nonlinear-material feature); CAD-kernel entitlement recorded; CAD Import/Design or compatible bundle may be required for rebuilding geometry. Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块；非线性结构材料模块；CAD 内核授权已记录（CAD Import/Design 或兼容组合可能为重建几何所需）。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** First mode about514.18iHz; no critical-strain localization, independent mode-mesh convergence or imperfection sensitivity.
+**局限：** 第一阶约 514.18i Hz；尚未定位临界应变，也未做模态网格收敛或缺陷敏感性分析。
 
-**Rebuild:** [C_S7_Tangent.java](../studies/v03_revision/scripts/C_S7_Tangent.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [C_S7_Tangent.java](../studies/v03_revision/scripts/C_S7_Tangent.java)；相关后处理算例见复现说明。
 
 ## T_S7Full_partial
 
-**Structure and purpose:** Partial10x6 nonlinear tensile extension.
+**结构与应用：** 10×6 非线性拉伸扩展（部分结果）。
 
-**Material/geometry:** Complete edges/tabs; R400um,w60um,t55um; S7-derived uniaxial law,nu0.34.
+**材料/几何：** 完整边缘与端块；R = 400 μm，w = 60 μm，t = 55 μm；S7 导出的单轴本构，ν = 0.34。
 
-**Loading and constraints:** Requested0..60%; saved partial states through37.8125%; left fixed,right ux prescribed,uy=0.
+**加载与约束：** 目标 0–60%；已保存部分状态至 37.8125%；左端固定，右端 ux 给定，uy = 0。
 
-**COMSOL and physics:** 6.4.0.293; 2D plane-stress solid.
+**COMSOL 与物理场：** 6.4.0.293；二维平面应力实体。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module; Nonlinear Structural Materials Module (recorded nonlinear-material feature). Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块；非线性结构材料模块。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** PARTIAL: saved30%and higher states exceed material table;25%last saved in-table state, not full constitutive validation. Do not interpret last state as reliable tensile strength.
+**局限：** 部分结果：30% 及之后状态超出材料表，25% 为最后一个表内保存状态，不构成完整本构验证；最后状态不能解释为可靠拉伸强度。
 
-**Rebuild:** [T_S7Full.java](../studies/v03_revision/scripts/T_S7Full.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [T_S7Full.java](../studies/v03_revision/scripts/T_S7Full.java)；相关后处理算例见复现说明。
 
 ## ModesClamped10
 
-**Structure and purpose:** 2x2 clipped3D array,10%tension stability screen.
+**结构与应用：** 2×2 裁切三维阵列，10% 拉伸稳定性筛查。
 
-**Material/geometry:** R400um,w60um,t55um; linear E5.528601845GPa,nu0.34; density1400kg/m3;40um mesh.
+**材料/几何：** R = 400 μm，w = 60 μm，t = 55 μm；线弹性 E = 5.528601845 GPa，ν = 0.34；密度 1400 kg/m³；网格 40 μm。
 
-**Loading and constraints:** Stored base tension states0,2,5,10%; eight near-zero eigenmodes about stored10%preload; both-end transverse/out-of-plane restraints.
+**加载与约束：** 已保存的 0%、2%、5%、10% 拉伸基础状态；在 10% 预载附近计算八个近零特征模态；两端约束横向与面外位移。
 
-**COMSOL and physics:** 6.4.0.293; 3D solid, prestressed eigenfrequency.
+**COMSOL 与物理场：** 6.4.0.293；三维实体，预应力特征频率。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module; CAD-kernel entitlement recorded; CAD Import/Design or compatible bundle may be required for rebuilding geometry. Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块；CAD 内核授权已记录（CAD Import/Design 或兼容组合可能为重建几何所需）。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** No negativeomega2 among returned modes; this is not global stability or compression validation.
+**局限：** 返回模态中没有负 ω²；这不构成全局稳定性或压缩工况的验证。
 
-**Rebuild:** [ModesClamped10.java](../studies/v03_tension_stability/scripts/ModesClamped10.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [ModesClamped10.java](../studies/v03_tension_stability/scripts/ModesClamped10.java)；相关后处理算例见复现说明。
 
 ## S7ConstantBulk3D_energy_checked
 
-**Structure and purpose:** Homogeneous3D constitutive coupon.
+**结构与应用：** 均匀三维本构试样。
 
-**Material/geometry:** 1mm x0.2mm x55um; constant bulk modulus5.981102256GPa; S7-derived shear law; initialnu0.34.
+**材料/几何：** 1 mm × 0.2 mm × 55 μm；体积模量恒为 5.981102256 GPa；由 S7 导出的剪切本构；初始 ν = 0.34。
 
-**Loading and constraints:** Uniaxial extension0..5%, free lateral contraction with rigid-body constraints;51saved states.
+**加载与约束：** 单轴拉伸 0–5%，横向自由收缩并施加刚体约束；保存 51 个状态。
 
-**COMSOL and physics:** 6.4.0.293; 3D solid, user-specified nonlinear elasticity.
+**COMSOL 与物理场：** 6.4.0.293；三维实体，用户自定义非线性弹性。
 
-**Modules:** COMSOL Multiphysics; Structural Mechanics Module; Nonlinear Structural Materials Module (recorded nonlinear-material feature); CAD-kernel entitlement recorded; CAD Import/Design or compatible bundle may be required for rebuilding geometry. Native reopening used the current licensed installation; operation with a reduced module bundle was not tested. Recorded product strings may contain alternative feature entitlements.
+**模块：** COMSOL Multiphysics；结构力学模块；非线性结构材料模块；CAD 内核授权已记录（CAD Import/Design 或兼容组合可能为重建几何所需）。
 
-**Stored results:** included; native reopening and saved-solution identity checked. See [manifest.json](manifest.json) for states, DOFs and checksums.
+**已保存结果：** 包含；已核对原生重开与解的一致性。
 
-**Limits:** Alternative physically stated multiaxial extension, not identified actualPI law; energy_checked adds tight energy postprocessing without a new mechanical solve.
+**局限：** 属于另一种明确表述的多轴推广，并非识别出的真实 PI 本构；energy_checked 仅增加严格能量后处理，不是新的力学求解。
 
-**Rebuild:** [S7ConstantBulk3D.java](../studies/v03_material_energy/scripts/S7ConstantBulk3D.java); dependent stability/energy postprocessing cases are explained in the reproduction guide.
+**重建：** [S7ConstantBulk3D.java](../studies/v03_material_energy/scripts/S7ConstantBulk3D.java)；相关后处理算例见复现说明。

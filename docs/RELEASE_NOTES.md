@@ -1,14 +1,14 @@
-# Research foundation: nonlinear curved-beam lattices
+# 研究基础：非线性曲梁晶格
 
-This initial private research snapshot establishes Mechanical-Metamaterials as a long-term computational mechanics repository.
+本次私有仓库快照将 Mechanical-Metamaterials 确立为长期计算力学研究仓库。
 
-- English/Chinese READMEs, physical-insight notes, real geometry/deformation/rotation/mode figures, selected source data and the unchanged2026-12-05 Chinese progress report.
--28 portable Java modeling/solver recipes, a single-case native COMSOL runner and repository-content checks. No new mechanical calculation was dispatched while preparing the repository.
--10 representative self-built MPH files, with saved solutions, distributed below rather than in Git history. Final sharing copies reopen with COMSOL6.4; stored state arrays and all saved real solution vectors were compared with the originals, and finite-element binary entries were preserved during metadata cleanup.
--Original2015S18 stress differences, incomplete tensile extension, material-range limits and the4x4 compression instability are retained. The2016Fig6/Fig5b/Fig8 reference discrepancy remains documented and unresolved.
+- 中英文 README、物理认识说明、真实的几何/变形/旋转/模态图、部分源数据，以及未修改的 2026-12-05 中文阶段性汇报。
+- 28 个便携式 Java 建模/求解脚本、单算例原生 COMSOL 运行器及仓库内容检查工具。整理仓库期间未提交新的力学计算。
+- 10 个自行建模的代表性 MPH 文件（含已保存解），通过 Release 分发而不是写入 Git 历史。共享副本以 COMSOL 6.4 重新打开验证；保存状态数组与真实解向量已与原文件比对，元数据清理过程中保留有限元二进制内容。
+- 保留 2015 年 S18 应力差异、未完成的拉伸扩展、材料适用范围限制及 4×4 压缩失稳结果；2016 年 Fig.6/Fig.5b/Fig.8 的参考曲线差异继续记录在案，尚未解释。
 
-See models/README.md and models/manifest.json for individual materials, boundaries, saved states, modules, limits and SHA-256 checksums. Nonlinear-material cases record Nonlinear Structural Materials requirements; some3D geometries record CAD-kernel-related product requirements. A reduced license bundle was not tested.
+各模型的材料、边界、保存状态、模块、局限与 SHA-256 校验见 models/README.md 与 models/manifest.json。非线性材料算例另需非线性结构材料模块；部分三维几何涉及 CAD 内核相关产品；未测试精简许可组合。
 
-Excluded: original paper PDFs, COMSOL's commercial official model and its exported source, third-party repository code, credentials/license-server details, personal-machine paths and unrelated raw logs. The original research archive is preserved locally.
+不包含：原始论文 PDF、COMSOL 官方商业模型及其导出源码、第三方仓库代码、凭据/许可服务器信息、个人机器路径与无关原始日志。原始研究档案保留在本地。
 
-Private access only; no collaborator invitations or public-sharing permission is implied. This is a preliminary scientific snapshot, not a certified benchmark collection, stable postbuckling solution or electromagnetic-device demonstration.
+仅限私有访问，不意味着已邀请合作者或获得公开共享许可。本快照是阶段性科研成果，不是经过认证的基准数据集、稳定的后屈曲解或电磁器件演示。

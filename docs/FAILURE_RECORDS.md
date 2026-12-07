@@ -1,14 +1,14 @@
-# Incomplete and unsuccessful calculations
+# 未完成与未成功的计算
 
-| Record | Observation | Scientific interpretation |
+| 记录 | 现象 | 科学解释 |
 |---|---|---|
-| T_S7Full | Requested60% tension; continuation retained states through about37.8125% | Partial result; not a completed60% simulation |
-| Material range | Saved30%,35% and final partial tensile states exceed the input table | Retain as diagnostic data, exclude as validated constitutive predictions |
-| Early nonlinear beam setup | Automatic variable scaling caused unsuccessful zero-load/continuation attempts | Explicit displacement/rotation/global-variable scales were required; not proof of a physical instability |
-| Geometrically exact2D beam API attempt | Dimension inconsistency occurred | Unsuccessful alternative formulation, not current solved formulation |
-|4x4 C_S7_Tangent | Imaginary frequency among all six returned modes | A completed calculation identifying an unstable equilibrium, not solver failure |
-| Cut-plane evaluation | Initial evaluation feature used an incompatible dataset; recovered with surface maximum | Postprocessing error, no replacement finite-element solution |
+| T_S7Full | 目标为 60% 拉伸，续接计算保留至约 37.8125% | 部分结果，不是完成的 60% 仿真 |
+| 材料范围 | 已保存的 30%、35% 及最后部分拉伸状态超出输入表范围 | 保留为诊断数据，不作为经过验证的本构预测 |
+| 早期非线性梁设置 | 变量自动缩放导致零载荷与续接尝试未成功 | 需要显式指定位移、转角与全局变量尺度；不构成物理失稳证据 |
+| 几何精确二维梁 API 尝试 | 出现量纲不一致 | 未成功的替代列式，不是当前求解列式 |
+| 4×4 C_S7_Tangent | 返回的六个模态中出现虚频 | 计算成功，识别出不稳定平衡态，不是求解器失败 |
+| 切平面后处理 | 初始评估特征使用了不匹配的数据集，后以表面最大值恢复 | 后处理错误，未替换有限元解 |
 
-Five original v02 junction/vector CSVs contain no data rows and are retained as empty diagnostic tables, not as completed measurements: FiniteComp2DSmall_primitive_vectors, FiniteComp3D_primitive_vectors, Tensile2DFine_primitive_vectors, Tensile2D_junctions and Tensile2D_primitive_vectors. Later available node/lattice tables have separate filenames and must not be confused with these empty exports.
+v02 中有五个连接/矢量 CSV 不含数据行，作为空诊断表保留，不作为完成的测量结果：FiniteComp2DSmall_primitive_vectors、FiniteComp3D_primitive_vectors、Tensile2DFine_primitive_vectors、Tensile2D_junctions 与 Tensile2D_primitive_vectors。后续可用的节点/晶格表使用不同文件名，不应与这些空导出混淆。
 
-Full original models and failure logs remain in the local research archive. Raw machine/license logs are intentionally excluded from GitHub. The data summaries retain incomplete-range and material-extrapolation flags. No failed run is replaced by a Python mechanical surrogate.
+完整原始模型与失败日志保留在本地研究档案中。机器与许可证原始日志不进入 GitHub；数据摘要保留未完成区间与材料外推标记。任何失败算例都不会用 Python 力学代理模型替代。
