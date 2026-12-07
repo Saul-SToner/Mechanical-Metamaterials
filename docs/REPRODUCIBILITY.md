@@ -2,12 +2,15 @@
 
 ## 查看已有结果
 
-1. 以可访问本私有仓库的账号登录 GitHub，打开 v0.1.0 Release。
-2. 下载代表性 MPH 与 SHA256SUMS.txt，核对 SHA-256 校验值。
-3. 使用 models/README.md 中列出的已授权模块，在 COMSOL 6.4 中打开 MPH。除结构力学模块外，非线性材料算例还需非线性结构材料模块；部分三维几何涉及 CAD 内核相关产品；未测试精简许可组合。文件包含已保存的解向量，查看结果无需重新求解。
-4. 检查研究（Study）、材料、边界选择、数据集与保存的参数值，先查看已保存的结果图。若显示缓存缺失，可由已保存解重新生成图形。
+当前仓库公开，但没有正式发布的 Release，尚无公共 MPH 下载。模型文件名、保存状态和校验值见[模型索引](../models/README.md)；公开共享范围确认前，不通过预设 Release 链接获取文件。
 
-这些文件是完整的研究用 MPH 模型，不是编译后的 COMSOL 应用。私有 Release 链接需要仓库访问权限；仓库不提供许可证密钥，也不提供 COMSOL 安装程序。
+获准共享并正式发布后的使用顺序如下：
+
+1. 从模型索引进入实际存在的正式 Release，获取选定 MPH 与校验清单。
+2. 核对文件的 SHA-256，再使用 COMSOL 6.4 及索引列出的模块打开。非线性材料算例另有 Nonlinear Structural Materials 需求；部分三维几何涉及 CAD 内核相关产品，精简许可组合未测试。
+3. 先检查 Study、材料、边界选择、数据集和保存参数值，再查看已有结果；查看保存解无需重新求解。显示缓存缺失时，可由保存解重新生成图形。
+
+这些文件是研究用 MPH，不是编译后的 COMSOL 应用；仓库不提供 COMSOL 安装程序或许可证授权。当前没有可供公共下载核验的正式资产，不能把本地打开检查描述为公开下载检查。
 
 ## 重建独立算例
 
@@ -27,7 +30,7 @@ python tools/run_case.py --study v03_external_recheck --case MaTimoshenko256 --o
 
 ## 依赖前置状态的稳定性算例
 
-C_S7_Tangent 从同一 study 的 models 目录加载 C_S7_3D.mph，需先放置对应的 Release 文件或先运行 C_S7_3D。2×2 的 ModesClamped* 系列同样需要对应的 Tension3DClamped 基础状态；自由横向算例使用 Tension3DFreeTransverse。S7ConstantBulk3D 生成中间模型；Release 中的 energy_checked 版本另外包含后处理能量量，不是另一次力学求解。
+C_S7_Tangent 从同一 study 的 models 目录加载 C_S7_3D.mph，需先放置获准获取的对应模型文件或先运行 C_S7_3D。2×2 的 ModesClamped* 系列同样需要对应的 Tension3DClamped 基础状态；自由横向算例使用 Tension3DFreeTransverse。S7ConstantBulk3D 生成中间模型；共享清单中的 energy_checked 版本另外包含后处理能量量，不是另一次力学求解。
 
 T_S7Full 有意保留 60% 拉伸的设置及其未完成的历史区间。新运行的退出码或部分文件不能作为达到 60% 的证据。已保存的 30% 及以上历史状态已超出材料表。运行时间与收敛性取决于硬件与许可；示例中的 300 s 是进程时限，不是结果保证。
 

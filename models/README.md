@@ -1,23 +1,41 @@
-# COMSOL 模型索引
+# COMSOL 模型索引 / Model Index
 
-[Release v0.1.0](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/tag/v0.1.0) · [打开与复现说明](../docs/REPRODUCIBILITY.md)
+[项目首页](../README.md) · [English overview](../README_EN.md) · [打开与复现说明](../docs/REPRODUCIBILITY.md) · [文件校验值](SHA256SUMS.txt)
 
-下列十个模型均为自行建立的研究用 MPH 文件，包含真实的 COMSOL 已保存解。打开文件需要 COMSOL 6.4 及相应的已授权模块：非线性材料算例另需非线性结构材料模块，部分三维几何涉及 CAD 内核相关产品；未测试精简许可组合。模型通过私有 Release 分发，官方商业算例有意排除在外。已有图件与结论均保留其物理适用范围。
+## 当前共享状态 / Availability
 
-所有模型均使用当前已授权的 COMSOL 安装原生重开验证；记录的产品字符串可能包含其他可用授权项。各模型的保存状态、自由度与校验值见 [manifest.json](manifest.json)。
+仓库当前为 **Public**，尚无正式发布的 Release，**可公开下载的 MPH：0 个**。下列十个自建模型已在本地整理，文件包含已保存解；文件名、大小和 SHA-256 可以核对，但公开共享范围尚待确认，现阶段不提供下载链接。现有 Release 草稿不代表已发布，也不能作为公共下载入口。
 
-| 模型 | 用途 | 体积 | 下载 |
+The repository is public; no Release is formally published. **Public MPH downloads: 0.** Ten local model copies have been prepared with saved solutions. Public distribution awaits approval of the sharing scope. Filenames, sizes and checksums below describe those local copies, not currently downloadable assets.
+
+模型分为单曲梁、周期梁、二维有限阵列、三维有限阵列/切线稳定性和均匀材料试样。建议先选择所需的研究尺度，再阅读对应的加载、材料与稳定性说明。官方商业案例不在共享清单中。
+
+## 文件清单 / Prepared Files
+
+| 文件名 | 研究用途 | 大小（MB） | 共享状态 |
 |---|---|---:|---|
-| Horse20Fine | 单马蹄形拉伸构件 | 8.3 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/Horse20Fine.mph) |
-| MaTimoshenko256 | 三角周期梁拉伸基准 | 1.7 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/MaTimoshenko256.mph) |
-| CompressionFine | 三角周期梁小幅压缩 | 0.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/CompressionFine.mph) |
-| T_EndTabs | 10×6 完整边缘三角拉伸阵列（含端块） | 57.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/T_EndTabs.mph) |
-| C_S7 | 4×4 完整边缘三角压缩阵列（含端块） | 10.1 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7.mph) |
-| C_S7_3D | 三维 4×4 压缩完整边缘阵列 | 43.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7_3D.mph) |
-| C_S7_Tangent | 预应力三维 4×4 压缩稳定性 | 113.0 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7_Tangent.mph) |
-| T_S7Full_partial | 10×6 非线性拉伸扩展（部分） | 85.7 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/T_S7Full_partial.mph) |
-| ModesClamped10 | 2×2 裁切三维阵列，10% 拉伸稳定性筛查 | 23.7 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/ModesClamped10.mph) |
-| S7ConstantBulk3D_energy_checked | 均匀三维本构试样 | 0.6 MB | [MPH](https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/S7ConstantBulk3D_energy_checked.mph) |
+| `Horse20Fine.mph` | 单曲梁拉伸 | 8.3 | 待确认公开共享范围 |
+| `MaTimoshenko256.mph` | 三角周期梁拉伸 | 1.7 | 待确认公开共享范围 |
+| `CompressionFine.mph` | 三角周期梁小压缩 | 0.6 | 待确认公开共享范围 |
+| `T_EndTabs.mph` | 10×6 有限阵列拉伸 | 57.6 | 待确认公开共享范围 |
+| `C_S7.mph` | 4×4 二维有限阵列压缩 | 10.1 | 待确认公开共享范围 |
+| `C_S7_3D.mph` | 4×4 三维有限阵列压缩 | 43.6 | 待确认公开共享范围 |
+| `C_S7_Tangent.mph` | 4×4 三维压缩切线稳定性 | 113.0 | 待确认公开共享范围 |
+| `T_S7Full_partial.mph` | 非线性拉伸部分解（材料外推受限） | 85.7 | 待确认公开共享范围 |
+| `ModesClamped10.mph` | 2×2 三维拉伸稳定性 | 23.7 | 待确认公开共享范围 |
+| `S7ConstantBulk3D_energy_checked.mph` | 均匀三维本构试样 | 0.6 | 待确认公开共享范围 |
+
+完整 SHA-256 见 [SHA256SUMS.txt](SHA256SUMS.txt)，保存状态与文件来源见 [manifest.json](manifest.json)。文件名、大小及校验值均对应同一套本地共享副本，不是原始大文件的混合统计。
+
+## 打开与使用 / Opening and Use
+
+在获准分发后，使用 COMSOL **6.4.0.293** 及相应模块打开 MPH，先查看保存的研究、材料、边界条件和结果图，无需立即重新求解。梁算例使用结构力学模块；非线性材料算例记录了 Nonlinear Structural Materials 需求；部分三维几何包含 CAD 内核相关要求。精简模块组合未单独测试。
+
+前期共享副本已通过原生重新加载、保存状态和解向量比较；本次文档重构未修改这些文件，也未新增有限元计算。模型能被打开不等于其全部物理假设已验证。尤其应区分周期与有限阵列、拉伸与压缩、稳定与不稳定平衡态，以及完整与部分求解区间。
+
+共享获准后的推荐步骤是：从正式 Release 获取文件及校验清单，核对 SHA-256，再打开保存结果；如需复算，按[复现说明](../docs/REPRODUCIBILITY.md)准备模块和前置状态。当前无法完成公共下载端到端检查，因为模型尚未正式发布。
+
+## 逐项模型说明 / Individual Models
 
 ## Horse20Fine
 

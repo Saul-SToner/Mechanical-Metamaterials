@@ -1,5 +1,5 @@
 {
-  "release": "v0.1.0",
+  "release": null,
   "preparation": "Separate native-saved copies; redundant field tables and machine metadata removed; all mphbin entries preserved during final metadata neutralization; every stored real solution vector checked against original through COMSOL. Native model objects reopened successfully.",
   "models": [
     {
@@ -17,7 +17,7 @@
       ],
       "saved_solutions": true,
       "limitations": "Geometric benchmark, not calibrated PI failure behavior; no out-of-plane motion or fracture.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/Horse20Fine.mph",
+      "download_url": null,
       "size_bytes": 8299697,
       "sha256": "a49635446dc78944d965077c327e5316112615a3d206161db8fc5bcfb57d04ba",
       "source_recipe": "studies/v03_horseshoe/scripts/Horse20Fine.java",
@@ -28,7 +28,8 @@
       "all_saved_solution_vectors_identical_to_original": true,
       "native_verification_records": [
         "VERIFIED=Horse20Fine;SOLUTION=sol1;STATES=32;DOF=31907;PARAMETERS=[0.0, 0.001, 0.005, 0.01, 0.025, 0.05, 0.07500000000000001, 0.1, 0.125, 0.15, 0.17500000000000002, 0.2, 0.225, 0.25, 0.275, 0.30000000000000004, 0.32500000000000007, 0.35000000000000003, 0.37500000000000006, 0.4, 0.42500000000000004, 0.45000000000000007, 0.47500000000000003, 0.5, 0.525, 0.55, 0.5750000000000001, 0.6000000000000001, 0.6250000000000001, 0.65, 0.675, 0.7000000000000001]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     },
     {
       "id": "MaTimoshenko256",
@@ -45,7 +46,7 @@
       ],
       "saved_solutions": true,
       "limitations": "Ideal in-plane periodic model; literature figure inconsistency retained; not2015S18 or finite-array validation.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/MaTimoshenko256.mph",
+      "download_url": null,
       "size_bytes": 1691600,
       "sha256": "5d365dfa427dce46a4fa7574219c27623004960d70a26ee020319adae000610d",
       "source_recipe": "studies/v03_external_recheck/scripts/MaTimoshenko256.java",
@@ -56,7 +57,8 @@
       "all_saved_solution_vectors_identical_to_original": true,
       "native_verification_records": [
         "VERIFIED=MaTimoshenko256;SOLUTION=sol1;STATES=24;DOF=4615;PARAMETERS=[0.0, 0.001, 0.005, 0.01, 0.02, 0.04, 0.06, 0.08, 0.1, 0.12000000000000001, 0.13999999999999999, 0.16, 0.18, 0.19999999999999998, 0.22, 0.24, 0.26, 0.28, 0.30000000000000004, 0.32, 0.34, 0.36000000000000004, 0.38, 0.4]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     },
     {
       "id": "CompressionFine",
@@ -64,7 +66,7 @@
       "asset": "CompressionFine.mph",
       "purpose": "Periodic triangular small-compression beam",
       "parameters": "R400um,w60um,t55um,theta180deg; E5.528601845GPa,nu0.3;128segments/arc",
-      "loading_and_boundary_conditions": "Engineering strain0..\u22121%; affine periodic endpoints; free transverse strain/shear and common section rotation",
+      "loading_and_boundary_conditions": "Engineering strain0..−1%; affine periodic endpoints; free transverse strain/shear and common section rotation",
       "physics": "Euler-Bernoulli beam + Global Equations",
       "COMSOL_version": "6.4.0.293",
       "required_modules": [
@@ -73,7 +75,7 @@
       ],
       "saved_solutions": true,
       "limitations": "Small-compression branch only; no finite-array uniformity, contact or3D stability evidence.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/CompressionFine.mph",
+      "download_url": null,
       "size_bytes": 622673,
       "sha256": "4765209de5bfa9a821f7eb6498921da4097eea9d3a5dd76bda720a71aa8b057b",
       "source_recipe": "studies/v03_periodic_compression/scripts/CompressionFine.java",
@@ -84,7 +86,8 @@
       "all_saved_solution_vectors_identical_to_original": true,
       "native_verification_records": [
         "VERIFIED=CompressionFine;SOLUTION=sol1;STATES=7;DOF=2311;PARAMETERS=[0.0, -1.0E-4, -5.0E-4, -0.001, -0.002, -0.005, -0.01]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     },
     {
       "id": "T_EndTabs",
@@ -101,7 +104,7 @@
       ],
       "saved_solutions": true,
       "limitations": "Geometry/edge reconstruction, not originalCAD;10%stress differs by about+50% fromS18; no out-of-plane deformation.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/T_EndTabs.mph",
+      "download_url": null,
       "size_bytes": 57646818,
       "sha256": "73a2ab23c523d6355f6cc03f27cc68b0521b963e009212c8ec271c20bb716e1a",
       "source_recipe": "studies/v03_revision/scripts/T_EndTabs.java",
@@ -112,7 +115,8 @@
       "all_saved_solution_vectors_identical_to_original": true,
       "native_verification_records": [
         "VERIFIED=T_EndTabs;SOLUTION=sol1;STATES=11;DOF=608971;PARAMETERS=[0.0, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.09, 0.1]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     },
     {
       "id": "C_S7",
@@ -120,7 +124,7 @@
       "asset": "C_S7.mph",
       "purpose": "4x4 complete-edge triangular compression array with tabs",
       "parameters": "R400um,w60um,t55um; measuredS7-derived uniaxial nonlinear elasticity,nu0.34 assumed",
-      "loading_and_boundary_conditions": "Engineering strain0..\u22125%; left tab fixed; right axial displacement with transverse restraint; free wavy edges",
+      "loading_and_boundary_conditions": "Engineering strain0..−5%; left tab fixed; right axial displacement with transverse restraint; free wavy edges",
       "physics": "2D plane-stress solid",
       "COMSOL_version": "6.4.0.293",
       "required_modules": [
@@ -130,7 +134,7 @@
       ],
       "saved_solutions": true,
       "limitations": "Constitutive multiaxial extension assumed; corresponding3D5%equilibrium is unstable.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7.mph",
+      "download_url": null,
       "size_bytes": 10055722,
       "sha256": "9dec6881efcf1bcd2727aaf90c231a868753abb93be1e009c5ecd01563aaa985",
       "source_recipe": "studies/v03_revision/scripts/C_S7.java",
@@ -141,7 +145,8 @@
       "all_saved_solution_vectors_identical_to_original": true,
       "native_verification_records": [
         "VERIFIED=C_S7;SOLUTION=sol1;STATES=6;DOF=178635;PARAMETERS=[0.0, -0.01, -0.02, -0.03, -0.04, -0.05]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     },
     {
       "id": "C_S7_3D",
@@ -149,7 +154,7 @@
       "asset": "C_S7_3D.mph",
       "purpose": "3D4x4 compressed complete-edge array",
       "parameters": "Same geometry and S7 law as C_S7; thickness55um; density1400kg/m3 assumed",
-      "loading_and_boundary_conditions": "Engineering strain0..\u22125%; left tab fixed; right ux prescribed,uy=uz=0; no prescribed initial imperfection",
+      "loading_and_boundary_conditions": "Engineering strain0..−5%; left tab fixed; right ux prescribed,uy=uz=0; no prescribed initial imperfection",
       "physics": "3D solid",
       "COMSOL_version": "6.4.0.293",
       "required_modules": [
@@ -160,7 +165,7 @@
       ],
       "saved_solutions": true,
       "limitations": "Near-planar equilibrium branch;5%state has an unstable tangent mode; not a stable postbuckling path.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7_3D.mph",
+      "download_url": null,
       "size_bytes": 43579614,
       "sha256": "75bacc89f441f959cbc39823d3800b09093dae16563b90e626a0baf78140d99c",
       "source_recipe": "studies/v03_revision/scripts/C_S7_3D.java",
@@ -171,7 +176,8 @@
       "all_saved_solution_vectors_identical_to_original": true,
       "native_verification_records": [
         "VERIFIED=C_S7_3D;SOLUTION=sol1;STATES=6;DOF=574348;PARAMETERS=[0.0, -0.01, -0.02, -0.03, -0.04, -0.05]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     },
     {
       "id": "C_S7_Tangent",
@@ -190,7 +196,7 @@
       ],
       "saved_solutions": true,
       "limitations": "First mode about514.18iHz; no critical-strain localization, independent mode-mesh convergence or imperfection sensitivity.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/C_S7_Tangent.mph",
+      "download_url": null,
       "size_bytes": 113032475,
       "sha256": "bed07cec58751d77c29fa9cfb1f9ed7c6ac97bee25760985b9b215a58658e1f3",
       "source_recipe": "studies/v03_revision/scripts/C_S7_Tangent.java",
@@ -202,7 +208,8 @@
       "native_verification_records": [
         "VERIFIED=C_S7_Tangent;SOLUTION=sol1;STATES=6;DOF=574348;PARAMETERS=[0.0, -0.01, -0.02, -0.03, -0.04, -0.05]",
         "VERIFIED=C_S7_Tangent;SOLUTION=sol2;STATES=6;DOF=574347;PARAMETERS=[3230.699355842785, 0.0, 0.0, 0.0, 0.0, 0.0]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     },
     {
       "id": "T_S7Full_partial",
@@ -220,7 +227,7 @@
       ],
       "saved_solutions": true,
       "limitations": "PARTIAL: saved30%and higher states exceed material table;25%last saved in-table state, not full constitutive validation. Do not interpret last state as reliable tensile strength.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/T_S7Full_partial.mph",
+      "download_url": null,
       "size_bytes": 85674335,
       "sha256": "e222164093567679e09764e2bdc3ec9f5026025352aa89d87dd046c83c82a654",
       "source_recipe": "studies/v03_revision/scripts/T_S7Full.java",
@@ -231,7 +238,8 @@
       "all_saved_solution_vectors_identical_to_original": true,
       "native_verification_records": [
         "VERIFIED=T_S7Full_partial;SOLUTION=sol1;STATES=17;DOF=608971;PARAMETERS=[0.0, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.09, 0.1, 0.15, 0.2, 0.25, 0.30000000000000004, 0.35, 0.37812500000000004]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     },
     {
       "id": "ModesClamped10",
@@ -249,7 +257,7 @@
       ],
       "saved_solutions": true,
       "limitations": "No negativeomega2 among returned modes; this is not global stability or compression validation.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/ModesClamped10.mph",
+      "download_url": null,
       "size_bytes": 23741048,
       "sha256": "033abd25f5c2efbd886343151080e0e7954f7f75c6fc4344cbb60f3e5ed68b3f",
       "source_recipe": "studies/v03_tension_stability/scripts/ModesClamped10.java",
@@ -261,7 +269,8 @@
       "native_verification_records": [
         "VERIFIED=ModesClamped10;SOLUTION=sol1;STATES=4;DOF=108733;PARAMETERS=[0.0, 0.02, 0.05, 0.1]",
         "VERIFIED=ModesClamped10;SOLUTION=sol2;STATES=8;DOF=108732;PARAMETERS=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     },
     {
       "id": "S7ConstantBulk3D_energy_checked",
@@ -280,7 +289,7 @@
       ],
       "saved_solutions": true,
       "limitations": "Alternative physically stated multiaxial extension, not identified actualPI law; energy_checked adds tight energy postprocessing without a new mechanical solve.",
-      "download_url": "https://github.com/Saul-SToner/Mechanical-Metamaterials/releases/download/v0.1.0/S7ConstantBulk3D_energy_checked.mph",
+      "download_url": null,
       "size_bytes": 598066,
       "sha256": "f5c7e7975919ed07739617b5ff273d0cb033cb27aec82638d051964e646028d1",
       "source_recipe": "studies/v03_material_energy/scripts/S7ConstantBulk3D.java",
@@ -291,7 +300,16 @@
       "all_saved_solution_vectors_identical_to_original": true,
       "native_verification_records": [
         "VERIFIED=S7ConstantBulk3D_energy_checked;SOLUTION=sol1;STATES=51;DOF=1435;PARAMETERS=[0.0, 0.001, 0.002, 0.003, 0.004, 0.005, 0.006, 0.007, 0.008, 0.009000000000000001, 0.01, 0.011, 0.012, 0.013000000000000001, 0.014, 0.015, 0.016, 0.017, 0.018000000000000002, 0.019, 0.02, 0.021, 0.022, 0.023, 0.024, 0.025, 0.026000000000000002, 0.027, 0.028, 0.029, 0.03, 0.031, 0.032, 0.033, 0.034, 0.035, 0.036000000000000004, 0.037, 0.038, 0.039, 0.04, 0.041, 0.042, 0.043000000000000003, 0.044, 0.045, 0.046, 0.047, 0.048, 0.049, 0.05]"
-      ]
+      ],
+      "publication_status": "pending_public_sharing_approval"
     }
-  ]
+  ],
+  "planned_release_tag": "v0.1.0",
+  "distribution": {
+    "repository_visibility": "public",
+    "published_release": false,
+    "publicly_downloadable_MPH_count": 0,
+    "status": "pending_confirmation_of_public_sharing_scope",
+    "note": "Prepared local files; existing drafts are not public releases. No public model distribution authorized by this documentation revision."
+  }
 }
